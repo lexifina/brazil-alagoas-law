@@ -1,0 +1,1 @@
+Verified 2026-10-30T17:47:55Z (gitlaw-scraper-dell): check.py clean (1 act, 1 version, 0 mismatches); check_letters.py (xpdf pdftotext -simple vs pymupdf record): 0 failing, 198292 letters, only small-italic note lines passed over.
