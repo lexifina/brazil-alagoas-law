@@ -1,0 +1,1 @@
+Verified 2026-10-31T00:42:20Z (gitlaw-scraper-dell): check.py clean (verify_parts_local: 0 mismatches, audit []); check_letters.py (xpdf pdftotext -simple vs pymupdf record): 4 acts, 0 failing.

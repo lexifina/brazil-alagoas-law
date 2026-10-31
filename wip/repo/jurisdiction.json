@@ -4,5 +4,5 @@
   "name": "Alagoas",
   "level": "state",
   "repo": "https://github.com/lexifina/brazil-alagoas-law",
-  "build": "built: Constituição do Estado de Alagoas, from the Assembleia Legislativa's compiled edition"
+  "build": "built: Constituição do Estado de Alagoas and 36 Leis Complementares, from the Assembleia Legislativa (site and SAPL)"
 }

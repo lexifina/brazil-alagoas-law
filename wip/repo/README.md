@@ -10,8 +10,9 @@ It follows the shared design of [lexifina/global-law](https://github.com/lexifin
 | Folder | Act | Versions |
 | --- | --- | ---: |
 | `constituicao/` | Constituição do Estado de Alagoas (5 October 1989), text in force as compiled by the Assembly up to Emenda Constitucional nº 52/2024 | 1 |
+| `lc-<year>-<number>/` | 36 Leis Complementares (1991-2026) from the PDFs the Assembly's SAPL holds | 1 each |
 
-The Constituição is given **only as its text in force**, credited to the Assembly as the oldest version available: the wordings in between are not reconstructed yet, so no earlier version is shown rather than a wrong one. Leis Complementares, ordinary Leis and the Emendas Constitucionais as acts are not included yet.
+The Constituição is given **only as its text in force**, credited to the Assembly as the oldest version available: the wordings in between are not reconstructed yet, so no earlier version is shown rather than a wrong one. Every Lei Complementar is given **as enacted**, credited to itself, and only when nothing later in the record amends it. Left out: 15 Leis Complementares whose PDFs are scans without a text layer, 17 that a later Lei Complementar amends, repeals or cites next to such words, 2 compiled texts whose notes cite no date, and 2 whose tables the second PDF reader reads in a different order. Ordinary Leis, decrees and the Emendas Constitucionais as acts are not included yet.
 
 ## Source
 
@@ -20,7 +21,7 @@ that page's sha256, in `data/versions.json`.
 
 ## Dates
 
-The compiled Constituição is dated by the date the last Emenda it includes prints (Emenda Constitucional nº 52/2024, Sala das Sessões, Maceió, 15 October 2024; it takes effect on publication). Commits are at noon in Maceió.
+The compiled Constituição is dated by the date the last Emenda it includes prints (Emenda Constitucional nº 52/2024, Sala das Sessões, Maceió, 15 October 2024; it takes effect on publication). Commits are at noon in Maceió. A Lei Complementar as enacted is dated by its publication in the Diário Oficial do Estado as SAPL records it (or its date when SAPL records none).
 
 ## How it is built
 
@@ -39,7 +40,7 @@ address that cannot exist; the committer is always Lexifina.
 
 ## Limits
 
-Not a complete history: the Constituição starts at its text in force. The text is not the official version: only the Diário Oficial do Estado is authoritative. The edition has no preamble in its text layer. Article 63 is printed "Ar. 63." and kept as printed. No Emenda after nº 52/2024 is in the Assembly's SAPL for 2025 or 2026 (checked 30 October 2026).
+Not a complete history: the Constituição starts at its text in force. The text is not the official version: only the Diário Oficial do Estado is authoritative. The edition has no preamble in its text layer. Article 63 is printed "Ar. 63." and kept as printed. No Emenda after nº 52/2024 is in the Assembly's SAPL for 2025 or 2026 (checked 30 October 2026). A Lei Complementar is checked for later amendments only against the other Leis Complementares (their texts, or for scans the SAPL summary): an amendment made by an ordinary Lei would not be seen.
 
 ## Licence
 
