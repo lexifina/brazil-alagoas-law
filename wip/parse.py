@@ -157,7 +157,7 @@ LC_DECISIONS = [
     'amends, repeals or cites next to such words (a citation by number alone counts, so this errs towards leaving '
     'out); 2 compiled texts whose notes cite no date; and 2 whose tables the second PDF reader reads in a different '
     'order (left-out.json). An amendment by an ordinary Lei, or one made only by a Lei Complementar that is a scan, '
-    'is seen only through SAPL's summary of that act.',
+    'is seen only through the SAPL summary of that act.',
 ]
 ALTER_NOTE = re.compile(r'\((?:Reda[çc][ãa]o|Acrescentad|Acrescid|Revogad|Inclu[íi]d|Suprimid|Renumerad|Alterad)'
                         r'[^()]*?(?:Lei|Emenda|LC)[^()]*\)', re.I)
