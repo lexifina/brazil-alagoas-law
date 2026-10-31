@@ -44,6 +44,9 @@ def aside_of(pdf, first, last):
     return a
 
 
+END = [0]
+
+
 def align(U, S, aside):
     pool = {}
     for x in aside:
@@ -77,6 +80,7 @@ def align(U, S, aside):
             pool[x] -= 1
         gaps += 1
         j = pos
+    END[0] = j
     return True, f'{gaps} set-aside stretches passed over'
 
 
@@ -127,8 +131,7 @@ def main(paths):
                 lead_ok = start >= 0 and gap_ok(S[:start], {x: 99 for x in aside if x})[0]
                 ok, msg = align(U, S[start:] if start >= 0 else S, aside)
                 if ok:
-                    end = S.find(U[-40:], start) + 40
-                    tail = S[end:]
+                    tail = S[max(start, 0) + END[0]:]  # where the alignment ended
                     ok = gap_ok(tail, {x: 99 for x in aside if x})[0]
                     msg += '' if ok else f'; source text after the record: {tail[:100]!r}'
                 ok = ok and lead_ok
