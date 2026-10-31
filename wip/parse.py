@@ -267,12 +267,14 @@ def lc_act(r, later):
         return None, {}, 'compiled text whose notes cite no date'
     since = alter[-1] if alter else first
     c = cite_re(r)
+    # conservative: a citation by number alone ("Lei Complementar nº 41", "LC nº 41") also counts, unless marked federal
+    loose = re.compile(rf'(?i)(?:Lei\s+Complementar|LC)\s+(?!Federal)(?:Estadual\s+)?n(?:\s*[º°ºoª.]){{1,3}}\s*0*{n}(?![\d.,]\d)(?!\d)')
     for o in later:
         if (o.get('data_publicacao') or o.get('data') or '') <= since:
             continue
         hay = (lc_text(o) or '') + ' ' + ' '.join(str(o.get(k) or '') for k in ('ementa', 'indexacao', 'observacao'))
         hay = re.sub(r'\s+', ' ', hay)
-        for m in c.finditer(hay):
+        for m in list(c.finditer(hay)) + list(loose.finditer(hay)):
             if CHANGE.search(hay[max(0, m.start() - 250):m.end() + 80]):
                 return None, {}, f'touched later: LC {o["numero"]}/{o["ano"]}'
     units = units_of(lc_paragraphs(ls), adt=False)
