@@ -151,7 +151,13 @@ LC_DECISIONS = [
     'starts after a blank line or at the first-line indent); table cells on one row are separated by " | ".',
     'One file per Art.; headings of the Títulos, Capítulos and Seções stand above the first article under them; '
     '"000-titulo" holds the heading, the title, the summary (ementa) and the enacting words. Text after the last '
-    'article (place, date, signatures, annexes) stays with the last article.',
+    'article (place, date, signatures, annexes, and the notice "Este texto não substitui o publicado no DOE ..." '
+    'where the PDF prints it) stays with the last article, as printed.',
+    'Left out: 15 Leis Complementares whose PDFs are scans with no text layer; 17 that a later Lei Complementar '
+    'amends, repeals or cites next to such words (a citation by number alone counts, so this errs towards leaving '
+    'out); 2 compiled texts whose notes cite no date; and 2 whose tables the second PDF reader reads in a different '
+    'order (left-out.json). An amendment by an ordinary Lei, or one made only by a Lei Complementar that is a scan, '
+    'is seen only through SAPL's summary of that act.',
 ]
 ALTER_NOTE = re.compile(r'\((?:Reda[çc][ãa]o|Acrescentad|Acrescid|Revogad|Inclu[íi]d|Suprimid|Renumerad|Alterad)'
                         r'[^()]*?(?:Lei|Emenda|LC)[^()]*\)', re.I)

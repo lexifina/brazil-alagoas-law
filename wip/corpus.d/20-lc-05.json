@@ -1,0 +1,387 @@
+{
+ "country": {
+  "code": "BR-AL",
+  "name": "Alagoas",
+  "slug": "brazil-alagoas",
+  "lang": "pt",
+  "tz": "America/Maceio",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de Alagoas",
+   "email": "legislacao@al.al.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. The Emendas Constitucionais of Alagoas take effect on their publication; this record dates the compiled Constituição by the date of the latest Emenda it includes, as that Emenda prints it.",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de Alagoas (www.al.al.leg.br, SAPL sapl.al.al.leg.br). Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de Alagoas: SAPL records of the Leis Complementares and their PDFs",
+   "url": "https://www.al.al.leg.br",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Assembleia Legislativa do Estado de Alagoas (www.al.al.leg.br, SAPL sapl.al.al.leg.br). Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "4 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-2025-069": {
+   "label": "Lei Complementar nº 69, de 2025",
+   "title": "ALTERA A LEI COMPLEMENTAR Nº 29, DE 1º DE DEZEMBRO DE 2011, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-12-12",
+   "published": "2025-12-15",
+   "url": "https://sapl.al.al.leg.br/norma/3669",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-070": {
+   "label": "Lei Complementar nº 70, de 2025",
+   "title": "ESTABELECE CRITÉRIOS OBJETIVOS PARA A REVISÃO DA SEGREGAÇÃO DE MASSA DO REGIME PRÓPRIO DE PREVIDÊNCIA SOCIAL DO ESTADO DE ALAGOAS- RPPS/AL.",
+   "kind": "law",
+   "enacted": "2025-12-22",
+   "published": "2025-12-23",
+   "url": "https://sapl.al.al.leg.br/norma/3670",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-071": {
+   "label": "Lei Complementar nº 71, de 2025",
+   "title": "INSTITUI A CONTRIBUIÇÃO PATRONAL PARA EQUACIONAMENTO DO DÉFICIT ATUARIAL, EM CARÁTER EXCEPCIONAL E TEMPORÁRIO, PARA O CUSTEIO DO REGIME PRÓPRIO DE PREVIDÊNCIA SOCIAL DE ALAGOAS, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-12-22",
+   "published": "2025-12-23",
+   "url": "https://sapl.al.al.leg.br/norma/3671",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2026-072": {
+   "label": "Lei Complementar nº 72, de 2026",
+   "title": "MENSAGEM N° 36/2026 REFERENTE AO PROJETO DE LEI COMPLEMENTAR QUE\" DISPÕE SOBRE A UTILIZAÇÃO E GESTÃO DOS HONORÁRIOS ADVOCATÍCIOS JUDICIAIS E EXTRAJUDICIAIS DEVIDOS EXCLUSIVAMENTE AOS PROCURADORES DE ESTADO, NO ÂMBITO DA PROCURADORIA GERAL DO ESTADO DE ALAGOAS - PGE, E DÁ OUTRAS PROVIDÊNCIAS\".",
+   "kind": "law",
+   "enacted": "2026-05-21",
+   "published": "2026-05-22",
+   "url": "https://sapl.al.al.leg.br/norma/3883",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2025-069",
+   "short": "LC 69/2025",
+   "title": "Lei Complementar nº 69, de 2025",
+   "url": "https://sapl.al.al.leg.br/norma/3669",
+   "first_law": "lc-2025-069",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-15",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2025/3669/lei_complementar_no_69_de_12_de_dezembro_de_2025_1.pdf",
+     "sha256": "5acd8aa45d5f1fe61fd95a7a0f7368e3e35dc48231088daea91bc61c5df477ba",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 69, DE 12 DE DEZEMBRO DE 2025.\nALTERA A LEI COMPEMENTAR Nº 29, DE 1º DE DEZEMBRO DE 2011, E DÁ OUTRAS PROVIDÊNCIAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar nº 29, de 1 de dezembro de 2011, passa a vigorar acrescida dos seguintes dispositivos:\nI – os incisos XXXIV, XXXV e XXXVI, e §§ 1º, 2º e 3º ao art. 12:\n“Art. 12. São atribuições do Defensor Público-Geral do Estado, dentre outras:\n(...)\nXXXIV – elaborar e definir a pauta do Conselho Superior, convocando, agendando e presidindo suas reuniões;\nXXXV – assegurar a ampliação de atendimento à população em situação de vulnerabilidade, por meio da utilização de todos os instrumentos previstos nesta Lei Complementar, inclusive aqueles previstos nos arts. 76 e 80, assegurando a continuidade e a eficiência dos serviços prestados pela Defensoria Pública; e\nXXXVI – garantir, obrigatoriamente, o regime de acumulação aos membros da Defensoria Pública, a fim de ampliar o acesso à justiça à população em situação de vulnerabilidade, social, econômica ou de outra natureza.\n§ 1º A designação de que trata o inciso XXXVI deste artigo deverá observar a compatibilização geográfica com a titularidade da lotação principal do membro, obrigatoriamente dentro da mesma coordenadoria regional ou contígua.\n§ 2º Nos Municípios que integram os 10% (dez por cento) com maiores populações do Estado, a designação, para os fins do inciso XXXVI deste artigo, deverá ocorrer, preferencialmente, dentro do mesmo território, por razões de eficiência para resposta a demanda e racionalidade funcional, salvo impossibilidade ou necessidade do serviço.\n§ 3º Dependem de iniciativa do Defensor Público-Geral as propostas normativas, administrativas ou legislativas que impliquem, direta ou indiretamente, impacto financeiro ou orçamentário no âmbito da Defensoria Pública do Estado.” (AC)\nII – o inciso XIX e parágrafo único ao art. 107:\n“Art. 107. São deveres dos membros da Defensoria Pública do Estado:\n(...)\nXIX – utilizar os correspondentes sistemas eletrônicos homologados por ato do Defensor Público-Geral para a prática de seus atos e atividades institucionais.\nParágrafo único. O Defensor Público-Geral, mediante portaria, inclusive conjuntamente com a Corregedoria-Geral, poderá regulamentar o disposto no inciso XIX, a fim de disciplinar situações excepcionais que justifiquem o não uso temporário ou parcial dos sistemas eletrônicos, bem como hipóteses e condições especiais para cômputo e totalização de atendimentos, atos e audiências.” (AC)\nIII – o art. 179-C:\n“Art. 179-C. Para os fins do art. 80 desta Lei Complementar, a razão fracionária aplicável passa a corresponder de 1/60 (um sessenta avos) do subsídio da classe inicial da carreira, por dia de efetivo atuação extraordinária.” (AC)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O § 1º do art. 62 da Lei Complementar nº 29, de 2011, passa a vigorar com a seguinte redação:\n“Art. 62 A remoção por permuta dependerá de requerimento escrito e conjunto dos interessados, devendo o Conselho Superior apreciar o pedido levando em conta a conveniência do serviço e os requisitos exigidos para a efetivação da nova classificação.\n§ 1º Fica sem efeito a permuta realizada no período de 1 (um) ano antes do pedido de exoneração de qualquer dos interessados ou de 2 (dois) anos antes da aposentadoria de qualquer um dos Defensores Públicos removidos.\n(...)” (NR)\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os Defensores Públicos do Estado deverão compensar os recessos judiciários reconhecidos em lei ou em ato normativo do Tribunal de Justiça do Estado de Alagoas – TJ/AL, incluindo sábados, domingos e feriados, mediante cumprimento da escala de plantão organizada pela Corregedoria-Geral da Defensoria Pública.\n§ 1º Para fins de compensação, considera-se exercício efetivo a participação na escala anual de plantões, ordinárias ou extraordinárias.\n§ 2º A Corregedoria-Geral expedirá, anualmente, certidão que reconheça e inclusão do Defensor Público em escala de plantão, para fins de comprovação da compensação dos recessos judiciários, e, quando for o caso, declarará a não prestação do plantão ainda que por motivo superveniente, ficando autorizada unificação de desconto proporcional aos dias não compensados.\n§ 3º Na formação da escala de plantões, ordinários e extraordinários, deverão ser observadas diretrizes de alternância, rotatividade e equidade entre os membros da Defensoria Pública, ainda que ultrapasse no exercício anual.\n§ 4º Continuam a não integrar as escalas de plantão, mantidas suas demais atividades continuamente, inclusive para efeito de acumulação, os(as) titulares dos cargos de Defensor Público-Geral, Sub-defensor Público-Geral, Corregedor Público-Geral e Sub-Corregedor-Geral e Chefe de Gabinete tendo em vista a natureza das respectivas funções.\n§ 5º Ato conjunto do Defensor Público-Geral e do Corregedor-Geral da Defensoria Pública disciplinará o disposto neste artigo, inclusive com normas complementares mediante portaria, para efeito de garantir a execução da compensação, do enquadramento no efetivo exercício, casos omissos, bem como quanto à adequação da abrangência da escala de plantão na capital e no interior, observadas as disponibilidades do quadro de membros.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Aos Defensores Públicos do Estado que estiverem em efetivo exercício será concedido, mensalmente, mediante requerimento, auxílio-alimentação, que não se incorporará ao subsídio em nenhuma hipótese, nem servirá de base de cálculo para qualquer outra vantagem, sendo vedado seu pagamento durante períodos de licença ou afastamento do cargo por qualquer motivo.\nParágrafo único. Por ato do Defensor Público-Geral ou por meio de resolução do Conselho Superior de sua iniciativa será fixado o valor, limitado em qualquer caso até 1/10 (um décimo) do subsídio da classe inicial da carreira, com natureza indenizatória.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Aos Defensores Públicos do Estado que, em razão da necessidade do serviço público e da acumulação de trabalho e demandas institucionais, forem formalmente designados por ato do Defensor Público-Geral, e antecedido de regulamentação deste, para atuar em regime de acumulação de funções, unidades ou atribuições, será concedida licença compensatória, na proporção de 1 (um) dia de licença para cada 3 (três) dias de exercício nessas condições.\n§ 1º Para os fins deste artigo, considera-se situação de acumulação o exercício cumulativo de acervo judicial, extrajudicial ou administrativo, ou distinto da atribuição ordinária do cargo de titularidade ou principal, ou função administrativa, ou designações para ofícios, núcleos, coordenadorias ou comissões.\n§ 2º Considerando que a atuação em regime de acumulação decorre de necessidade institucional extraordinária, a licença prevista no caput deste artigo poderá, visando evitar a descontinuidade dos serviços públicos essenciais, ser convertida em pecúnia, mediante resolução do Conselho Superior, de iniciativa do Defensor Público-Geral, observado o disposto no art. 179-A desta Lei Complementar, sendo eventual remanejamento orçamentário autorizado apenas se houver disponibilidade financeira.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Defensor Público-Geral do Estado regulamentará esta Lei para sua execução quanto aos arts. 4º e 5º, bem como para realizar adequações à realidade e à capacidade financeiro-orçamentária do órgão.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Revogam-se as disposições em contrário.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 12 de dezembro de 2025, 209º da Emancipação Política e 137º da República.\nPAULO SURUAGY DO AMARAL DANTAS\nGovernador\nEste texto não substitui o publicado no DOE Suplementar do dia 15.12.2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 69, de 2025; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-070",
+   "short": "LC 70/2025",
+   "title": "Lei Complementar nº 70, de 2025",
+   "url": "https://sapl.al.al.leg.br/norma/3670",
+   "first_law": "lc-2025-070",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-23",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2025/3670/lei_complementar_no_70_de_22_de_dezembro_de_2025.pdf",
+     "sha256": "747143c1222eb575f7d2d9b3272bfcae79fd13a84dfa672b01f98d9d10e5434f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 70, DE 22 DE DEZEMBRO DE 2025.\nESTABELECE CRITÉRIOS OBJETIVOS PARA A REVISÃO DA SEGREGAÇÃO DE MASSA DO REGIME PRÓPRIO DE PREVIDÊNCIA SOCIAL DO ESTADO DE ALAGOAS – RPPS/AL.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei Complementar estabelece os critérios técnicos e objetivos para a revisão da segregação da massa do Regime Próprio de Previdência Social do Estado de Alagoas – RPPS/AL.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Poder Executivo autorizado a promover revisão da segregação da massa que ocorrerá com a transferência de segurados e beneficiários do Fundo em Repartição Simples para o Fundo em Capitalização, observados os parâmetros técnicos e atuariais estabelecidos no art. 62, §§ 1º e 3º, da Portaria nº 1.467, de 2 de junho de 2022, do Ministério do Trabalho e Previdência – MTP, além dos seguintes critérios:\nI – elaboração de estudo técnico atuarial que demonstre a viabilidade financeira e atuarial da medida;\nII – a transferência de riscos contemplará os segurados e beneficiários vinculados ao Fundo Financeiro;\nIII – o valor da provisão matemática relativa ao grupo de que trata o inciso II deste artigo, apurado antes da revisão da segregação, seja igual ou inferior à Margem para Revisão de Segregação, calculada conforme o inciso III do § 3º do art. 62 da Portaria MTP nº 1.467, de 2 de junho de 2022;\nIV – a implementação da transferência dos segurados e beneficiários ocorrerá após a elaboração do estudo técnico atuarial referido no inciso I deste artigo; e\nV – os segurados e beneficiários passarão a ser vinculados ao Fundo Previdenciário em Capitalização a partir da implementação da revisão da segregação da massa.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Decreto do Poder Executivo disciplinará a revisão da segregação de massa do RPPS/AL de que trata o art. 2º desta Lei e conterá a relação dos segurados e beneficiários a serem transferidos do Fundo em Repartição Simples para o Fundo em Capitalização.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 22 de dezembro de 2025, 209º da Emancipação Política e 137º da República.\nPAULO SURUAGY DO AMARAL DANTAS\nGovernador\nEste texto não substitui o publicado no DOE Suplementar do dia 23.12.2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 70, de 2025; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-071",
+   "short": "LC 71/2025",
+   "title": "Lei Complementar nº 71, de 2025",
+   "url": "https://sapl.al.al.leg.br/norma/3671",
+   "first_law": "lc-2025-071",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-23",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2025/3671/lei_complementar_no_71_de_22_de_dezembro_de_2025.pdf",
+     "sha256": "c5d1c9c3c4e0e2f6fd234db9e81277b91ae756eabce728b1b05e2568513f208a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 71, DE 22 DE DEZEMBRO DE 2025.\nINSTITUI A CONTRIBUIÇÃO PATRONAL PARA EQUACIONAMENTO DO DÉFICIT ATUARIAL, EM CARÁTER EXCEPCIONAL E TEMPORÁRIO, PARA O CUSTEIO DO REGIME PRÓPRIO DE PREVIDÊNCIA SOCIAL DE ALAGOAS, E DÁ OUTRAS PROVIDÊNCIAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Contribuição Patronal para Equacionamento do Déficit Atuarial para o custeio do Regime Próprio de Previdência Social do Estado de Alagoas – RPPS/AL, em caráter excepcional e temporário, com fundamento no art. 149, §§ 1º-B e 1º-C, da Constituição Federal.\n§ 1º A contribuição de que trata o caput deste artigo incidirá sobre a mesma base de cálculo da contribuição previdenciária ordinária patronal dos servidores ativos.\n§ 2º A contribuição de que trata o caput deste artigo será paga exclusivamente pelo Poder Executivo do Estado de Alagoas, não gerando ônus aos servidores públicos ativos, inativos ou pensionistas da Administração Pública Estadual.\n§ 3º A contribuição de que trata o caput deste artigo não se vincula aos limites de contribuição patronal ordinária devida pelo Estado de Alagoas ao RPPS/AL para custeio do Regime Próprio de Previdência Social.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A alíquota e o prazo de duração da contribuição de que trata o art. 1º desta Lei Complementar serão estabelecidos por regulamento do Poder Executivo e deverão respeitar:\nI – para a definição da alíquota:\na) o limite de até duas vezes a alíquota vigente para a contribuição patronal ordinária definida no art. 15 da Lei Complementar nº 52, de 30 de dezembro de 2019;\nb) será definida com base em avaliação atuarial que comprove a necessidade de equacionamento de déficit atuarial do RPPS/AL; e\nc) será acompanhada de plano de amortização do déficit, com metas anuais, de acordo com as normas aplicáveis ao sistema de previdência social.\nII – para a definição do prazo de duração, o período de 8 (oito) anos, podendo ser prorrogado por igual período caso seja verificado a permanência da necessidade de equacionamento de déficit atuarial do RPPS/AL.\nParágrafo único. O regulamento poderá prever a modulação da alíquota em razão da situação financeira do RPPS/AL, mediante análise periódica da avaliação atuarial.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O produto da arrecadação da contribuição de que trata esta Lei Complementar será destinado exclusivamente para o custeio do Regime Próprio de Previdência Social do Estado de Alagoas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo fica autorizado a abrir os créditos adicionais especiais necessários para a implantação e fiscalização da presente contribuição, em conformidade com as leis orçamentárias vigentes.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 22 de dezembro de 2025, 209º da Emancipação Política e 137º da República.\nPAULO SURUAGY DO AMARAL DANTAS\nGovernador\nEste texto não substitui o publicado no DOE Suplementar do dia 23.12.2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 71, de 2025; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2026-072",
+   "short": "LC 72/2026",
+   "title": "Lei Complementar nº 72, de 2026",
+   "url": "https://sapl.al.al.leg.br/norma/3883",
+   "first_law": "lc-2026-072",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-22",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2026/3883/lei_complementar_no_72_de_21_de_maio_de_2026.pdf",
+     "sha256": "d52e59c8905ccd99a5000bfc33c3040c5842db5f7bec310f83eb0ffa0a04a0c7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 72, DE 21 DE MAIO DE 2026.\nDISPÕE SOBRE A UTILIZAÇÃO E GESTÃO DOS HONORÁRIOS ADVOCATÍCIOS JUDICIAIS E EXTRAJUDICIAIS DEVIDOS EXCLUSIVAMENTE AOS PROCURADORES DE ESTADO, NO ÂMBITO DA PROCURADORIA GERAL DO ESTADO DE ALAGOAS – PGE, E DÁ OUTRAS PROVIDÊNCIAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I\n## DAS DISPOSIÇÕES PRELIMINARES\nArt. 1º Esta Lei Complementar disciplina, no âmbito do Estado de Alagoas, a titularidade legal, a arrecadação, a gestão, a distribuição, o pagamento, a transparência e o controle dos honorários advocatícios sucumbenciais oriundos da atuação institucional da Procuradoria Geral do Estado – PGE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para os fins desta Lei Complementar, consideram-se honorários advocatícios: I – os honorários sucumbenciais fixados em sentença, acórdão ou decisão nos processos judiciais em que o Estado de Alagoas, suas Autarquias e Fundações figurem como parte ou interessados;\nII – os honorários contratuais ou de êxito decorrentes de acordos, negociações extrajudiciais ou contratos celebrados no interesse do Estado de Alagoas, suas Autarquias e Fundações;\nIII – os honorários arbitrados em execução fiscal ou em ação de natureza fiscal, patrimonial, tributária ou recuperatória patrocinada pelos Procuradores do Estado; e\nIV – quaisquer outras verbas honorárias devidas ao advogado público na forma do art. 85 do Código de Processo Civil, da Lei Federal nº 8.906, de 4 de julho de 1994, e demais diplomas normativos aplicáveis.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Pela cobrança judicial e extrajudicial da Dívida Ativa do Estado de Alagoas, de suas Autarquias e Fundações Públicas, são devidos honorários advocatícios instituídos sob a forma de encargo legal de natureza não tributária.\n§ 1º Os honorários de que trata o caput serão fixados no percentual de 10% (dez por cento) sobre o valor total do crédito atualizado, compreendendo multas, acréscimos moratórios e demais encargos legais, podendo ser elevados para até 20% (vinte por cento) após o ajuizamento da execução fiscal.\n§ 2º Os valores referidos neste artigo integrarão a Certidão de Dívida Ativa como encargo legal, sendo exigíveis independentemente do ajuizamento da execução fiscal.\n§ 3º Os honorários advocatícios previstos neste artigo:\nI – não se confundem com tributo, multa ou juros moratórios;\nII – não constituem receita pública ordinária; e\nIII – são de titularidade dos Procuradores do Estado, na forma desta Lei Complementar.\n§ 4º A baixa da dívida ativa ficará condicionada à comprovação do recolhimento integral do crédito e dos honorários advocatícios incidentes.\n§ 5º Em programas especiais de recuperação de crédito, os honorários poderão ser reduzidos em até 40% (quarenta por cento), na forma prevista em lei ou regulamento.\n§ 6º Os valores previstos neste artigo sujeitam-se ao limite remuneratório previsto no art. 37, inciso XI, da Constituição Federal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os honorários advocatícios de que trata esta Lei Complementar:\nI – decorrem do exercício das funções institucionais de representação judicial e consultoria jurídica do Estado;\nII – constituem receita privada dos Procuradores do Estado, com destinação legal específica;\nIII – são vinculados ao sistema de percepção e rateio previsto nesta Lei Complementar;\nIV – não se confundem com receita pública ordinária, subsídio ou vantagem permanente do cargo; e\nV – submetem-se, em sua arrecadação, gestão, distribuição e pagamento, aos princípios da legalidade, publicidade e transparência.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A percepção individual dos honorários advocatícios possui natureza parcialmente remuneratória para fins de incidência do limite constitucional previsto no art. 37, inciso XI, da Constituição Federal, sem prejuízo de sua origem legal específica e da disciplina própria estabelecida nesta Lei Complementar e na Lei Complementar nº 7, de 18 de julho de 1991.\nParágrafo único. A qualificação prevista no caput aplica-se exclusivamente para fins de incidência do teto constitucional, não convertendo os honorários em subsídio nem alterando sua natureza jurídica originária.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO II\n## DA TITULARIDADE LEGAL E DA DESTINAÇÃO\nArt. 6º Os honorários advocatícios decorrentes da atuação da PGE pertencem exclusivamente aos Procuradores do Estado em atividade.\nParágrafo único. É vedada a apropriação, por órgão, entidade ou Poder, dos valores de honorários advocatícios abrangidos por esta Lei Complementar, ressalvadas as hipóteses de glosa decorrente de decisão administrativa do Conselho Superior da Procuradoria Geral do Estado ou judicial.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Os honorários advocatícios não poderão ser utilizados para:\nI – complementação geral da folha de pagamento de servidores ou agentes públicos estranhos à carreira;\nII – custeio de despesas correntes ou de capital da PGE ou de qualquer outro órgão ou entidade;\nIII – constituição de regime paralelo de remuneração sem base legal, transparência ou controle; e\nIV – realização de pagamentos retroativos sem lastro documental e disponibilidade financeira.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## CAPÍTULO III\n## DOS BENEFICIÁRIOS E DOS CRITÉRIOS DE RATEIO\nArt. 8º São beneficiários do rateio de honorários advocatícios os Procuradores do Estado em atividade.\nParágrafo único. Em caso de licença e afastamentos, o Procurador de Estado terá direito a perceber honorários por até 24 (vinte e quatro) meses, contados da data da efetiva licença ou do efetivo afastamento, exceto na condição de Presidente de entidade de classe ligada aos Procuradores do Estado, quando terão direito a perceber durante o período do afastamento.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O rateio observará sistema de distribuição vinculado à conta individual de cada Procurador do Estado.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O rateio será, preferencialmente, igualitário entre os beneficiários elegíveis, vedada a adoção de critérios subjetivos, tais como produtividade individual, relevância de processos, confiança da cheia, lotação ou exercício de cargo em comissão, ressalvada autorização legal expressa baseada em critérios objetivos.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "## CAPÍTULO IV\n## DO PAGAMENTO\nArt. 11. O pagamento dos honorários advocatícios observará, em cada competência, o limite remuneratório previsto no art. 37, inciso XI, da Constituição Federal.\n§ 1º Para fins de apuração do teto, os honorários pagos no mês serão somados às demais parcelas remuneratórias percebidas pelo beneficiário.\n§ 2º A parcela que exceder o teto constitucional:\nI – não será paga na competência em que apurado o excesso;\nII – permanecerá registrada em conta gráfica individual;\nIII – poderá ser paga em competência futura, observada a existência de espaço remuneratório e a ordem cronológica de formação do saldo; e\nIV – não perderá sua natureza jurídica nem será convertida em receita pública.\n§ 3º É vedado qualquer pagamento que importe, direta ou indiretamente, superação do teto constitucional.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Não haverá pagamento de honorários:\nI - sem ingresso efetivo da respectiva receita;\nII – sem disponibilidade financeira;\nIII – sem verificação prévia do teto constitucional;\nIV – sem retenções legais cabíveis; e\nV – em desacordo com as normas de transparência e controle.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Os honorários advocatícios não se incorporam ao subsídio, aos proventos ou a qualquer outra vantagem funcional.\nParágrafo único. Os honorários compõem a base de cálculo da gratificação natalina, do terço constitucional de férias e da licença compensatória não gozada.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "## CAPÍTULO V\n## DAS PARCELAS INDENIZATÓRIAS ESPECÍFICAS\nArt. 14. Poderão ser pagas com recursos dos honorários advocatícios, sem integração ao subsídio, as seguintes parcelas indenizatórias específicas:\nI – auxílio-saúde complementar, na modalidade de reembolso;\nII – auxílio-alimentação complementar; e\nIII – complemento de 2/3 (dois terços) constitucionais de férias § 1º As parcelas previstas neste artigo:\nI – possuem natureza indenizatória;\nII – não se incorporam ao subsídio;\nIII – não servem de base de cálculo para outras vantagens;\nIV – não admitem interpretação extensiva; e\nV – somente poderão ser pagas mediante previsão legal e comprovação dos requisitos. § 2º A não incidência do teto remuneratório sobre tais parcelas observará estritamente o art. 37, § 11, da Constituição Federal, e a legislação nacional.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "## CAPÍTULO VI\n## DA TRANSPARÊNCIA E DO CONTROLE\nArt. 15. A Procuradoria Geral do Estado – PGE manterá transparência ativa permanente sobre os honorários advocatícios, com divulgação em portal eletrônico, no mínimo, de:\nI – valores arrecadados;\nII – valores pagos;\nIII – saldo global; e\nIV – valores por rubrica.\nParágrafo único. A divulgação observará a legislação de proteção de dados pessoais, especialmente as Leis Federais nº 13.709, de 14 de agosto de 2018, e nº 12.527, de 18 de novembro de 2011.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Compete ao Conselho Superior da Procuradoria Geral do Estado atuar como órgão gestor do sistema de honorários, exclusivamente quanto aos aspectos operacionais de arrecadação, escrituração, transparência, processamento, pagamento e prestação de contas, vedada inovação normativa sobre titularidade, beneficiários critérios de rateio, teto remuneratório, e hipóteses de suspensão ou criação de vantagens, bem como a criação de quaisquer parcelas de natureza indenizatória, auxílios ou benefícios por ato infralegal.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Os órgãos de controle interno e externo terão acesso integral às informações necessárias à fiscalização.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "## CAPÍTULO VII\n## DAS DISPOSIÇÕES FINAIS\nArt. 18. Aplicam-se subsidiariamente as normas federais relativas à Advocacia Pública, no que couber supletiva e subsidiariamente.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. O inciso III do art. 25-B da Lei Complementar nº 7, de 18 de julho de 1991, passa a vigorar com a seguinte redação:\n“Art. 25-B. Constituem recursos do FUNPGE:\n(...)\nIII – 20% (vinte por cento) do produto da arrecadação de multas e juros de mora por infração à legislação tributária, inclusive os inscritos na Dívida Ativa do Estado de Alagoas.\n(...)” (NR)\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. Aplica-se aos Procuradores do Estado o disposto na Lei Estadual nº 8.412, de 11 de maio de 2021.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. A vantagem prevista no inciso II do art. 76 da Lei Complementar nº 7, de 18 de julho de 1991, quando devida aos Procuradores da ativa, poderá ser paga com recursos do Fundo de Modernização da Procuradoria Geral do Estado de Alagoas – FUNPGE.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. Quando devido, o incentivo previsto no art. 2º da Lei Estadual nº 8.084, de 28 de dezembro de 2018, será pago aos Procuradores de Estado da ativa e em efetivo exercício no quadrimestre de apuração, conforme regulamento, com recursos do Fundo de Modernização da Procuradoria Geral do Estado de Alagoas – FUNPGE.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. Esta Lei Complementar poderá ser regulamentada por ato da Procuradora-Geral do Estado, exclusivamente para disciplinar procedimentos operacionais de arrecadação, retenção, escrituração, pagamento, publicidade e prestação de contas, sendo vedado ao Poder Executivo inovar no regime jurídico da verba ou instituir vantagens pecuniárias sem prévia e expressa autorização em lei em sentido estrito.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. A aplicabilidade dos arts. 20, 21 e 22 desta Lei Complementar depende de disponibilidade orçamentária.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 21 de maio de 2026, 209º da Emancipação Política e 137º da República.\nPAULO SURUAGY DO AMARAL DANTAS\nGovernador\nEste texto não substitui o publicado no DOE Suplementar do dia 22.05.2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 72, de 2026; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Leis Complementares: the SAPL of the Assembleia Legislativa lists each one with a PDF of its text (texto_integral). Scanned PDFs without a text layer are left out. A text that shows no alteration (no \"Alterada pela ...\", \"Redação dada/acrescentada/revogada pela ...\" note) is given as enacted, credited to the act and dated by its publication in the Diário Oficial do Estado as SAPL records it (or, when SAPL records no publication date, by its date), only when no later Lei Complementar listed in SAPL (its text, or for a scanned one its SAPL summary) cites it next to words of amendment or repeal. A compiled text (one that carries such notes) is given only as its text in force, credited to the Assembly, dated by the latest date its notes cite, and only when no later Lei Complementar cites it next to words of amendment or repeal after that date.",
+  "In a compiled text the superseded wordings (\"REDAÇÃO ORIGINAL: ...\", \"REDAÇÃO DADA PELA ...: ...\") are printed in small type (8 pt against 12 pt): only the body type is kept; the notes the body type carries, such as \"(Redação dada pela Lei Complementar n° 22, de 30.04.2002)\", are kept as printed. The running header of later pages (\"ESTADO DE ALAGOAS / GABINETE DO GOVERNADOR\") is left out. Lines are joined into paragraphs (a paragraph starts after a blank line or at the first-line indent); table cells on one row are separated by \" | \".",
+  "One file per Art.; headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the heading, the title, the summary (ementa) and the enacting words. Text after the last article (place, date, signatures, annexes) stays with the last article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Assembly's compiled edition."
+ ]
+}

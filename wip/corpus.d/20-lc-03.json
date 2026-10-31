@@ -1,0 +1,498 @@
+{
+ "country": {
+  "code": "BR-AL",
+  "name": "Alagoas",
+  "slug": "brazil-alagoas",
+  "lang": "pt",
+  "tz": "America/Maceio",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de Alagoas",
+   "email": "legislacao@al.al.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. The Emendas Constitucionais of Alagoas take effect on their publication; this record dates the compiled Constituição by the date of the latest Emenda it includes, as that Emenda prints it.",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de Alagoas (www.al.al.leg.br, SAPL sapl.al.al.leg.br). Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de Alagoas: SAPL records of the Leis Complementares and their PDFs",
+   "url": "https://www.al.al.leg.br",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Assembleia Legislativa do Estado de Alagoas (www.al.al.leg.br, SAPL sapl.al.al.leg.br). Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "8 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-2019-051": {
+   "label": "Lei Complementar nº 51, de 2019",
+   "title": "DISPÕE SOBRE A REVOGAÇÃO DAS LEIS COMPLEMENTARES ESTADUAIS, NA FORMA QUE MENCIONA.",
+   "kind": "law",
+   "enacted": "2019-12-19",
+   "published": "2019-12-20",
+   "url": "https://sapl.al.al.leg.br/norma/1793",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-053": {
+   "label": "Lei Complementar nº 53, de 2022",
+   "title": "ALTERA E ACRESCENTA DISPOSITIVOS DA LC Nº 29/2011 E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2021-04-30",
+   "published": "2021-05-03",
+   "url": "https://sapl.al.al.leg.br/norma/2279",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2021-054": {
+   "label": "Lei Complementar nº 54, de 2021",
+   "title": "MENSAGEM Nº 32 , REFERENTE AO PROJETO DE LEI COMPLEMENTAR QUE ALTERA AS LEIS COMPLEMENTARES ESTADUAIS Nº 44 , DE 13 DE JUNHO DE 2017 , E 52, DE 30 DE DEZEMBRO DE 2019, PARA INSTITUIR O BENEFÍCIO ESPECIAL PARA OS SERVIDORES ANTERIORES Á CRIAÇÃO DO REGIME DE PREVIDÊNCIA COMPLEMENTAR E AUTORIZA A ALAGOAS PRVIDÊNCIA AOS FINS QUE MENCIONA , E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2021-07-12",
+   "published": "2021-07-13",
+   "url": "https://sapl.al.al.leg.br/norma/2280",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-055": {
+   "label": "Lei Complementar nº 55, de 2022",
+   "title": "REVOGA A LEI COMPLEMENTAR Nº 21 DE 30 DE ABRIL DE 2002, QUE DISPÕE SOBRE A ELEIÇÃO, NO ÂMBITO DO MINISTÉRIO PÚBLICO PARA O CARGO DE PROCURADOR GERAL DE JUSTIÇA.",
+   "kind": "law",
+   "enacted": "2022-03-18",
+   "published": "2022-03-18",
+   "url": "https://sapl.al.al.leg.br/norma/2281",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-056": {
+   "label": "Lei Complementar nº 56, de 2022",
+   "title": "\"ALTERA A LEI COMPLEMENTAR Nº 50, DE 15 DE OUTUBRO DE 2019, QUE DISPÕE SOBRE O SISTEMA GESTOR METROPOLITANO DE MACEIÓ - RMM, E DÁ OUTRAS PROVIDÊNCIAS\".",
+   "kind": "law",
+   "enacted": "2022-06-09",
+   "published": "2022-06-10",
+   "url": "https://sapl.al.al.leg.br/norma/2296",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-057": {
+   "label": "Lei Complementar nº 57, de 2022",
+   "title": "ALTERA A LEI COMPLEMENTAR Nº 15, DE 22 DE NOVEMBRO DE 1996 E A LEI COMPLEMENTAR Nº 34, DE 26 DE JULHO DE 2012.",
+   "kind": "law",
+   "enacted": "2022-10-24",
+   "published": "2022-10-26",
+   "url": "https://sapl.al.al.leg.br/norma/2372",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-058": {
+   "label": "Lei Complementar nº 58, de 2022",
+   "title": "DÁ TRATAMENTO IGUALITÁRIO AOS SERVIDORES PÚBLICOS CONTEMPLADOS NOS PARÁGRAFOS 8º E 9º DO ART. 244 DA CONSTITUIÇÃO DO ESTADO DE ALAGOAS QUANTO A APLICAÇÃO DO SISTEMA DE REMUNERAÇÃO DA POLÍCIA PENAL DO ESTADO DE ALAGOAS E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2022-11-08",
+   "published": "2022-11-08",
+   "url": "https://sapl.al.al.leg.br/norma/2373",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2023-059": {
+   "label": "Lei Complementar nº 59, de 2023",
+   "title": "ALTERA A LEI COMPLEMENTAR Nº 15, DE 22 DE NOVEMBRO DE 1996, A LEI COMPLEMENTAR Nº 34, DE 26 DE JULHO DE 2012 E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2023-07-06",
+   "published": "2023-07-06",
+   "url": "https://sapl.al.al.leg.br/norma/2549",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2019-051",
+   "short": "LC 51/2019",
+   "title": "Lei Complementar nº 51, de 2019",
+   "url": "https://sapl.al.al.leg.br/norma/1793",
+   "first_law": "lc-2019-051",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-12-20",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2019/1793/lei_complementar_no_51_de_19_de_dezembro_de_2019_.pdf",
+     "sha256": "13dbb4f9f0b09b4267dd576987472424fb41c28e607d7b0ce5ec6ae5b9cb0d02",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 51, DE 19 DE DEZEMBRO DE 2019.\nDISPÕE SOBRE A REVOGAÇÃO DAS LEIS COMPLEMENTARES ESTADUAIS, NA FORMA QUE MENCIONA.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam revogadas as Leis Complementares Estaduais nºs 49, de 24 de julho de 2019; 48, de 11 de junho de 2019; 39, de 8 de agosto de 2013; 36, de 26 de julho de 2012; 35, de 26 de julho de 2012; 33, de 11 de maio de 2012; 32, de 5 de janeiro de 2012; 31, de 15 de dezembro de 2011; e 30, de 15 de dezembro de 2011.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 19 de dezembro de 2019, 203º da Emancipação Política e 131º da República.\nJOSÉ RENAN VASCONCELOS CALHEIROS FILHO\nGovernador\nEste texto não substitui o publicado no DOE do dia 20.12.2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 51, de 2019; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-053",
+   "short": "LC 53/2022",
+   "title": "Lei Complementar nº 53, de 2022",
+   "url": "https://sapl.al.al.leg.br/norma/2279",
+   "first_law": "lc-2022-053",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-05-03",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2022/2279/lei_complementar_no_53_de_30_de_abril_de_2021.pdf",
+     "sha256": "78b0fa27679e019276feebc3de36c0356a97b5f711320ab30848058585541931",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 53, DE 30 DE ABRIL DE 2021.\nALTERA A LEI COMPLEMENTAR Nº 29, 1º DE DEZEMBRO DE 2011, E DÁ OUTRAS PROVIDÊNCIAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os arts. 8º, 32, 47, 48, 76, 80, 82, 83, 84, 88 e 97 da Lei Complementar Estadual nº 29, de 1º de dezembro de 2011, passar a vigorar com a seguinte redação:\n“Art. 8º A Defensoria Pública Geral do Estado é integrada pelos seguintes órgãos:\n(...)\n§ 2º Ficam criados órgãos auxiliares de atuação coletiva, formados por comissões, grupos de trabalho e grupos de força tarefa. (AC)\n§ 3º As comissões, permanentes ou temporárias, terão sua instituição vinculada à realização de objetivos ou atividades administrativas. (AC)\n§ 4º Os grupos de trabalho possuem caráter temporário, por prazo a ser definido em cada caso pelo Defensor Público-Geral do Estado, e serão constituídos para garantir a atuação da Defensoria Pública nas comarcas em que os Defensores, eventualmente, não estejam exercendo suas funções por causa de férias, afastamentos ou por qualquer outro motivo. (AC)\n§ 5º Os grupos de força tarefa possuem caráter permanente e serão constituídos para prestar apoio aos órgãos de execução e de atuação, em matérias predefinidas pelo Defensor Público-Geral.” (AC)\n(...)\n“Art. 32. Aos Defensores Públicos, no desempenho de suas funções, observado o disposto no art. 7º desta Lei Complementar, caberá:\n(...)\nParágrafo único. O Defensor Público designado para atuar nos órgãos de Auxílio e de Apoio Administrativo não se afastará de suas funções ordinárias, salvo casa de necessidade de seu afastamento, por decisão do Defensor Público-Geral.” (NR)\n(...)\n“Art. 47. O Conselho Superior, mediante resolução, definirá os padrões de lotação dos órgãos de atuação da Defensoria Pública do Estado, bem como as regras relativas à substituição de defensores públicos nos casos de férias e afastamentos.\nParágrafo único. As lotações dos Órgãos de Execução da Defensoria Pública do Estado de Alagoas obedecerão aos dispostos no Anexo I desta Lei.” (AC)\n“Art. 48. Fica assegurado aos Defensores Públicos nomeados para cargo inicial da carreira, o direito de escolha do local de lotação (ou órgão de atuação) disponibilizado por ato do Defensor Público-Geral, obedecida a ordem de classificação no concurso e observado o disposto no parágrafo único do art. 47 desta Lei.” (NR)\n(...)\n“Art. 76. O cargo de Defensor Público será remunerado, exclusivamente, sob a forma de subsídio mensal, fixado em parcela única, sendo vedados acréscimos de qualquer gratificação, adicional, abono, prêmio, verba de representação ou qualquer outra espécie remuneratória, ressalvadas as verbas de natureza indenizatória e as decorrentes do exercício de cargo em comissão e função de confiança.\n§ 1º (VETADO). (NR)\n§ 2º (VETADO).” (AC)\n(...)\n“Art. 80. (VETADO).” (NR)\n(...)\n“Art. 82. Os Defensores Públicos do Estado terão direito a férias anuais de 60 (sessenta) dias.\n(...)\n§ 4º Na organização da escala de férias, o Corregedor-Geral conciliará as exigências do serviço com as necessidades dos membros da Defensoria Pública, consideradas as sugestões que lhe forem remetidas até 31 de outubro de cada ano. (AC)\n§ 5º As férias não poderão ser fracionadas em períodos inferiores a 10 (dez) dias, e somente poderão ser acumuladas por imperiosa necessidade de serviço, pelo máximo de 2 (dois) anos. (AC)\n§ 6º O direito a férias somente será adquirido após o primeiro ano de efetivo exercício.” (AC)\n“Art. 83. O membro da Defensoria Pública terá direito a receber adiantadamente a remuneração correspondente ao adicional de férias.” (NR)\n“Art. 84. O Defensor Público deverá encaminhar o pedido de férias ao Defensor-Geral acompanhado do parecer do seu respectivo coordenador, e informará ao cartório judicial sobre o fato, de tudo dando ciência ao respectivo coordenador. (NR)\n§ 1º O Defensor Público-Geral entrará em de gozo de férias comunicando o fato com uma semana de antecedência ao Conselho Superior da Defensoria Pública. (AC)\n§ 2º A não observância ao disposto no caput deste artigo prejudicará a apreciação do pedido e será considerada infração disciplinar.” (AC)\n(...)\n“Art. 88. A licença que trata o artigo anterior será concedida sem prejuízo da remuneração do cargo efetivo, até 90 (noventa) dias, podendo ser prorrogada por até 90 (noventa) dias, mediante parecer da junta médica, e excedendo estes prazos, sem remuneração. (NR)\nParágrafo único. Para os efeitos deste artigo, as licenças, pela mesma moléstia, com intervalos inferiores a 30 (trinta) dias, serão consideradas como prorrogação.” (AC)\n(...)\n“Art. 97. O Defensor Público poderá afastar-se do cargo ou das atividades do cargo para: (NR)\n(...)\n§ 4º Nas hipóteses previstas nos incisos III e IV do caput deste artigo, os afastamentos serão das atividades do cargo, com ou sem prejuízo da retribuição pecuniária, da seguinte forma: (NR)\nI – sem prejuízo da remuneração: afastando-se das atividades do cargo, exceto as de peticionamento; (AC)\nII – com prejuízo da remuneração: afastando-se integralmente das atividades do cargo;\nIII – para compensar o afastamento de todas as atividades do cargo, com exceção das de peticionamentos, o Defensor afastado receberá o dobro dos serviços, intimações e triagens, que a média dos demais defensores do respectivo órgão de atuação, devendo o coordenador tomar as providências para a efetivação deste comando; (AC)\nIV – o membro da Defensoria Pública do Estado de Alagoas que não se afastar das atividades do cargo durante a pós-graduação, poderá pleitear afastamento das atividades, sem prejuízo da remuneração, de até 3 (três) meses para elaboração de dissertação ou trabalho de final de curso de mestrado e até 4 (quatro) meses para elaboração de tese de doutorado ou pós-doutorado, desde que atendidas a conveniência do serviço, e que trate de temas de interesse da Defensoria Pública; e (AC)\nV – cabe ao Conselho Superior regulamentar o CAPÍTULO X.” (AC)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As vantagens pecuniárias previstas nesta Lei Complementar serão implementadas à medida que houver dotação orçamentária, conforme previsto no art. 179-A da Lei Complementar Estadual nº 45, de 26 de julho de 2017.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O parágrafo único do art. 8º passa a ser redigido como parágrafo primeiro do mesmo artigo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ficam revogados os § 2º do art. 76 e os §§ 1º e 2º do art. 87, ambos da Lei Complementar Estadual nº 29, de 2011, bem como as disposições em contrário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 30 de abril de 2021, 205º da Emancipação Política e 133º da República.\nJOSÉ RENAN VASCONCELOS CALHEIROS FILHO\nGovernador\nEste texto não substitui o publicado no DOE Suplementar do dia 03.05.2021.\nLEI COMPLEMENTAR Nº 53, DE 30 DE ABRIL DE 2021.\nANEXO I\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 53, de 2022; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2021-054",
+   "short": "LC 54/2021",
+   "title": "Lei Complementar nº 54, de 2021",
+   "url": "https://sapl.al.al.leg.br/norma/2280",
+   "first_law": "lc-2021-054",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-07-13",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2021/2280/lei_complementar_no_54_de_12_de_julho_de_2021.pdf",
+     "sha256": "033fb6b96b149383d45cd1ff8e31d46b806b063457cc92904dc9408d24f6b677",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 54, DE 12 DE JULHO DE 2021.\nALTERA AS LEIS COMPLEMENTARES ESTADUAIS NºS 44, DE 13 DE JUNHO DE 2017, E 52, DE 30 DE DEZEMBRO DE 2019, PARA INSTITUIR O BENEFÍCIO ESPECIAL PARA SERVIDORES ANTERIORES À CRIAÇÃO DO\nREGIME | DE | PREVIDÊNCIA\nCOMPLEMENTAR E AUTORIZAR A ALAGOAS PREVIDÊNCIA AOS FINS QUE MENCIONA, E DÁ OUTRAS PROVIDÊNCIAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei Complementar Estadual nº 44, de 2017, passa a vigorar acrescida dos dispositivos adiante indicados, com a seguinte redação:\nI – o inciso XIV, ao art. 2º:\n“Art. 2º Para efeitos desta Lei, considera-se:\n(...)\nXIV – Participante Ativo Facultativo: Pessoa física vinculada ao Patrocinador, seja na qualidade de servidor efetivo ou comissionado, ou a esses equiparados, que adere ao Plano, nos termos e condições previstas no Regulamento, sem direito a contrapartida de contribuição do Patrocinador.” (AC)\nII – o art. 5º-A:\n“Art. 5º-A. É assegurado aos servidores e membros de Poder abrangidos na hipótese do inciso II do art. 4º desta Lei o direito a um Benefício Especial, de caráter estatutário e compensatório, calculado com base nas contribuições previdenciárias estritamente da parte do servidor que foram descontadas sobre o que excede o teto do Regime Geral de Previdência Social, devidamente atualizadas pelo Índice Nacional de Preços ao Consumidor Amplo – IPCA.\n§ 1º O valor do benefício especial de que trata o caput deste artigo será pago pelo Estado de Alagoas à Entidade Fechada de Previdência Complementar – ALPREVCOMP, em conta individual de cada participante, em parcelas mensais, com o mesmo prazo de meses em que houve contribuições, ou até a sua aposentadoria concedida pelo Regime Próprio de Previdência Social – RPPS/AL, o que vier primeiro, atualizadas anualmente pelo Índice Nacional de Preços ao Consumidor Amplo – IPCA.\n§ 2º O servidor tem um prazo de 12 (doze) meses, a contar da publicação da Lei Complementar que instituiu o Benefício Especial por meio do caput deste artigo, para optar pelo referido Benefício Especial de que trata o caput deste artigo, devendo declarar expressamente a sua renúncia a qualquer outra contrapartida referente ao valor dos descontos já efetuados sobre a base de contribuição acima do limite previsto no caput do art. 5º da Lei Complementar Estadual nº 44, de 2017.\n§ 3º A contribuição estritamente do servidor a outros regimes de previdência deve ser somada ao cálculo de que trata o caput deste artigo, em razão da compensação previdenciária constante do § 9º do art. 201 da Constituição Federal e da Lei Federal nº 9.796, de 5 de maio de 1999.” (AC)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para atender às despesas decorrentes da execução desta Lei, fica o Poder Executivo autorizado a aportar recursos adicionais, inclusive na forma de subvenção econômica, para cobrir as despesas administrativas da Fundação de Previdência Complementar do Estado de Alagoas – ALPREVCOMP enquanto as taxas de administração e carregamento fixadas nos regulamentos ou nos respectivos planos de custeio dos benefícios previdenciários não forem suficientes para supri-las.\nParágrafo único. Fica autorizado o Poder Executivo a abrir créditos adicionais para o atendimento das despesas referidas no caput deste artigo, até o limite de R$ 20.000.000,00 (vinte milhões de reais).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os valores repassados pelo Poder Executivo à Fundação de Previdência Complementar do Estado de Alagoas, nos anos de 2019 e 2020, conforme o art. 18 da Lei Complementar Estadual nº 44, de 2017, serão contabilizados como subvenção econômica.\nParágrafo único. Fica o Poder Executivo, por meio da Secretaria de Estado da Fazenda – SEFAZ, autorizado a baixar o crédito no valor de R$ 10.000.000,00 (dez milhões de reais) repassados à Fundação de Previdência Complementar do Estado de Alagoas a título de adiantamento de contribuição.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os dispositivos adiante indicados da Lei Complementar Estadual nº 52, de 30 de dezembro de 2019, passam a vigorar com a seguinte redação:\nI – o inciso II, do art. 14:\n“Art. 14. As contribuições previdenciárias dos segurados ativos, aposentados e pensionistas dos Poderes Executivo, Legislativo, Judiciário, do Ministério Público do Estado de Alagoas – MPE/ AL, do Tribunal de Contas do Estado de Alagoas – TCE/AL e da Defensoria Pública do Estado de Alagoas – DPE/AL, Autarquias e Fundações, atendendo ao que determina o § 1º do art. 149 da Constituição Federal, relativamente ao RPPS/AL, vertidas em favor da ALAGOAS PREVIDÊNCIA, serão realizadas da seguinte forma: (...)\nII – os servidores aposentados e pensionistas contribuirão, mensalmente, com o percentual de 14% (catorze por cento) a incidir sobre a parcela dos proventos ou pensão que superem o limite máximo estabelecido para os benefícios do Regime Geral de Previdência Social de que trata o art. 201 da Constituição Federal.” (NR)\nII – o art. 30:\n“Art. 30. A pensão por morte concedida a dependente de segurado do RPPS/AL passa a ser equivalente a uma cota familiar de 50% (cinquenta por cento) do valor dos proventos da aposentadoria recebida na data do óbito ou do valor da totalidade da remuneração do servidor em atividade no cargo efetivo em que se deu o falecimento, até o limite máximo estabelecido para os benefícios do Regime Geral de Previdência Social, mais 70% (setenta por cento) da parcela excedente a este limite, acrescida de cotas de 10% (dez por cento) por dependente, até o máximo de 100% (cem por cento), sendo, no caso do dependente menor de 18 (dezoito) anos, a cota será de 20% (vinte por cento).” (NR)\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A Secretaria de Estado da Fazenda – SEFAZ, a ALAGOAS PREVIDÊNCIA e a Entidade Fechada de Previdência Complementar do Estado de Alagoas adotarão todas as medidas necessárias ao fiel cumprimento desta Lei Complementar.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei Complementar entra em vigor na data de sua publicação, com efeitos financeiros retroagindo a 1º de junho de 2021.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Revogam-se as disposições em contrário.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 12 de julho de 2021, 205º da Emancipação Política e 133º da República\nJOSÉ RENAN VASCONCELOS CALHEIROS FILHO\nGovernador\nEste texto não substitui o publicado no DOE Suplementar do dia 13.07.2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 54, de 2021; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-055",
+   "short": "LC 55/2022",
+   "title": "Lei Complementar nº 55, de 2022",
+   "url": "https://sapl.al.al.leg.br/norma/2281",
+   "first_law": "lc-2022-055",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-03-18",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2022/2281/lei_complementar_no_55_de_17_de_marco_de_2022.pdf",
+     "sha256": "b225e7d9b7bab9acfbce76c8c25931073ad232b9013b8aa46d00f35812363420",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 55, DE 17 DE MARÇO DE 2022.\nREVOGA A LEI COMPLEMENTAR Nº 21, DE 30 DE ABRIL DE 2002, QUE DISPÕE SOBRE A ELEIÇÃO NO ÂMBITO DO MINISTÉRIO PÚBLICO ESTADUAL – MPE/AL, PARA O CARGO DE PROCURADOR GERAL DE JUSTIÇA.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica revogada a Lei Complementar nº 21, de 30 de abril de 2002.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 17 de março de 2022, 206º da Emancipação Política e 134º da República\nJOSÉ RENAN VASCONCELOS CALHEIROS FILHO\nGovernador\nEste texto não substitui o publicado no DOE do dia 18.03.2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 55, de 2022; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-056",
+   "short": "LC 56/2022",
+   "title": "Lei Complementar nº 56, de 2022",
+   "url": "https://sapl.al.al.leg.br/norma/2296",
+   "first_law": "lc-2022-056",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-06-10",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2022/2296/lei_complementar_no_56_de_9_de_junho_de_2022.pdf",
+     "sha256": "e6b86055c7e5c335b34663beda628731dbfc57e25b9fccff72a7d6c71dab836f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 56, DE 9 DE JUNHO DE 2022.\nALTERA A LEI COMPLEMENTAR Nº 50, DE 15 DE OUTUBRO DE 2019, QUE DISPÕE SOBRE O SISTEMA GESTOR METROPOLITANO DE MACEIÓ – RMM, E DÁ OUTRAS PROVIDÊNCIAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os incisos I, II e III do caput do art. 8º, da Lei Complementar nº 50, de 15 de outubro de 2019, passam a vigorar com a seguinte redação:\n“Art. 8º A Assembleia Metropolitana, instância colegiada deliberativa do Sistema Gestor Metropolitano da RMM, será composta por:\nI – prefeitos dos 13 (treze) municípios integrantes da RMM, cujos votos terão peso conjunto de 50 (cinquenta);\nII – pelo Chefe do Poder Executivo Estadual, ou pelo Vice-Governador, ou ainda, por 1 (um) representante do Poder Executivo Estadual, indicado pelo Governador do Estado, cujo voto terá peso 50 (cinquenta); e\nIII – 2 (dois) representantes da Sociedade Civil, sem direito a voto, indicados pelo Estado.” (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os incisos I, II e III do caput do art. 14 da Lei Complementar nº 50, de 2019, passam a vigorar com a seguinte redação:\n“Art. 14. O Conselho de Desenvolvimento Metropolitano – CDM, instância executiva do Sistema Gestor Metropolitano da RMM, será composto por:\nI – pelo Chefe do Poder Executivo Estadual, ou pelo Vice-Governador, ou ainda, por 1 (um) representante do Poder Executivo Estadual, indicado pelo Governador do Estado, cujo voto terá peso 50 (cinquenta);\nII – prefeitos dos 13 (treze) Municípios integrantes da RMM, cujos votos terão peso conjunto de 50 (cinquenta); e\nIII – 2 (dois) representantes da Sociedade Civil, indicados pelo Estado, sem direito a voto.” (NR)\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O § 7º do caput do art. 8 da Lei Complementar nº 50, de 2019, passa a vigorar com a seguinte redação:\n“Art. 8º A Assembleia Metropolitana, instância colegiada deliberativa do Sistema Gestor Metropolitano da RMM, será composta por: (...)\n§ 7º A presidência da Assembleia Metropolitana, a quem compete o voto de qualidade, será eleita em reunião convocada especificamente para esse fim, com prazo de antecedência não inferior a 5 (cinco) dias, na qual a presidência caberá excepcionalmente ao Governo do Estado. (...) (NR)”\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica acrescentado o art. 22 à Lei Complementar nº 50, de 2019, com a seguinte redação:\n“Art. 22. O conteúdo disposto na presente Lei não inibe a capacidade postulatória dos Municípios integrantes da Região Metropolitana nas matérias que forem de sua competência e interesse.” (AC)\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Ficam revogados o inciso III; a alínea e do inciso IV; e o inciso IX, todos do art. 4º, o atual inciso III e o § 4º do art. 8º, bem como renumerado o atual inciso IV para III do art. 8, todos da Lei Complementar nº 50, de 2019.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Ficam revogadas as demais disposições em contrário da Lei Complementar nº 50, de 2019.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 9 de junho de 2022, 206º da Emancipação Política e 134º da República\nJOSÉ RENAN VASCONCELOS CALHEIROS FILHO\nGovernador\nEste texto não substitui o publicado no DOE do dia 10.06.2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 56, de 2022; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-057",
+   "short": "LC 57/2022",
+   "title": "Lei Complementar nº 57, de 2022",
+   "url": "https://sapl.al.al.leg.br/norma/2372",
+   "first_law": "lc-2022-057",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-26",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2022/2372/lei_complementar_no_57_de_24_de_outubro_de_2022.pdf",
+     "sha256": "8b1e4d0725a9656c3fbe0f139d24cfb307cfb76dd40922b2e3600e15baf67ff4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 57, DE 24 DE OUTUBRO DE 2022.\nALTERA A LEI COMPLEMENTAR Nº 15, DE 22 DE NOVEMBRO DE 1996 E A LEI COMPLEMENTAR Nº 34, DE 26 DE JULHO DE 2012.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O caput do art. 13 da Lei Complementar nº 15, de 22 de novembro de 1996, passa a ter a seguinte redação:\n“Art. 13. O Conselho Superior do Ministério Público é composto pelo Procurador-Geral de Justiça, que o preside, pelo Corregedor-Geral do Ministério Público, ambos como membros natos, e por cinco Procuradores de Justiça, eleitos pelos integrantes da carreira, com os seus respectivos suplentes, também Procuradores de Justiça, para um mandato de 2 (dois), permitida uma recondução, pelo mesmo processo.” (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O art. 13 da Lei Complementar nº 15, de 22 de novembro de 1996, passa a ser acrescido do § 5º, com a seguinte redação:\n“§ 5º Os membros eleitos do Conselho Superior do Ministério Público perceberão, pelo desempenho da função, a título de exercício cumulativo de atribuições, o disposto no art. 16 da Lei Complementar nº 34, de 26 de julho de 2012, com a redação dada pelo art. 1º, inciso II, da Lei Complementar nº 37, de 25 de outubro de 2012, no valor de 10% (dez por cento) do respectivo subsídio.” (AC)\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Lei Complementar Estadual nº 34, de 26 de julho de 2012, passa a contar com os artigos 10-A e 14-A com as seguintes redações:\n“Art. 10-A. Fica criada a função de Subprocurador-Geral Recursal, que será exercida por Procurador de Justiça, nomeado pelo Procurador-Geral de Justiça para o desempenho de funções delegadas.\nParágrafo único. Compete ao Subprocurador-Geral Recursal o exercício de funções delegadas do Procurador-Geral de Justiça e dos Procuradores de Justiça que aquiescerem com a delegação, tendo a atribuição de interpor recursos ordinários e extraordinários, assim como apresentar contrarrazões, com atuação no Tribunal Pleno e nos órgãos fracionários, funcionando em decisões colegiadas ou monocráticas da segunda instância.” (AC)\n“Art. 14-A. Ficam criados Escritórios Regionais, em Maceió e em Arapiraca, que serão dirigidos por Procuradores de Justiça, nomeados pelo Procurador-Geral de Justiça para o desempenho de funções de apoio técnico-jurídico relacionado à atividade finalística das Promotorias de Justiça.\n§ 1º As estruturas físicas e de pessoal de apoio, assim como as Promotorias de Justiça assistidas, serão definidos por ato do Procurador-Geral de Justiça.\n§ 2º Compete aos Escritórios Regionais a elaboração de minutas de manifestações jurídicas cíveis e criminais, judiciais e administrativas, assim como o apoio em atividades cartorárias da atividade finalística das Promotorias de Justiça, vedadas a prática de atos privativos dos órgãos de execução e designação para atuação conjunta.\n§ 3º Os Diretores dos Escritórios Regionais perceberão, pelo desempenho da função diretiva, o disposto no art. 16 da Lei Complementar nº 34, de 2012, com a redação dada pelo art. 1º, inciso II, da Lei Complementar nº 37, de 2012, no valor de 10% (dez por cento) do respectivo subsídio.” (AC)\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorres da aplicação desta Lei Complementar correrão por conta das dotações orçamentárias do Ministério Público do Estado de Alagoas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Revogam-se as disposições em contrário.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 24 de outubro de 2022, 206º da Emancipação Política e 134º da República\nPAULO SURUAGY DO AMARAL DANTAS\nGovernador\nEste texto não substitui o publicado no DOE Suplementar do dia 26.10.2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 57, de 2022; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-058",
+   "short": "LC 58/2022",
+   "title": "Lei Complementar nº 58, de 2022",
+   "url": "https://sapl.al.al.leg.br/norma/2373",
+   "first_law": "lc-2022-058",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-08",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2022/2373/lei_complementar_no_58_de_8_de_novembro_de_2022.pdf",
+     "sha256": "ad71f83b383e048a57170377fae5d7b3d9170edd0dc8d7ef1cf350b94503ca65",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 58, DE 8 DE NOVEMBRO DE 2022.\nAUTORIZA O PODER EXECUTIVO A DAR TRATAMENTO IGUALITÁRIO AOS SERVIDORES PÚBLICOS CONTEMPLADOS NOS PARÁGRAFOS 8º E 9º DO ART. 244 DA CONSTITUIÇÃO DO ESTADO DE ALAGOAS QUANTO A APLICAÇÃO DA POLÍCIA PENAL DO ESTADO DE ALAGOAS E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE\nALAGOAS, no uso das atribuições que lhe confere o § 6º da constituição Estadual, promulga a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizado o Poder Executivo a dar equidade de tratamento aos servidores públicos considerados nos parágrafos 8º e 9º do art. 244 da Constituição do Estado de Alagoas, quanto à aplicação do sistema de remuneração da Policia Penal do Estado de Alagoas.\nI – Por disposição legal todos os servidores públicos integrantes da Polícia Penal, ficarão enquadrados na Progressão do Plano de Cargos e Carreira de que tratam a Lei nº 6.682, de 10 de janeiro de 2006 e a Lei nº 7.993, de 15 de fevereiro de 2018. Pelo conjunto de atribuições e responsabilidades igualmente cometidas a todos os servidores, seja por meio de concurso público ou por meio de transformação de cargos isolados.\nII – Os efeitos decorrentes desta Lei visam reconhecer e garantir tratamento isonômico na aplicação da remuneração aos cargos isolados, resguardando seus os direitos, deveres e atribuições pertinentes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nGABINETE DA PRESIDÊNCIA DA ASSEMBLEIA LEGISLATIVA\nESTADUAL, em Maceió, em 8 de novembro de 2022.\nMARCELO VICTOR CORREIA DOS SANTOS\nPresidente\nEste texto não substitui o publicado no DOE do Poder Legislativo nº 1279 de 08.11.2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 58, de 2022; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2023-059",
+   "short": "LC 59/2023",
+   "title": "Lei Complementar nº 59, de 2023",
+   "url": "https://sapl.al.al.leg.br/norma/2549",
+   "first_law": "lc-2023-059",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-07-06",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2023/2549/lei_complementar_no_59_de_5_de_julho_de_2023.pdf",
+     "sha256": "c24f4bebfdec6dae1f5adea045111738ecdb5a961dc445fdf4ff4c976421be51",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 59, DE 5 DE JULHO DE 2022.\nALTERA A LEI COMPLEMENTAR Nº 15, DE 22 DE NOVEMBRO DE 1996, A LEI COMPLEMENTAR Nº 34, DE 26 DE JULHO DE 2012, E DÁ OUTRAS PROVIDÊNCIAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 19 da Lei Complementar nº 15, de 22 de novembro de 1996, passa a ser acrescido de um parágrafo único, com a seguinte redação:\n“Parágrafo único. Os Coordenadores das Procuradorias de Justiça serão escolhidos pelo Procurador-Geral de Justiça, dentre os Procuradores de Justiça vinculados ao respectivo órgão de execução, para um período de 2 (dois) anos, permitida a recondução.” (AC)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O caput do art. 14 da Lei Complementar nº 34, de 26 de julho de 2012, passa a ter a seguinte redação:\n“Art. 14. Em Maceió, Arapiraca, Penedo, Delmiro Gouveia, Palmeira dos Índios, Rio Largo, Santana do Ipanema, São Miguel dos Campos e União do Palmares serão escolhidos, pelo Procurador-Geral de Justiça, dentre os membros titulares e em exercício na respectiva região, um Coordenador Regional, para chefiar a administração da atividade-meio das Promotorias de Justiça, por um período de 02 (dois) anos, permitida a recondução.” (NR)\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As Coordenações das Promotorias de Justiça com atribuições idênticas e comuns entre si, quando admitidas pelo Colégio de Procuradores de Justiça, serão exercidas por um Coordenador escolhido pelo Procurador-Geral de Justiça, dentre os Promotores de Justiça titulares, para um mandato de 02 (dois) anos, permitida a recondução.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica revogado o inciso I do art. 19 da Lei Complementar nº 15, de 22 de novembro de 1996.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica revogado o § 1º do art. 14 da Lei Complementar nº 34, de 26 de julho de 2012.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O art. 5º da Lei nº 6.818, de 12 julho de 2007, fica derrogado no que for contrário ao disposto nesta Lei Complementar.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei Complementar entra em vigor na data de sua publicação..\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 5 de julho de 2023, 207º da Emancipação Política e 135º da República.\nPAULO SURUAGY DO AMARAL DANTAS\nGovernador\nEste texto não substitui o publicado no DOE do dia 06.07.2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 59, de 2023; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Leis Complementares: the SAPL of the Assembleia Legislativa lists each one with a PDF of its text (texto_integral). Scanned PDFs without a text layer are left out. A text that shows no alteration (no \"Alterada pela ...\", \"Redação dada/acrescentada/revogada pela ...\" note) is given as enacted, credited to the act and dated by its publication in the Diário Oficial do Estado as SAPL records it (or, when SAPL records no publication date, by its date), only when no later Lei Complementar listed in SAPL (its text, or for a scanned one its SAPL summary) cites it next to words of amendment or repeal. A compiled text (one that carries such notes) is given only as its text in force, credited to the Assembly, dated by the latest date its notes cite, and only when no later Lei Complementar cites it next to words of amendment or repeal after that date.",
+  "In a compiled text the superseded wordings (\"REDAÇÃO ORIGINAL: ...\", \"REDAÇÃO DADA PELA ...: ...\") are printed in small type (8 pt against 12 pt): only the body type is kept; the notes the body type carries, such as \"(Redação dada pela Lei Complementar n° 22, de 30.04.2002)\", are kept as printed. The running header of later pages (\"ESTADO DE ALAGOAS / GABINETE DO GOVERNADOR\") is left out. Lines are joined into paragraphs (a paragraph starts after a blank line or at the first-line indent); table cells on one row are separated by \" | \".",
+  "One file per Art.; headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the heading, the title, the summary (ementa) and the enacting words. Text after the last article (place, date, signatures, annexes) stays with the last article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Assembly's compiled edition."
+ ]
+}

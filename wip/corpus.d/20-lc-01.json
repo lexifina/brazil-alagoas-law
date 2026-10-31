@@ -1,0 +1,678 @@
+{
+ "country": {
+  "code": "BR-AL",
+  "name": "Alagoas",
+  "slug": "brazil-alagoas",
+  "lang": "pt",
+  "tz": "America/Maceio",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de Alagoas",
+   "email": "legislacao@al.al.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. The Emendas Constitucionais of Alagoas take effect on their publication; this record dates the compiled Constituição by the date of the latest Emenda it includes, as that Emenda prints it.",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de Alagoas (www.al.al.leg.br, SAPL sapl.al.al.leg.br). Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de Alagoas: SAPL records of the Leis Complementares and their PDFs",
+   "url": "https://www.al.al.leg.br",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Assembleia Legislativa do Estado de Alagoas (www.al.al.leg.br, SAPL sapl.al.al.leg.br). Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "8 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-1991-003": {
+   "label": "Lei Complementar nº 3, de 1991",
+   "title": "ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR Nº 01, DE 27 DE MARÇO DE 1990 E ADOTA OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "1991-07-18",
+   "published": "1991-07-19",
+   "url": "https://sapl.al.al.leg.br/norma/640",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2000-019": {
+   "label": "Lei Complementar nº 19, de 2000",
+   "title": "DISPÕE SOBRE O CONSELHO DE POLÍTICA DE RECURSOS HUMANOS.",
+   "kind": "law",
+   "enacted": "2000-07-31",
+   "published": "2000-08-01",
+   "url": "https://sapl.al.al.leg.br/norma/644",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2002-020": {
+   "label": "Lei Complementar nº 20, de 2002",
+   "title": "DISPÕE SOBRE A REESTRUTURAÇÃO DA FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE ALAGOAS - FAPEAL, INSTITUÍDA PELA LEI COMPLEMENTAR Nº 5, DE 27 DE SETEMBRO DE 1990, TRANSFORMA A SUA NATUREZA JURÍDICA DE DIREITO PRIVADO PARA DIREITO PÚBLICO E DÁ PROVIDÊNCIAS CORRELATAS.",
+   "kind": "law",
+   "enacted": "2002-04-04",
+   "published": null,
+   "url": "https://sapl.al.al.leg.br/norma/27",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2010-028": {
+   "label": "Lei Complementar nº 28, de 2010",
+   "title": "DISPÕE SOBRE A APOSENTADORIA ESPECIAL DOS SERVIDORES INTEGRANTES DAS CARREIRAS DA POLÍCIA CIVIL DE ALAGOAS, COM FUNDAMENTO NO ART. 40, § 4º, INCISO II, DA CONSTITUIÇÃO FEDERAL, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2010-09-10",
+   "published": null,
+   "url": "https://sapl.al.al.leg.br/norma/13",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2011-031": {
+   "label": "Lei Complementar nº 31, de 2011",
+   "title": "DISPÕE SOBRE A CRIAÇÃO DA REGIÃO METROPOLITANA DA ZONA DA MATA &#8211; RMZM, CRIA O CONSELHO DE DESENVOLVIMENTO E INTEGRAÇÃO DA REGIÃO METROPOLITANA DA ZONA DA MATA &#8211; RMZM, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2011-12-15",
+   "published": null,
+   "url": "https://sapl.al.al.leg.br/norma/10",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2012-032": {
+   "label": "Lei Complementar nº 32, de 2012",
+   "title": "DISPÕE SOBRE A CRIAÇÃO DA REGIÃO METROPOLITANA DE PALMEIRA DOS ÍNDIOS &#8211; RMPI, CRIA O CONSELHO DE DESENVOLVIMENTO E INTEGRAÇÃO DA REGIÃO METROPOLITANA DE PALMEIRA DOS ÍNDIOS &#8211; CRMPI E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2012-01-05",
+   "published": null,
+   "url": "https://sapl.al.al.leg.br/norma/9",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2012-033": {
+   "label": "Lei Complementar nº 33, de 2012",
+   "title": "DISPÕE SOBRE A CRIAÇÃO DA REGIÃO METROPOLITANA DO SÃO FRANCISCO &#8211; RMSF, CRIA O CONSELHO DE DESENVOLVIMENTO E INTEGRAÇÃO DA REGIÃO METROPOLITANA DO SÃO FRANCISCO &#8211; CRMSF, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2012-05-11",
+   "published": null,
+   "url": "https://sapl.al.al.leg.br/norma/8",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2012-036": {
+   "label": "Lei Complementar nº 36, de 2012",
+   "title": "DISPÕE SOBRE A CRIAÇÃO DA REGIÃO METROPOLITANA DO SERTÃO &#8211; RMS, CRIA O CONSELHO DE DESENVOLVIMENTO E INTEGRAÇÃO DA REGIÃO METROPOLITANA DO SERTÃO &#8211; CRMS, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2012-07-26",
+   "published": null,
+   "url": "https://sapl.al.al.leg.br/norma/7",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-1991-003",
+   "short": "LC 3/1991",
+   "title": "Lei Complementar nº 3, de 1991",
+   "url": "https://sapl.al.al.leg.br/norma/640",
+   "first_law": "lc-1991-003",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1991-07-19",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/1991/640/640_texto_integral.pdf",
+     "sha256": "7e5fbe55765b2d54b33e0cddf103669c9a5c7683079b00ed52e4c71e6c47e5d5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE ALAGOAS GABINETE DO GOVERNADOR\nLEI COMPLEMENTAR Nº 03, DE 18 DE JULHO DE 1991.\nALTERA DISPOSITIVOS DA LEI COMPLEMENTAR Nº 01, DE 27 DE MARÇO DE 1990 E ADOTA OUTRAS PROVIDÊNCIAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O inciso IV do art. 2º da Lei Complementar nº 01, de 27 de março de 1990, passa a viger com a seguinte redação:\n“I – (...)\nII – (...)\nIII – (...)\nIV – a arrecadação em pelo menos 01 (um) dos 05 (cinco) dos últimos exercícios financeiros em 02 (dois) milésimos da Receita Estadual de impostos.”\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Ficam supressos os §§ 2º do art. 1º e 2º do art. 3º.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O art. 5º da Lei Complementar nº 01, de 27 de março de 1990, passa a viger com a seguinte redação:\n“Art. 5º A eleição para Prefeito, Vice-Prefeito e Vereadores do novo Município, deverá ocorrer até 180 (cento e oitenta) dias após a promulgação da lei que o criou e de acordo com Resolução a ser expedida pelo Tribunal Regional Eleitoral até 30 (trinta) dias após a promulgação da referida Lei, exceto quando a data criando o novo Município vier a ocorrer a menos de 150 (cento e cinquenta) dias da data que marca os 02 (dois) primeiros anos dos mandatos das demais Administrações municipais em exercício, cabendo então à Assembléia Legislativa Estadual encaminhar lista Tríplice para nomeação pelo Governador do Estado:\n§ 1º No caso de ocorrer a eleição por Resolução do Tribunal Regional Eleitoral, a instalação do Município se dará com a posse conjunta do Prefeito, Vice-Prefeito e Vereadores, as quais deverão ocorrer até 30 (trinta) dias após a diplomação dos eleitos pelo Juízo Eleitoral.\n§ 2º A eleição do Administrador Municipal deverá ocorrer em Sessão Extraordinária 30 (trinta) dias após a promulgação da Lei que criou o Município, através de escrutínio secreto, por meio de cédula eleitoral contendo os nomes dos candidatos indicados pelos Senhores Deputados, sendo eleito o candidato que obtiver o maior número de votos válidos.\n§ 3º Os candidatos indicados pelos Senhores Deputados deverão preencher os mesmos requisitos estabelecidos pela Legislação Eleitoral para os candidatos a Prefeito nas eleições gerais.\n§ 4º Aplica-se ao Administrador de Município e seus parentes, o disposto no § 7º do art. 14 da Constituição Federal.\n§ 5º A posse do Administrador eleito deverá ocorrer em sessão solene perante a Assembléia Legislativa Estadual até 30 (trinta) dias após sua eleição.\n§ 6º O Administrador Municipal poderá ser destituído pela maioria dos 2/3 (dois terços) da Assembléia Legislativa Estadual, resguardados os seguintes preceitos:\nI – Por solicitação do Governador do Estado;\nII – Por representação de 2/3 ou mais Deputados;\nIII – Por representação popular, assinada por 1/3 (um terço) dos eleitores domiciliados ou residentes há mais de 01 (um) ano no Novo Município, com as assinaturas dos signatários reconhecidas em Cartório Público.\n§ 7º Caso ocorra a solicitação ou representação para destituição do administrador, a Assembléia Legislativa deverá se manifestar em Sessão Extraordinária especialmente convocada com esta finalidade, no prazo de 30 (trinta) dias a contar da data do recebimento da representação ou solicitação dos interessados.\n§ 8º Caso seja destituído o Administrador Municipal, o Presidente da Assembléia Legislativa na mesma sessão convocará Sessão Extraordinária para 30 (trinta) minutos após o encerramento da anterior para que seja procedida nova eleição de acordo com o que determina a presente Lei.”\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O art. 8º da Lei Complementar nº 01, de 27 de março de 1990, passa a viger com a seguinte redação:\n“Art. 8º Os encargos, bem como todas as obrigações sociais e trabalhistas, inclusive quaisquer indenização dos servidores Municipais que prestam seus serviços na área do novo Município, continuarão a ser de responsabilidade do novo Município somente a partir da data que o mesmo receber a primeira parcela dos Tributos Estaduais ou Federais, a ele devido.\nParágrafo único. O Administrador Municipal poderá requisitar perante o Prefeito do Município ou dos Prefeitos dos Municípios de origem, para serviços imediatos no novo Município, quaisquer dos funcionários do Município ou dos Municípios de origem que estiverem prestando serviço na área do novo Município.”\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O art. 9º da Lei Complementar nº 01, de 27 de março de 1990, passa a viger com a seguinte redação:\n“Art. 9º Os prédios, utensílios e mobiliários de uso público do município ou dos municípios de origem que se situarem no novo município, passarão a pertencer sem ônus ou indenização devida ao novo município, a partir da data da sanção da Lei criando o mesmo.”\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nPALÁCIO MARECHAL FLORIANO, em Maceió, 18 de julho de 1991, 103º da República.\nGERALDO BULHÕES\nCYRIDIÃO DURVAL PEIXOTO\nEste texto não substitui o publicado no DOE do dia 19.07.1991.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 3, de 1991; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2000-019",
+   "short": "LC 19/2000",
+   "title": "Lei Complementar nº 19, de 2000",
+   "url": "https://sapl.al.al.leg.br/norma/644",
+   "first_law": "lc-2000-019",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2000-08-01",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2000/644/644_texto_integral.pdf",
+     "sha256": "a75b8342d9eb8bddc8e7d64760afc443c8c6df3815fce66d519f5a005e140745",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE ALAGOAS GABINETE DO GOVERNADOR\nLEI COMPLEMENTAR Nº 19, DE 31 DE JULHO DE 2000.\nDISPÕE SOBRE O CONSELHO DE POLÍTICA DE RECURSOS HUMANOS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Conselho de Política de Recursos Humanos, previsto nos arts. 119 e 120 da Constituição Estadual, órgão superior de consulta do Governador do Estado, tem a seguinte composição:\nI – Governador do Estado;\nII – Secretário de Estado de Administração, Recursos e Patrimônio;\nIII – Secretário de Estado da Fazenda;\nIV – Secretário de Estado do Planejamento;\nV – Secretário do Gabinete Civil;\nVI – Procurador - Geral do Estado;\nVII – Comandante - Geral da Polícia Militar de Alagoas; e\nVIII – 05 (cinco) representantes dos movimentos organizados dos servidores públicos do Estado de Alagoas, escolhidos entre seus pares.\nParágrafo único. As listas dos representantes referidos no inciso VIII deverão ser encaminhadas ao Governador do Estado para designação.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Conselho de Política de Recursos Humanos tem a atribuição de prestar, ao Governador do Estado, assessoramento especializado nos assuntos relacionados:\nI – à política de gestão e desenvolvimento de Recursos Humanos do Estado de Alagoas;\nII – à gestão orçamentária e financeira da verba de pessoal do Poder Público do Estado de Alagoas.\nIII – à proposição de diretrizes e normas para execução da gestão administrativa dos servidores e empregados públicos;\nIV – à proposição de alterações na legislação específica de pessoal;\nV – aos processos de recrutamento, seleção, afastamento e demissão de pessoal para o poder público do Estado de Alagoas; e\nVI – à planificação da política remuneratória dos servidores estaduais, da Administração Direta e Indireta, acompanhamento de sua execução e avaliação de seus resultados.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Conselho de Política de Recursos Humanos funcionará em caráter permanente, com reuniões ordinárias mensais e extraordinárias quando convocadas na forma do regimento interno do colegiado.\nParágrafo único. A participação nas reuniões do Conselho de Política de Recursos Humanos não implica em nenhuma forma de pagamento aos conselheiros.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Presidência do Conselho de Política de Recursos Humanos incumbirá ao Governador do Estado, cabendo a vice-presidência ao Secretário de Estado de Administração, Recursos Humanos e Patrimônio.\nParágrafo único. O Conselho de Política de Recursos Humanos disporá de uma Secretaria de Conselho, cujo titular será servidor lotado na Secretaria de Administração, Recursos Humanos e Patrimônio, por indicação específica.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As atividades de apoio administrativo serão desenvolvidas por servidores lotados nos órgãos da Administração Direta que tenham representação no conselho, especialmente designados por seu titular.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Após instalação do Conselho de Política de Recursos Humanos, este elaborará, de imediato, o seu regimento interno, submetendo-o à homologação do Chefe do Poder Executivo.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei Complementar entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPALÁCIO MARECHAL FLORIANO PEIXOTO, em Maceió, 31 de julho de 2000, 111º da República.\nRONALDO LESSA\nGovernador\nEste texto não substitui o publicado no DOE do dia 01.08.2000.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 19, de 2000; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2002-020",
+   "short": "LC 20/2002",
+   "title": "Lei Complementar nº 20, de 2002",
+   "url": "https://sapl.al.al.leg.br/norma/27",
+   "first_law": "lc-2002-020",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2002-04-04",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2002/27/27_texto_integral.pdf",
+     "sha256": "1ee749ad4846c835f23d259196234fc9939f458db07aed136a8bd1594896c21d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE ALAGOAS GABINETE DO GOVERNADOR\nLEI COMPLEMENTAR Nº 20, DE 4 DE ABRIL DE 2002\nDISPÕE SOBRE A REESTRUTURAÇÃO DA FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE ALAGOAS - FAPEAL, INSTITUÍDA PELA LEI COMPLEMENTAR Nº 5, DE 27 DE SETEMBRO DE 1990, TRANSFORMA A SUA NATUREZA JURÍDICA DE DIREITO PRIVADO PARA DIREITO PÚBLICO E DÁ PROVIDÊNCIAS CORRELATAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I\n## DISPOSIÇÕES GERAIS\nArt. 1º A FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE ALAGOAS – FAPEAL, instituída pela Lei Complementar n.º 05, de 27 de setembro de 1990, terá natureza jurídica de Fundação de Direito Público e gozará de autonomia administrativa, financeira e patrimonial, tendo sede e foro na Capital do Estado de Alagoas e prazo de duração indeterminado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## CAPÍTULO II\n## DAS COMPETÊNCIAS E DAS VEDAÇÕES\nArt. 2º Compete à FAPEAL:\nI – conceder bolsas de estudo, auxílios financeiros e apoio especializado, visando à realização de projetos, estudos e pesquisas, individuais ou institucionais;\nII – promover o intercâmbio e a formação de pesquisadores, através da concessão ou complementação de auxílios, de bolsas de estudo ou de pesquisa, no País ou no exterior;\nIII – fiscalizar a aplicação dos auxílios que fornecer, velando para que se proceda na mais estrita conformidade com os projetos aprovados;\nIV – acompanhar e avaliar os programas de bolsas que conceder, com vistas à preparação de recursos humanos de alto nível para o desenvolvimento científico e tecnológico do Estado;\nV – promover, periodicamente, estudos sobre o estado geral da pesquisa em Alagoas e no Brasil, identificando os campos que devam receber prioridade de fomento;\nVI – manter um cadastro das pesquisas sob seu amparo, bem como das outras existentes no Estado;\nVII – promover ou subvencionar a publicação dos resultados de pesquisas, assim como a realização de eventos científicos e tecnológicos no Estado;\nVIII – assessorar o Governo do Estado na formulação de sua Política de Ciência e Tecnologia, operando como o principal executor dos programas governamentais neste setor; e\nIX – desenvolver outras atividades correlatas com as atividades da Instituição.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º É vedado à FAPEAL:\nI – criar órgãos próprios de pesquisa;\nII – assumir encargos externos à Fundação, de qualquer natureza; e\nIII – conceder auxílios financeiros para atividades administrativas de outras instituições.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## CAPÍTULO III\n## DA ORGANIZAÇÃO\nArt. 4º A FAPEAL terá a seguinte estrutura organizacional básica:\nI – ÓRGÃO COLEGIADO:\na) Conselho Superior.\nII – ÓRGÃOS DE DIREÇÃO SUPERIOR:\na) Gabinete do Presidente, integrado por:\n1. Chefia do Gabinete;\n2. Assessoria Técnica;\n3. Assessoria Jurídica; e\n4. Secretaria Administrativa.\nIII – ÓRGÃOS DE EXECUÇÃO:\na) Unidade Gestora de Ciência e Tecnologia, integrada por:\n1. Superintendência de Formação de Recursos Humanos para Ciência e Tecnologia;\n2. Superintendência de Pesquisa Científica e Tecnológica;\n3. Superintendência de Projetos Especiais;\n4. Assessoria Científica; e\n5. Secretaria Administrativa.\nb) Unidade Gestora de Tecnologia da Informação, integrada por:\n1. Superintendência de Telemática;\n2. Superintendência de Sistemas de Informação; e\n3. Secretaria Administrativa.\nc) Unidade Gestora de Controle e Desenvolvimento Institucional, integrada por:\n1. Superintendência de Controle, Acompanhamento e Avaliação de Projetos;\n2. Superintendência de Desenvolvimento Institucional; e\n3. Secretaria Administrativa.\nIV – ÓRGÃOS DE APOIO ADMINISTRATIVO\na) Diretoria Administrativa, integrada por:\n1. Assessoria de Orçamento e Finanças;\n2. Assessoria de Contabilidade e Auditoria;\n3. Gerência de Recursos Humanos;\n4. Gerência de Serviços Gerais, Material e Patrimônio; e\n5. Secretaria Administrativa.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## CAPÍTULO IV\n## DOS ÓRGÃOS E DAS ATRIBUIÇÕES\n## SEÇÃO I\n## DO CONSELHO SUPERIOR\nArt. 5º O Conselho Superior será presidido pelo Presidente da FAPEAL e compor-se-á de 11 (onze) membros, sendo membro nato o Secretário Estadual de Ciência, Tecnologia e Educação Superior, e 10 (dez) membros escolhidos pelo Governador do Estado, com a seguinte composição:\nI – 04 (quatro) membros escolhidos dentre pessoas com reconhecida experiência e atuação nas áreas a seguir especificadas:\na) 01 (um) da área de Educação, Saúde ou Meio-Ambiente;\nb) 01 (um) da área de Administração, Planejamento ou Desenvolvimento Econômico;\nc) 01 (um) da área de Ciência e Tecnologia; e\nd) 01 (um) da área de Atividades Empresariais.\nII – 06 (seis) membros possuidores do Título de Doutor ou equivalente, indicados pela comunidade científica das Instituições de Ensino e Pesquisa em regular funcionamento no Estado de Alagoas, em listas tríplices eleitas pelos respectivos pares, representando as áreas básicas do conhecimento, na forma estabelecida no Estatuto da FAPEAL.\n§ 1º Para efeito deste artigo o Título de Doutor ou equivalente deverá ser reconhecido ou revalidado por Universidade legalmente credenciada pelo Ministério da Educação e que ministre programa de doutorado equivalente.\n§ 2º Na primeira reunião do Conselho Superior que se seguir à posse do Presidente da FAPEAL, será eleito o Vice-Presidente do Conselho, dentre os pares, por maioria simples.\n§ 3º O mandato dos Conselheiros, excetuando os previstos no inciso I, será de 03 (três) anos, podendo haver uma única recondução.\n§ 4º A função de Conselheiro não será remunerada.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Compete ao Conselho Superior:\nI – elaborar e modificar o Estatuto da Fundação, submetendo-o à aprovação do Governador do Estado;\nII – aprovar o seu próprio Regimento Interno e baixar normas internas no âmbito da Instituição;\nIII – aprovar os Planos anuais de trabalho e estabelecer a política de atuação da Fundação;\nIV – apreciar e aprovar a Proposta Orçamentária anual da Fundação e suas alterações;\nV – apreciar e aprovar a prestação de contas anual da Fundação, para posterior encaminhamento aos órgãos estaduais competentes;\nVI – apreciar o Relatório anual de atividades da Fundação;\nVII – fixar o número de Assessores Científicos a serem convocados junto à comunidade científica, para os trabalhos de análise e parecer técnico sobre os projetos submetidos ao financiamento da FAPEAL; e\nVIII – exercer outras atribuições correlatas, inerentes à sua condição de órgão de deliberação superior da Instituição.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## SEÇÃO II\n## DA PRESIDÊNCIA\nArt. 7º O Presidente da FAPEAL será nomeado pelo Governador do Estado, dentre os membros do Conselho Superior indicados em lista tríplice pelo referido Conselho.\nParágrafo único. Vagando a Presidência da FAPEAL o Vice-Presidente convocará o Conselho Superior no prazo máximo de 15 (quinze) dias para a elaboração da lista tríplice prevista no caput deste artigo, encaminhando-a, de imediato, ao Governador do Estado.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º São atribuições do Presidente da FAPEAL, além de outras que lhe forem conferidas pelo Conselho Superior:\nI – representar a Fundação em juízo ou fora dele;\nII – convocar e presidir as reuniões do Conselho Superior; e\nIII – dirigir a Fundação, de acordo com os preceitos constitucionais e legais e na forma do seu Estatuto e Resoluções do Conselho Superior.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O Presidente da FAPEAL será substituído, em suas faltas e impedimentos legais, pelo Vice-Presidente do Conselho Superior.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## SEÇÃO III\n## DOS DEMAIS ÓRGÃOS DA ESTRUTURA ORGANIZACIONAL\nArt. 10. Os demais órgãos da estrutura organizacional básica prevista no art. 4° desta Lei terão o competente detalhamento estrutural, de atribuições e de normas gerais de funcionamento no Estatuto da Fundação, a ser aprovado por Decreto do Governador do Estado, observadas as regras seguintes:\nI – cada Superintendência poderá ter detalhamento estrutural de até dois setores, chefiados por servidores do Quadro Permanente da Instituição, ocupantes de Funções Gratificadas; e\nII – a Assessoria Científica prevista no inciso III, alínea “a” do item “4” do art. 4° será composta por Assessores Científicos, pesquisadores da comunidade científica do Estado, designados segundo critérios aprovados pelo Conselho Superior, sem vínculo empregatício com a Fundação.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "## CAPÍTULO V\n## DOS RECURSOS FINANCEIROS\nArt. 11. Constituirão recursos financeiros da FAPEAL:\nI – os recursos que lhe forem atribuídos pelo Estado em seus orçamentos anuais, na forma prevista na Constituição Estadual;\nII – rendas de seu patrimônio:\nIII – rendas decorrentes de prestação de serviços;\nIV – doações, legados e subvenções;\nV – recursos provenientes de convênios e contratos com órgãos públicos e privados; VI – rendimentos contratuais decorrentes da exploração de direitos sobre patentes de pesquisas realizadas com seu auxílio; e\nVII – saldos de exercícios anteriores.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "## CAPÍTULO VI\n## DO PATRIMÔNIO\nArt. 12. O patrimônio da FAPEAL é constituído de todos os bens imóveis registrados em seu nome, dos móveis que tenha obtido, assim como de outros bens que lhe forem destinados e dos que venha a adquirir.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "## CAPÍTULO VII\n## DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS\nArt. 13. Ficam criados os cargos de provimento em comissão e as funções de confiança relacionados no Anexo Único a esta Lei.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Para fins de supervisão governamental a vinculação da FAPEAL é a definida pela legislação ordinária do Estado.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. No prazo de 60 dias da publicação desta Lei Complementar a FAPEAL encaminhará ao Governador do Estado o Projeto de Estatuto da Fundação para a competente aprovação e publicação no Diário Oficial do Estado.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. É respeitado o mandato dos atuais membros do Conselho Superior da FAPEAL.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Esta Lei entrará em vigor na data de sua publicação, ficando revogada a Lei Complementar n.° 05, de 27 de setembro de 1990 e as demais disposições em contrário.\nPALÁCIO MARECHAL FLORIANO PEIXOTO, em Maceió, 4 de abril de 2002, 114º da República.\nRONALDO LESSA\nGovernador\nEste texto não substitui o publicado no DOE do dia 05.04.2002.\nANEXO ÚNICO\nLEI COMPLEMENTAR Nº 20, DE 4 DE ABRIL DE 2002.\nFUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE ALAGOAS - FAPEAL\nCargos de provimento em comissão e Funções Gratificadas\nDENOMINAÇÃO | QUANT. NÍVEL Valor R$\nPresidente da FAPEAL | 01 | SE-2 | 4.100,00\nDiretor de Unidade Gestora | 03 | SE-3 | 3.000,00\nSuperintendente | 07 | DS-1 | 2.276,00\nChefe de Gabinete | 01 | DS-2 | 1.517,00\nDiretor da Diretoria de Administração | 01 | DS-2 | 1.517,00\nSecretário Administrativo | 05 | DI | 509,00\nAssessor Técnico | 02 | AS-1 | 1.149,00\nAssessor Jurídico | 01 | AS-1 | 1.149,00\nAssessor de Tecnologia da Informação | 02 | AS-2 | 1.008,00\nAssessor de Orçamento e Finanças | 01 | AS-1 | 1.149,00\nAssessor de Contabilidade e Auditoria | 01 | AS-1 | 1.149,00\nGerente de Recursos Humanos | 01 | DS-4 | 780,00\nGerente de Serviços Gerais, Material e Patrimônio | 01 | DS-4 | 780,00\nChefe de Setor | 10 | FG-2 | 237,00\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 20, de 2002; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2010-028",
+   "short": "LC 28/2010",
+   "title": "Lei Complementar nº 28, de 2010",
+   "url": "https://sapl.al.al.leg.br/norma/13",
+   "first_law": "lc-2010-028",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2010-09-10",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2010/13/13_texto_integral.pdf",
+     "sha256": "753cfbdafcdaa89e45c38cb6a2db50bbf1e686623a64ca59372bea859ab5e379",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE ALAGOAS GABINETE DO GOVERNADOR\nLEI COMPLEMENTAR Nº 28, DE 10 DE SETEMBRO DE 2010.\nDISPÕE SOBRE A APOSENTADORIA ESPECIAL DOS SERVIDORES INTEGRANTES DAS CARREIRAS DA POLÍCIA CIVIL DE ALAGOAS, COM FUNDAMENTO NO ART. 40, § 4º, INCISO II, DA CONSTITUIÇÃO FEDERAL, E DÁ OUTRAS PROVIDÊNCIAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo do Estado de Alagoas decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Para a obtenção da aposentadoria especial, de que trata esta Lei Complementar, os servidores que integram as Carreiras do Quadro da Polícia Civil do Estado de Alagoas, deverão se aposentar, com proventos integrais, após 30 (trinta) anos de contribuição, desde que contem com pelo menos 20 (vinte) anos de efetiva atividade de risco.\nParágrafo único. VETADO\nI – VETADO\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São consideradas atividades de risco:\nI – as exercidas pelo Policial Civil em decorrência das atribuições de seu cargo efetivo; e\nII – outras exercidas pelo Policial Civil, no âmbito da Secretaria de Estado da Defesa Social e dos órgãos que lhe são vinculados.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para os efeitos desta Lei Complementar são abrangidos os servidores ocupantes do Quadro de Pessoal da Polícia Civil, abaixo descritos:\nI – Delegado de Carreira;\nII – Agente de Polícia;\nIII – Agente Policial Motorista;\nIV – Carcereiro;\nV – Escrevente Policial;\nVI – Escrivão de Polícia;\nVII – Fiscal de Guarda de Presídio;\nVIII – Fotógrafo Policial;\nIX – Guarda de Presídio; e\nX – Agente Policial Feminino.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor 365 (trezentos e sessenta e cinco) dias após a sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Revogam-se as disposições em contrário.\nPALÁCIO REPÚBLICA DOS PALMARES, Maceió, 10 de setembro de 2010, 194° da Emancipação Política e 122° da República.\nJOSÉ WANDERLEY NETO\nVice-Governador, no exercício do cargo de Governador do Estado\nEste texto não substitui o publicado no DOE do dia 13.09.2010, republicada no DOE do dia 17.09.2010 e no DOE PARTE II do dia 30.12.2011.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 28, de 2010; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2011-031",
+   "short": "LC 31/2011",
+   "title": "Lei Complementar nº 31, de 2011",
+   "url": "https://sapl.al.al.leg.br/norma/10",
+   "first_law": "lc-2011-031",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2011-12-15",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2011/10/10_texto_integral.pdf",
+     "sha256": "00d1fb2a6464a2f5cdff37fce3ca7e7ff7d65f4a3be2efa5c9184d38921f1dca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE ALAGOAS GABINETE DO GOVERNADOR\nLEI COMPLEMENTAR Nº 31, DE 15 DE DEZEMBRO DE 2011.\nDISPÕE SOBRE A CRIAÇÃO DA REGIÃO METROPOLITANA DA ZONA DA MATA – RMZM, CRIA O CONSELHO DE DESENVOLVIMENTO E INTEGRAÇÃO DA REGIÃO METROPOLITANA DA ZONA DA MATA – RMZM, E DÁ OUTRAS PROVIDÊNCIAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criada a Região Metropolitana da Zona da Mata – RMZM, face ao que dispõe o art. 41 da Constituição Estadual, constituída pelo agrupamento dos Municípios de Branquinha, Campestre, Colônia Leopoldina, Flexeiras, Jacuípe, Joaquim Gomes, Jundiá, Matriz do Camaragibe, Murici, Novo Lino, Porto Calvo, São Luiz do Quitunde, União dos Palmares, São José da Laje, Santana do Mundaú e Ibateguara.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Região Metropolitana da Zona da Mata, unidade organizacional, geoeconômica, social e cultural, só poderá ser ampliada se atendido os requisitos básicos, verificados entre o âmbito metropolitano e sua área de influência, que são as seguintes:\nI – tendência de conurbação;\nII – necessidade de organização, planejamento e execução de funções públicas de interesse comum; e\nIII – existência de relação de integração de natureza socioeconômica ou de serviços.\n§ 1º O território da Região Metropolitana da Zona da Mata será automaticamente ampliado, havendo absorção de área desmembrada, fusão ou incorporação de qualquer dos Municípios referidos no art. 1º desta Lei, com município adjacente ali não referido, ou de distritos deles emancipados.\n§ 2º Para efeito de organização, planejamento e execução de funções públicas de interesse comum afeta a dois ou mais municípios integrantes do espaço territorial metropolitano e que exijam ação conjunta dos entes públicos, a Região Metropolitana da Zona da Mata poderá ser dividida em sub-regiões.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As funções públicas de interesse comum de que trata o art. 1º desta Lei compreendem:\na) planejamento, em nível global ou setorial de questões territoriais, ambientais, econômicos, culturais, sociais e institucionais;\nb) execução de obras e implantação, operação e manutenção de serviços públicos; e\nc) supervisão, controle e avaliação da eficácia da ação pública metropolitana.\nParágrafo único. As funções públicas de interesse comum de que trata este artigo serão exercidos por campos de atuação, especialmente:\nI – no estabelecimento de políticas públicas e diretrizes de desenvolvimento e de referenciais de desempenho dos serviços;\nII – na ordenação territorial de atividades, compreendendo o planejamento físico-territorial, a estruturação urbana, o movimento de terras, o parcelamento, o uso e a ocupação do solo;\nIII – no desenvolvimento econômico e social, com ênfase na produção e na geração de emprego e distribuição de renda;\nIV – na infraestrutura econômica relativa, entre outros, a insumos energéticos, comunicações, terminais, entrepostos, rodovias e ferrovias;\nV – no sistema viário de trânsito, nos transportes e no tráfego de bens e pessoas;\nVI – na captação, na adução e na distribuição de água potável;\nVII – na coleta, no transporte, no tratamento e na destinação final dos esgotos sanitários;\nVIII – na macrodrenagem das águas superficiais;\nIX – na destinação final e no tratamento dos resíduos sólidos;\nX – na política da oferta habitacional de interesse social;\nXI – na educação e na capacitação dos recursos humanos;\nXII – na saúde e na nutrição; e\nXIII – na segurança pública.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Declarado o interesse comum de dois ou mais municípios integrantes da Região Metropolitana da Zona da Mata, a execução das funções públicas dar-se-á de forma compartilhada pelos respectivos municípios e com interveniência/cooperação do Estado.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica criado o Conselho de Desenvolvimento e Integração da Região Metropolitana da Zona da Mata – RMZM, para adequação administrativa dos interesses metropolitanos e do apoio aos agentes responsáveis pela execução das funções públicas de interesse comum, que será regulado mediante Decreto do Chefe do Poder Executivo, competindo-lhe:\nI – aprovar o Plano Diretor de Desenvolvimento Metropolitano – PDDM, da RMZM e todos os demais planos, programas e projetos indispensáveis à execução das funções públicas de interesse comum metropolitano;\nII – definir as atividades, empreendimentos e sentidos admitidos como funções de interesse comum metropolitano;\nIII – criar Câmaras Técnicas Setoriais, estabelecendo suas atribuições e competências; e\nIV – elaborar seu regime interno.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Conselho de Desenvolvimento e Integração da Região Metropolitana da Zona da Mata – RMZM será composto pelos prefeitos dos municípios que integram a Região Metropolitana da Zona da Mata e pelos titulares da Secretara de Estado do Planejamento e do Orçamento, Secretaria de Estado da Fazenda, Secretaria de Estado da Infraestrutura, Secretaria de Estado da Agricultura e do Desenvolvimento Agrário, da Secretaria de Estado do Desenvolvimento Econômico, Energia e Logística, da Secretaria de Estado da Saúde, da Secretaria de Estado do Meio Ambiente e dos Recursos Hídricos, da Secretaria de Estado do Trabalho, do Emprego e da Renda, da Secretaria de Estado da Educação e do Esporte, da Secretaria de Estado da Assistência e do Desenvolvimento Social e da Secretaria de Estado da Defesa Social.\n§ 1º A atividade de Conselheiro é considerada serviço relevante e não ensejará percepção de remuneração.\n§ 2º a presidência do Conselho de Desenvolvimento e Integração da Região Metropolitana da Zona da Mata – RMZM será exercida por um dos prefeitos dos municípios que integram a região e sua eleição se dará exclusivamente dentre os referidos prefeitos.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Poder Executivo regulamentará as matérias de que trata esta Lei Complementar, mediante a expedição das normas necessárias as seu fiel cumprimento.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Revogam-se as disposições em contrário.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 15 de dezembro de 2011, 195º da Emancipação Política e 123º da República.\nTEOTONIO VILELA FILHO\nGovernador\nEste texto não substitui o publicado no DOE do dia 16.12.2011.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 31, de 2011; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2012-032",
+   "short": "LC 32/2012",
+   "title": "Lei Complementar nº 32, de 2012",
+   "url": "https://sapl.al.al.leg.br/norma/9",
+   "first_law": "lc-2012-032",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2012-01-05",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2012/9/9_texto_integral.pdf",
+     "sha256": "ee8a9e15a2f15c5c298b9d4d7ce5837e70c01ffa2ec1e6accf079bbe50f9fbc2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE ALAGOAS GABINETE DO GOVERNADOR\nLEI COMPLEMENTAR Nº 32, DE 5 DE JANEIRO DE 2012.\nDISPÕE SOBRE A CRIAÇÃO DA REGIÃO METROPOLITANA DE PALMEIRA DOS ÍNDIOS – RMPI, CRIA O CONSELHO DE DESENVOLVIMENTO E INTEGRAÇÃO DA REGIÃO METROPOLITANA DE PALMEIRA DOS ÍNDIOS – CRMPI E DÁ OUTRAS PROVIDÊNCIAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criada a Região Metropolitana de Palmeira dos Índios – RMPI, face ao que dispõe o art. 41 da Constituição Estadual, constituída pelo agrupamento dos Municípios de Palmeira dos Índios, Igaci, Estrela de Alagoas, Cacimbinhas, Minador do Negrão, Belém e Major Izidoro, para integrar a organização, o planejamento e a execução de funções públicas de interesse comum.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Região Metropolitana de Palmeira dos Índios – RMPI, unidade organizacional, geoeconômica, social e cultural, só poderá ser ampliada se atendido os requisitos básicos, verificados entre o âmbito metropolitano e sua área de influência, que são os seguintes:\nI – tendência de conurbação;\nII – necessidade de organização, planejamento e execução de funções públicas de interesse comum; e\nIII – existência de relação de integração de natureza socioeconômica ou de serviços.\n§ 1º O território da Região Metropolitana de Palmeira dos Índios – RMPI será automaticamente ampliado, havendo absorção de área desmembrada, fusão ou incorporação de qualquer dos Municípios referidos no art. 1º desta Lei Complementar, com Município adjacente ali não referido, ou de distritos deles emancipados.\n§ 2º Para efeito de organização, planejamento e execução de funções públicas de interesse comum afeta a dois ou mais Municípios integrantes do espaço territorial metropolitano e que exijam ação conjunta dos entes públicos, a Região Metropolitana de Palmeira dos Índios – RMPI poderá ser dividida em sub-regiões.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As funções públicas de interesse comum, de que trata o art. 1º desta Lei Complementar, compreendem:\na) planejamento, em nível global ou setorial de questões territoriais, ambientais, econômicas, culturais, sociais e institucionais;\nb) execução de obras e implantação, operação e manutenção de serviços públicos; e\nc) supervisão, controle e avaliação da eficácia da ação pública metropolitana.\nParágrafo único. As funções públicas de interesse comum de que trata este artigo serão exercidas por campos de atuação, especialmente:\nI – no estabelecimento de políticas e diretrizes de desenvolvimento e de referenciais de desempenho dos serviços;\nII – na ordenação territorial de atividades, compreendendo o planejamento físico-territorial, a estruturação urbana, o movimento de terras, o parcelamento, o uso e a ocupação do solo;\nIII – no desenvolvimento econômico e social, com ênfase na produção e na geração de emprego e distribuição de renda;\nIV – na infraestrutura econômica relativa, entre outros, a insumos energéticos, comunicações, terminais, entrepostos, rodovias e ferrovias;\nV – no sistema viário de trânsito, nos transportes e no tráfego de bens e pessoas;\nVI – na captação, na adução e na distribuição de água potável;\nVII – na coleta, no transporte, no tratamento e na destinação final dos esgotos sanitários;\nVIII – na macrodrenagem das águas superficiais;\nIX – na destinação final e no tratamento dos resíduos sólidos;\nX – na política da oferta habitacional de interesse social;\nXI – na educação e na capacitação dos recursos humanos;\nXII – na saúde e na nutrição; e\nXIII – na segurança pública.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Declarado o interesse comum de dois ou mais Municípios integrantes da Região Metropolitana de Palmeira dos Índios – RMPI, a execução das funções públicas dar-se-á de forma compartilhada pelos respectivos Municípios e com interveniência/cooperação do Estado.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica criado o Conselho de Desenvolvimento e Integração da Região Metropolitana de Palmeira dos Índios – CRMPI para adequação administrativa dos interesses metropolitanos e do apoio aos agentes responsáveis pela execução das funções públicas de interesse comum, que será regulado mediante decreto do Chefe do Poder Executivo, competindo-lhe:\nI – aprovar o Plano Diretor de Desenvolvimento Metropolitano – PDDM, da RMPI e todos os demais planos, programas e projetos indispensáveis à execução das funções públicas de interesse comum metropolitano;\nII – definir as atividades, empreendimentos e serviços admitidos como funções de interesse comum metropolitano;\nIII – criar Câmaras Técnicas Setoriais, estabelecendo suas atribuições e competências; e\nIV – elaborar seu regime interno.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Conselho de Desenvolvimento e Integração da Região Metropolitana de Palmeira dos Índios – CRMPI será composto pelos Prefeitos dos Municípios que integram a Região Metropolitana do Vale do Paraíba e pelos titulares da Secretaria de Estado do Planejamento e do Desenvolvimento Econômico, da Secretaria de Estado da Fazenda, da Secretaria de Estado da Infraestrutura, da Secretaria de Estado da Agricultura e do Desenvolvimento Agrário, da Secretaria de Estado da Saúde, da Secretaria de Estado do Meio Ambiente e dos Recursos Hídricos, da Secretaria de Estado do Trabalho, do Emprego e Qualificação Profissional, da Secretaria de Estado da Educação e do Esporte, da Secretaria de Estado da Assistência e Desenvolvimento Social, da Secretaria de Estado da Defesa Social e um representante indicado pela Assembleia Legislativa do Estado de Alagoas.\n§ 1º A atividade de conselheiro é considerada serviço relevante e não ensejará percepção de remuneração.\n§ 2º A presidência do Conselho de Desenvolvimento e Integração da Região Metropolitana de Palmeira dos Índios – CRMPI será exercida por um dos Prefeitos dos Municípios que integram a região e sua eleição se dará exclusivamente dentre os referidos Prefeitos.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Poder Executivo regulamentará as matérias de que trata esta Lei Complementar, mediante a expedição das normas necessárias ao seu fiel cumprimento.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º As cidades de Palmeira dos Índios, Igaci, Estrela de Alagoas e Belém ficam excluídas da Região Metropolitana do Agreste, passando a integrar a Região Metropolitana de Palmeira dos Índios – RMPI.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Revogam-se as disposições em contrário.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 5 de janeiro de 2012, 196º da Emancipação Política e 124º da República.\nTEOTONIO VILELA FILHO\nGovernador\nPublicada no DOE do dia 6 / 1 / 2012.\nERRATA: Publicada no Diário Oficial do dia 9 de janeiro de 2012.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 32, de 2012; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2012-033",
+   "short": "LC 33/2012",
+   "title": "Lei Complementar nº 33, de 2012",
+   "url": "https://sapl.al.al.leg.br/norma/8",
+   "first_law": "lc-2012-033",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2012-05-11",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2012/8/8_texto_integral.pdf",
+     "sha256": "c82396b55b654fa6ba57319d17e15f310eb2af9a078e6651f47e4ffdc325dd58",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE ALAGOAS GABINETE DO GOVERNADOR\nLEI COMPLEMENTAR Nº 33, DE 11 DE MAIO DE 2012.\nDISPÕE SOBRE A CRIAÇÃO DA REGIÃO METROPOLITANA DO SÃO FRANCISCO – RMSF, CRIA O CONSELHO DE DESENVOLVIMENTO E INTEGRAÇÃO DA REGIÃO METROPOLITANA DO SÃO FRANCISCO – CRMSF, E DÁ OUTRAS PROVIDÊNCIAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criada a Região Metropolitana do São Francisco – RMSF, face ao que dispõe o art. 41 da Constituição Estadual, constituída pelo agrupamento dos Municípios de Penedo, Piaçabuçu, Feliz Deserto, Igreja Nova e Porto Real do Colégio, para integrar a organização, o planejamento e a execução de funções públicas de interesse comum.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Região Metropolitana do São Francisco – RMSF, unidade organizacional, geoeconômica, social e cultural, só poderá ser ampliada se atendido os requisitos básicos, verificados entre o âmbito metropolitano e sua área de influência, que são os seguintes:\nI – tendência de conurbação;\nII – necessidade de organização, planejamento e execução de funções públicas de interesse comum; e\nIII – existência de relação de integração de natureza socioeconômica ou de serviços.\n§ 1º O território da Região Metropolitana do São Francisco – RMSF será automaticamente ampliado, havendo absorção de área desmembrada, fusão ou incorporação de qualquer dos Municípios referidos no art. 1º desta Lei Complementar, com Município adjacente ali não referido, ou de distritos deles emancipados.\n§ 2º Para efeito de organização, planejamento e execução de funções públicas de interesse comum afeta a dois ou mais Municípios integrantes do espaço territorial metropolitano e que exijam ação conjunta dos entes públicos, a Região Metropolitana do São Francisco – RMSF poderá ser dividida em sub-regiões.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As funções públicas de interesse comum, de que trata o art. 1º desta Lei Complementar, compreendem:\na) planejamento, em nível global ou setorial de questões territoriais, ambientais, econômicas, culturais, sociais e institucionais;\nb) execução de obras e implantação, operação e manutenção de serviços públicos; e\nc) supervisão, controle e avaliação da eficácia da ação pública metropolitana.\nParágrafo único. As funções públicas de interesse comum de que trata este artigo serão exercidas por campos de atuação, especialmente:\nI – no estabelecimento de políticas e diretrizes de desenvolvimento e de referenciais de desempenho dos serviços;\nII – na ordenação territorial de atividades, compreendendo o planejamento físico-territorial, a estruturação urbana, o movimento de terras, o parcelamento, o uso e a ocupação do solo;\nIII – no desenvolvimento econômico e social, com ênfase na produção e na geração de emprego e distribuição de renda;\nIV – na infraestrutura econômica relativa, entre outros, a insumos energéticos, comunicações, terminais, entrepostos, rodovias e ferrovias;\nV – no sistema viário de trânsito, nos transportes e no tráfego de bens e pessoas;\nVI – na captação, na adução e na distribuição de água potável;\nVII – na coleta, no transporte, no tratamento e na destinação final dos esgotos sanitários;\nVIII – na macrodrenagem das águas superficiais;\nIX – na destinação final e no tratamento dos resíduos sólidos;\nX – na política da oferta habitacional de interesse social;\nXI – na educação e na capacitação dos recursos humanos;\nXII – na saúde e na nutrição; e\nXIII – na segurança pública.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Declarado o interesse comum de dois ou mais Municípios integrantes da Região Metropolitana do São Francisco – RMSF, a execução das funções públicas dar-se-á de forma compartilhada pelos respectivos Municípios e com interveniência/cooperação do Estado.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica criado o Conselho de Desenvolvimento e Integração da Região Metropolitana do São Francisco – CRMSF para adequação administrativa dos interesses metropolitanos e do apoio aos agentes responsáveis pela execução das funções públicas de interesse comum, que será regulado mediante decreto do Chefe do Poder Executivo, competindo-lhe:\nI – aprovar o Plano Diretor de Desenvolvimento Metropolitano – PDDM, da RMSF e todos os demais planos, programas e projetos indispensáveis à execução das funções públicas de interesse comum metropolitano;\nII – definir as atividades, empreendimentos e serviços admitidos como funções de interesse comum metropolitano;\nIII – criar Câmaras Técnicas Setoriais, estabelecendo suas atribuições e competências; e\nIV – elaborar seu regime interno.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Conselho de Desenvolvimento e Integração da Região Metropolitana do São Francisco – CRMSF será composto pelos Prefeitos dos Municípios que o integram e pelos titulares da Secretaria de Estado do Planejamento e do Desenvolvimento Econômico, da Secretaria de Estado da Fazenda, da Secretaria de Estado da Infraestrutura, da Secretaria de Estado da Agricultura e do Desenvolvimento Agrário, da Secretaria de Estado da Saúde, da Secretaria de Estado do Meio Ambiente e dos Recursos Hídricos, da Secretaria de Estado do Trabalho, do Emprego e Qualificação Profissional, da Secretaria de Estado da Educação e do Esporte, da Secretaria de Estado da Assistência e Desenvolvimento Social, da Secretaria de Estado da Defesa Social e um representante indicado pela Assembleia Legislativa do Estado de Alagoas.\n§ 1º A atividade de conselheiro é considerada serviço relevante e não ensejará percepção de remuneração.\n§ 2º A presidência do Conselho de Desenvolvimento e Integração da Região Metropolitana do São Francisco – CRMSF será exercida por um dos Prefeitos dos Municípios que integram a região e sua eleição se dará exclusivamente dentre os referidos Prefeitos.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Poder Executivo regulamentará as matérias de que trata esta Lei Complementar, mediante a expedição das normas necessárias ao seu fiel cumprimento.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Revogam-se as disposições em contrário.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 11 de maio de 2012, 196º da Emancipação Política e 124º da República.\nTEOTONIO VILELA FILHO\nGovernador\nEste texto não substitui o publicado no DOE do dia 14.05.2012.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 33, de 2012; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2012-036",
+   "short": "LC 36/2012",
+   "title": "Lei Complementar nº 36, de 2012",
+   "url": "https://sapl.al.al.leg.br/norma/7",
+   "first_law": "lc-2012-036",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2012-07-26",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2012/7/7_texto_integral.pdf",
+     "sha256": "c8c6e5b45b8177ba9e181d64f6b6ef37f6dc94e5ca1d64294261134d8f62eca5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE ALAGOAS GABINETE DO GOVERNADOR\nLEI COMPLEMENTAR Nº 36, DE 26 DE JULHO DE 2012.\nDISPÕE SOBRE A CRIAÇÃO DA REGIÃO METROPOLITANA DO SERTÃO – RMS,\nCRIA | O | CONSELHO | DE\nDESENVOLVIMENTO E INTEGRAÇÃO DA REGIÃO METROPOLITANA DO SERTÃO – CRMS, E DÁ OUTRAS PROVIDÊNCIAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criada a Região Metropolitana do Sertão – RMS, face ao que dispõe o art. 41 da Constituição Estadual, constituída pelo agrupamento dos Municípios de Delmiro Gouveia, Pariconha, Água Branca, Olho D’Água do Casado, Piranhas, Mata Grande e Inhapi, para integrar a organização, o planejamento e a execução de funções públicas de interesse comum.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Região Metropolitana do Sertão – RMS unidade organizacional geoeconômica, social e cultural, só poderá ser ampliada se atendidos os requisitos básicos, verificados entre o âmbito metropolitano e sua área de influência, que são os seguintes:\nI – tendência de conurbação;\nII – necessidade de organização, planejamento e execução de funções públicas de interesse comum; e\nIII – existência de relação de integração de natureza socioeconômica ou de serviços.\n§ 1º O território da Região Metropolitana do Sertão – RMS será automaticamente ampliado, havendo absorção de área desmembrada, fusão ou incorporação de qualquer dos municípios referidos no art. 1º desta Lei, com município adjacente ali não referido, ou de distritos deles emancipados.\n§ 2º Para efeito de organização, planejamento e execução de funções públicas de interesse comum afeta a dois ou mais municípios integrantes do espaço territorial metropolitano e que exijam ação conjunta dos entes públicos, a Região Metropolitana do Sertão – RMS poderá ser dividida em sub-regiões.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As funções públicas de interesse comum, de que trata o art. 1º desta Lei, compreendem:\nI – planejamento, em nível global ou setorial de questões territoriais, ambientais, econômicas, culturais, sociais e institucionais;\nII – execução de obras e implantação, operação e manutenção de serviços públicos; e\nIII – supervisão, controle e avaliação da eficácia da ação pública metropolitana.\nParágrafo único. As funções públicas de interesse comum de que trata este artigo serão exercidas por campos de atuação, especialmente:\nI – no estabelecimento de políticas e diretrizes de desenvolvimento e de referenciais de desempenho dos serviços;\nII – na ordenação territorial de atividades, compreendendo o planejamento físico-territorial, a estruturação urbana, o movimento de terras, o parcelamento, o uso e a ocupação do solo;\nIII – no desenvolvimento econômico e social, com ênfase na produção e na geração de emprego e distribuição de renda;\nIV – na infraestrutura econômica relativa, entre outros, a insumos energéticos, comunicações, terminais, entrepostos, rodovias e ferrovias;\nV – no sistema viário de trânsito, nos transportes e no tráfego de bens e pessoas;\nVI – na captação, na adução e na distribuição de água potável;\nVII – na coleta, no transporte, no tratamento e na destinação final dos esgotos sanitários;\nVIII – na macrodrenagem das águas superficiais;\nIX – na destinação final e no tratamento dos resíduos sólidos;\nX – na política da oferta habitacional de interesse social;\nXI – na educação e na capacitação dos recursos humanos;\nXII – na saúde e na nutrição; e\nXIII – na segurança pública.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Declarado o interesse comum de dois ou mais municípios integrantes da Região Metropolitana do Sertão – RMS, a execução das funções públicas dar-se-á de forma compartilhada pelos respectivos municípios e com interveniência/cooperação do Estado.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica criado o Conselho de Desenvolvimento e Integração da Região Metropolitana do Sertão – CRMS, para adequação administrativa dos interesses metropolitanos e do apoio aos agentes responsáveis pela execução das funções públicas de interesse comum, que será regulado mediante decreto do Chefe do Poder Executivo, competindo-lhe:\nI – aprovar o Plano Diretor de Desenvolvimento Metropolitano – PDDM, da RMS e todos os demais planos, programas e projetos indispensáveis à execução das funções públicas de interesse comum metropolitano;\nII – definir as atividades, empreendimentos e serviços admitidos como funções de interesse comum metropolitano;\nIII – criar Câmaras Técnicas Setoriais, estabelecendo suas atribuições e competências; e\nIV – elaborar seu regimento interno.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Conselho de Desenvolvimento e Integração da Região Metropolitana do Sertão – RMS será composto pelos Prefeitos dos Municípios que integram e pelos titulares da Secretaria de Estado da Fazenda, da Secretaria de Estado da Infraestrutura, da Secretaria de Estado da Agricultura e do Desenvolvimento Agrário, da Secretaria de Estado do Planejamento e do Desenvolvimento Econômico, da Secretaria de Estado da Saúde, da Secretaria de Estado do Meio Ambiente e dos Recursos Hídricos, da Secretaria de Estado do Trabalho, Emprego e Qualificação Profissional, da Secretaria de Estado da Educação e do Esporte, da Secretaria de Estado da Assistência e Desenvolvimento Social, de Secretaria de Estado da Defesa Social e um representante indicado pela Assembleia Legislativa Estadual de Alagoas.\n§ 1º A atividade de Conselheiro é considerada serviço relevante e não ensejará percepção de remuneração.\n§ 2º A Presidência do Conselho de Desenvolvimento e Integração da Região Metropolitana do Sertão – CRMS será exercida por um dos Prefeitos dos Municípios que integram a região e sua eleição se dará exclusivamente dentre os referidos Prefeitos.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Poder Executivo regulamentará as matérias de que trata esta Lei Complementar, mediante a expedição das normas necessárias ao seu fiel cumprimento.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º (VETADO)\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor 180 (cento e oitenta) dias após a sua publicação.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Revogam-se as disposições em contrário.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 26 de julho de 2012, 196º da Emancipação Política e 124º da República.\nTEOTONIO VILELA FILHO\nGovernador\nPublicada no DOE do dia 27 / 7/ 2012.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 36, de 2012; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Leis Complementares: the SAPL of the Assembleia Legislativa lists each one with a PDF of its text (texto_integral). Scanned PDFs without a text layer are left out. A text that shows no alteration (no \"Alterada pela ...\", \"Redação dada/acrescentada/revogada pela ...\" note) is given as enacted, credited to the act and dated by its publication in the Diário Oficial do Estado as SAPL records it (or, when SAPL records no publication date, by its date), only when no later Lei Complementar listed in SAPL (its text, or for a scanned one its SAPL summary) cites it next to words of amendment or repeal. A compiled text (one that carries such notes) is given only as its text in force, credited to the Assembly, dated by the latest date its notes cite, and only when no later Lei Complementar cites it next to words of amendment or repeal after that date.",
+  "In a compiled text the superseded wordings (\"REDAÇÃO ORIGINAL: ...\", \"REDAÇÃO DADA PELA ...: ...\") are printed in small type (8 pt against 12 pt): only the body type is kept; the notes the body type carries, such as \"(Redação dada pela Lei Complementar n° 22, de 30.04.2002)\", are kept as printed. The running header of later pages (\"ESTADO DE ALAGOAS / GABINETE DO GOVERNADOR\") is left out. Lines are joined into paragraphs (a paragraph starts after a blank line or at the first-line indent); table cells on one row are separated by \" | \".",
+  "One file per Art.; headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the heading, the title, the summary (ementa) and the enacting words. Text after the last article (place, date, signatures, annexes) stays with the last article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Assembly's compiled edition."
+ ]
+}

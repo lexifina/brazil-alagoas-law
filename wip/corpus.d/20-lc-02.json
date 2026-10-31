@@ -1,0 +1,798 @@
+{
+ "country": {
+  "code": "BR-AL",
+  "name": "Alagoas",
+  "slug": "brazil-alagoas",
+  "lang": "pt",
+  "tz": "America/Maceio",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de Alagoas",
+   "email": "legislacao@al.al.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. The Emendas Constitucionais of Alagoas take effect on their publication; this record dates the compiled Constituição by the date of the latest Emenda it includes, as that Emenda prints it.",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de Alagoas (www.al.al.leg.br, SAPL sapl.al.al.leg.br). Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de Alagoas: SAPL records of the Leis Complementares and their PDFs",
+   "url": "https://www.al.al.leg.br",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Assembleia Legislativa do Estado de Alagoas (www.al.al.leg.br, SAPL sapl.al.al.leg.br). Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "8 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-2013-039": {
+   "label": "Lei Complementar nº 39, de 2013",
+   "title": "DISPÕE SOBRE A CRIAÇÃO DA REGIÃO METROPOLITANA DO MÉDIO SERTÃO &#8211; RMMS, CRIA O CONSELHO DE DESENVOLVIMENTO E INTEGRAÇÃO DA REGIÃO METROPOLITANA DO MÉDIO SERTÃO &#8211; CRMMS, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2013-08-08",
+   "published": null,
+   "url": "https://sapl.al.al.leg.br/norma/4",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2014-041": {
+   "label": "Lei Complementar nº 41, de 2014",
+   "title": "ALTERA O ANEXO I DA LEI COMPLEMENTAR ESTADUAL Nº 29, DE 01 DE DEZEMBRO DE 2011, CRIANDO 07 (SETE) CARGOS DE DEFENSOR PÚBLICO DO ESTADO DE ALAGOAS NA 4ª CLASSE DA CARREIRA.",
+   "kind": "law",
+   "enacted": "2014-12-30",
+   "published": "2014-12-31",
+   "url": "https://sapl.al.al.leg.br/norma/1311",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2015-042": {
+   "label": "Lei Complementar nº 42, de 2015",
+   "title": "DISPÕE SOBRE OS DEPÓSITOS JUDICIAIS E EXTRAJUDICIAIS, E DÁ OUTRAS PROVIDÊNCIAS",
+   "kind": "law",
+   "enacted": "2015-12-30",
+   "published": "2015-12-31",
+   "url": "https://sapl.al.al.leg.br/norma/1155",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2017-043": {
+   "label": "Lei Complementar nº 43, de 2017",
+   "title": "DISCIPLINA, NO ÂMBITO DO MINISTÉRIO PÚBLICO DO ESTADO DE ALAGOAS, A CONCESSÃO E O PAGAMENTO DE AJUDA DE CUSTO PARA MORADIA.",
+   "kind": "law",
+   "enacted": "2017-06-01",
+   "published": "2017-06-02",
+   "url": "https://sapl.al.al.leg.br/norma/1315",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2017-045": {
+   "label": "Lei Complementar nº 45, de 2017",
+   "title": "ENCAMINHANDO PROJETO DE LEI QUE ALTERA A LEI COMPLEMENTAR ESTADUAL Nº 29, DE 01 DE DEZEMBRO DE 2011, PARA ADEQUA-LA A LEI CONSTITUCIONAL Nº 80, DE 04 DE JUNHO DE 2014, BEM COMO ADEQUA-LA AS NECESSIDADES PERCEBIDAS NO COTIDIANO DA DEFENSORIA QUE, DESDE A ENTRADA EM VIGOR DA LEI COMPLEMENTAR 29/2011, FORAM PERCEBIDAS, EXIGINDO MODIFICAÇÕES E COMPLEMENTOS.",
+   "kind": "law",
+   "enacted": "2017-07-26",
+   "published": "2017-07-27",
+   "url": "https://sapl.al.al.leg.br/norma/1338",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2017-046": {
+   "label": "Lei Complementar nº 46, de 2017",
+   "title": "FIXA A DIFERENÇA ENTRE OS VALORES DOS SUBSÍDIOS DOS MEMBROS DO MINISTÉRIO PÚBLICO DO ESTADO DE ALAGOAS",
+   "kind": "law",
+   "enacted": "2017-11-29",
+   "published": "2017-11-30",
+   "url": "https://sapl.al.al.leg.br/norma/1599",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2018-047": {
+   "label": "Lei Complementar nº 47, de 2018",
+   "title": "CRIA, NO ÂMBITO DO ESTADO DE ALAGOAS, A CÂMARA DE PREVENÇÃO E RESOLUÇÃO ADMINISTRATIVA DE CONFLITOS, INTEGRANTE DA ESTRUTURA DA PROCURADORIA GERAL DO ESTADO - PGE, ALTERA A LEI COMPLEMENTAR ESTADUAL Nº 7, DE 18 DE JULHO DE 1991, ESTABELECE OS REQUISITOS PARA PAGAMENTO DE PRECATÓRIOS MEDIANTE COMPENSAÇÃO COM DÉBITOS DE NATUREZA TRIBUTÁRIA OU DE OUTRA NATUREZA E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2018-04-27",
+   "published": "2018-04-30",
+   "url": "https://sapl.al.al.leg.br/norma/1600",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2019-049": {
+   "label": "Lei Complementar nº 49, de 2019",
+   "title": "REVOGA A LEI COMPLEMENTAR 30 DE 15 DE DEZEMBRO DE 2011.",
+   "kind": "law",
+   "enacted": "2019-07-24",
+   "published": "2019-07-25",
+   "url": "https://sapl.al.al.leg.br/norma/1614",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2013-039",
+   "short": "LC 39/2013",
+   "title": "Lei Complementar nº 39, de 2013",
+   "url": "https://sapl.al.al.leg.br/norma/4",
+   "first_law": "lc-2013-039",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-08-08",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2013/4/4_texto_integral.pdf",
+     "sha256": "5d1d2d1229b43e0615152158d72811f6271e55ab8a288571bddcbd9101714cfb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE ALAGOAS GABINETE DO GOVERNADOR\nLEI COMPLEMENTAR Nº 39, DE 8 DE AGOSTO DE 2013.\nDISPÕE SOBRE A CRIAÇÃO DA REGIÃO METROPOLITANA DO MÉDIO SERTÃO – RMMS, CRIA O CONSELHO DE DESENVOLVIMENTO E INTEGRAÇÃO DA REGIÃO METROPOLITANA DO MÉDIO SERTÃO – CRMMS, E DÁ OUTRAS PROVIDÊNCIAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criada a Região Metropolitana do Médio Sertão – RMMS, face ao que dispõe o art. 41 da Constituição Estadual, constituída pelo agrupamento dos Municípios de Santana do Ipanema, Dois Riachos, Olivença, Olho D’Água das Flores, Carneiros, Senador Rui Palmeira, Poço das Trincheiras, Maravilha e Ouro Branco, para integrar a organização, o planejamento e a execução de funções públicas de interesse comum.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Região Metropolitana do Médio Sertão – RMMS, unidade organizacional geoeconômica, social e cultural, só poderá ser ampliada se atendidos os requesitos básicos, verificados entre o âmbito metropolitano e sua área de influência, que são os seguintes:\nI – tendência de conurbação;\nII – necessidade de organização, planejamento e execução de funções públicas de interesse comum; e\nIII – existência de relação de integração de natureza socioeconômica ou de serviços.\n§ 1º O território da Região Metropolitana do Médio Sertão – RMMS será automaticamente ampliado havendo absorção de área desmembrada, fusão ou incorporação de qualquer dos municípios referidos no art. 1º desta Lei, com município adjacente ali não referido, ou de distritos deles emancipados.\n§ 2º Para efeito de organização, planejamento e execução de funções públicas de interesse comum afeta a dois ou mais municípios integrantes do espaço territorial metropolitano e que exijam ação conjunta dos entes públicos, a Região Metropolitana do Médio Sertão – RMMS poderá ser dividida em sub-regiões.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As funções públicas de interesse comum, de que trata o art. 1º desta Lei, compreendem:\nI – planejamento, em nível global ou setorial de questões territoriais, ambientais, econômicas, culturais, sociais e institucionais;\nII – execução de obras e implantação, operação e manutenção de serviços públicos; e\nIII – supervisão, controle e avaliação da eficácia da ação pública metropolitana.\nParágrafo único. As funções públicas de interesse comum de que trata este artigo serão exercidas por campos de atuação, especialmente:\nI – no estabelecimento de políticas e diretrizes de desenvolvimento e de referenciais e de desempenho dos serviços;\nII – na ordenação territorial de atividades, compreendendo o planejamento físico territorial, a estruturação urbana, o movimento de terras, o parcelamento, o uso e a ocupação do solo;\nIII – no desenvolvimento econômico e social, com ênfase na produção e na geração de emprego e distribuição de renda;\nIV – na infraestrutura econômica relativa, entre outros, a insumos energéticos, comunicações, terminais, entrepostos, rodovias e ferrovias;\nV – no sistema viário de transito, nos transportes e no tráfico de bens e pessoal;\nVI – na captação, na adução e na distribuição de água potável;\nVII – na coleta, no transporte, no tratamento e na destinação final dos esgotos sanitários;\nVIII – na macrodrenagem das águas superficiais;\nIX – na destinação final e no tratamento dos resíduos sólidos;\nX – na política da oferta habitacional de interesse social;\nXI – na educação e na capacitação dos recursos humanos;\nXII – na saúde e na nutrição; e\nXIII – na segurança pública.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Declarado o interesse comum de dois ou mais municípios integrantes da Região Metropolitana do Médio Sertão – RMMS, a execução das funções públicas dar-se-á de forma compartilhada pelos respectivos municípios e com interveniência/cooperação do Estado.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica criado o Conselho de Desenvolvimento e Integração da Região Metropolitana do Médio Sertão – CRMMS, para adequação administrativa dos interesses metropolitanos e do apoio aos agentes responsáveis pela execução das funções públicas de interesse comum, que será regulado mediante Decreto do Chefe do Poder Executivo, competindo-lhe:\nI – aprovar o Plano Diretor de Desenvolvimento Metropolitano – PDDM, da RMMS e todos os demais planos, programas e projetos indispensáveis à execução das funções públicas de interesse comum metropolitano;\nII – definir as atividades, empreendimentos e serviços admitidos como funções de interesse comum metropolitano;\nIII – criar Câmaras Técnicas Setoriais, estabelecendo suas atribuições e competências; e\nIV – elaborar seu regimento interno.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Conselho de Desenvolvimento e Integração da Região Metropolitana do Médio Sertão – RMMS será composto pelos Prefeitos dos Municípios que integram e pelos titulares da Secretaria de Estado do Planejamento e do Desenvolvimento Econômico, da Secretaria de Estado da Fazenda, da Secretaria de Estado da Infraestrutura, da Secretaria de Estado da Agricultura e do Desenvolvimento Agrário, da Secretaria de Estado da Saúde, da Secretaria de Estado do Meio Ambiente e dos Recursos Hídricos, da Secretaria de Estado do Trabalho, Emprego e Qualificação Profissional, da Secretaria de Estado da Educação e do Esporte, da Secretaria de Estado da Assistência e Desenvolvimento Social, da Secretaria de Estado da Defesa Social e um representante indicado pela Assembleia Legislativa Estadual de Alagoas.\n§ 1º A atividade de Conselheiro é considerada serviço relevante e não ensejará percepção de remuneração.\n§ 2º A Presidência do Conselho de Desenvolvimento e Integração da Região Metropolitana do Médio Sertão – CRMMS, será exercida por um dos Prefeitos dos Municípios que integram a região e sua eleição se dará exclusivamente dentre os referidos Prefeitos.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Poder Executivo regulamentará as matérias de que trata esta Lei Complementar, mediante a expedição das normas necessárias ao seu fiel cumprimento.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º (VETADO).\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor 180 (cento e oitenta) dias após a sua publicação.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Revogam-se as disposições em contrário.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 8 de agosto de 2013, 197º da Emancipação Política e 125º da República.\nTEOTONIO VILELA FILHO\nGovernador\nPublicada no DOE do dia 9/8/2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 39, de 2013; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2014-041",
+   "short": "LC 41/2014",
+   "title": "Lei Complementar nº 41, de 2014",
+   "url": "https://sapl.al.al.leg.br/norma/1311",
+   "first_law": "lc-2014-041",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-12-31",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2014/1311/1311_texto_integral.pdf",
+     "sha256": "617a4fc2ac3a1e9c1fc4494740902d3590ce3a3a9fb746042c34f577e6fb7532",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL\nLEI COMPLEMENTAR Nº41, DE 30 DE DEZEMBRO DE 2014.\nO PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE\nALAGOAS, no uso das atribuições que lhe confere o § 6º do art. 89 da Constituição Estadual, promulga a seguinte Lei:\nALTERA O ANEXO I DA LEI COMPLEMENTAR ESTADUAL Nº 29, DE 01 DE DEZEMBRO DE 2011, CRIANDO 07 (SETE) CARGOS DE DEFENSOR PÚBLICO DO ESTADO DE ALAGOAS NA 4ª CLASSE DA CARREIRA.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Anexo I da Lei Complementar Estadual nº 29, de 1º de dezembro de 2011, passa vigorar com a seguinte redação:\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## ANEXO I\n## CARGO | CLASSE | SÍMBOLO QUANTIDADE\n## DEFENSROR PÚBLICO | 4ª | DP-D | 12\n## DEFENSROR PÚBLICO | 3ª | DP-C | 11\n## DEFENSROR PÚBLICO | 2ª | DP-B | 16\n## DEFENSROR PÚBLICO | 1ª | DP-A | 40\nArt. 2º As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentárias consignadas à Defensoria Pública do Estado de Alagoas na Lei Orçamentária Anual.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ficam revogadas as disposições em contrário.\nGABINETE DA PRESIDÊNCIA DA ASSEMBLÉIA LEGISLATIVA\nESTADUAL, em Maceió, 30 de dezembro de 2014.\nDep. FERNANDO TOLEDO\nPresidente\nPUBLICADO NA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA\nESTADUAL, em Maceió, 30 de dezembro de 2014.\nLUCIANO SURUAGY DO AMARAL FILHO\nDiretor Geral\nEste texto não substitui o publicado no DOE do dia 31.12.2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 41, de 2014; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2015-042",
+   "short": "LC 42/2015",
+   "title": "Lei Complementar nº 42, de 2015",
+   "url": "https://sapl.al.al.leg.br/norma/1155",
+   "first_law": "lc-2015-042",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2015-12-31",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2015/1155/1155_texto_integral.pdf",
+     "sha256": "0ffcd90d5d58c0dfc7d7e9e6c5456d7cfea819bf68bdc9d225c4e71700d56968",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# ESTADO DE ALAGOAS\nGABINETE DO GOVERNADOR\nLEI COMPLEMENTAR Nº 42, DE 30 DE DEZEMBRO DE 2015.\nDISPÕE SOBRE OS DEPÓSITOS JUDICIAIS E EXTRAJUDICIAIS, E DÁ OUTRAS PROVIDÊNCIAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os depósitos judiciais, extrajudiciais e administrativos em dinheiro referentes a processos judiciais ou administrativos, tributários ou não tributários de competência do Estado de Alagoas, inscritos em dívida ativa ou não, e decorrentes de execução fiscal, inclusive de decisões de “penhora on-line” e “penhora de faturamento”, que serão efetuados em instituição financeira oficial de escolha do Executivo, considerando todos os seus órgãos e entidades da Administração Direta e Indireta, mediante utilização de instrumento que identifique sua natureza tributária, podendo ser repassados ao Estado na proporção estabelecida pelo Poder Executivo, até o limite previsto no art. 3º, caput, desta Lei.\nParágrafo único. Os depósitos atualmente existentes, na forma do caput deste artigo, que estejam efetuados em instituição financeira de qualquer natureza, serão imediatamente transferidos para a conta do Estado na instituição financeira oficial, assim como também se efetuarão na mesma conta os que doravante vierem a ser feitos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica criado o Fundo de Reserva no âmbito do Poder Executivo para garantia dos depósitos judiciais, a ser mantido na instituição financeira oficial referida no art. 1º desta Lei, destinado a garantir a restituição da parcela dos depósitos que seja repassada ao Estado, nos termos a serem estabelecidos pelo Poder Executivo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A instituição financeira repassará para conta do Tesouro do Estado, quinzenalmente, a parcela estabelecida pelo Poder Executivo, até o limite de 70% (setenta por cento) dos depósitos judiciais e administrativos referidos no art. 1º desta Lei, nela realizados, bem como os respectivos acessórios.\n§ 1º A parcela dos depósitos não repassada, nos termos do caput deste artigo, integrará o Fundo de Reserva referido no art. 2º desta Lei, destinado a garantir a restituição da parcela transferida ao Tesouro Estadual, observados os demais termos desta Lei.\n§ 2º O Fundo de Reserva deverá ter remuneração de juros, equivalente à taxa referencial do Sistema Especial de Liquidação e Custódia – SELIC para títulos federais, pagável quinzenalmente.\n§ 3º O Poder Executivo regulamentará a operação do Fundo de Reserva que poderá receber recursos complementares advindos da parte dos depósitos repassados ao Estado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Fundo de Reserva a que se refere o art. 2º desta Lei, jamais poderá ter saldo inferior ao maior dos seguintes valores:\nI – o montante equivalente à parcela dos depósitos judiciais não repassada ao Estado, nos termos do § 1º do art. 3º desta Lei, acrescida da remuneração que lhe foi originalmente atribuída; e\nII – a diferença entre a soma dos 05 (cinco) maiores depósitos efetuados nos termos do art. 1º desta Lei e a soma das parcelas desses depósitos não repassadas ao Estado, nos termos do caput do art. 3º desta Lei, ambas acrescidas da remuneração que lhes foi originalmente atribuída.\n§ 1º O Poder Executivo regulamentará a correção de eventual excesso dos limites referidos nos incisos I e II do caput deste artigo.\n§ 2º Ocorrendo saldo inferior aos limites referidos nos incisos I e II do caput deste artigo, haverá, automaticamente, suspensão do repasse das parcelas referentes a novos depósitos até a devida regularização do saldo.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Os recursos repassados ao Estado na forma desta Lei, ressalvados os destinados ao Fundo de Reserva de que trata o art. 2º desta Lei, serão aplicados, exclusivamente, no pagamento:\nI – de precatórios judiciais de qualquer natureza; e\nII – da dívida fundada do Estado.\n§ 1º Se a Lei Orçamentária do Estado previr dotações suficientes para o pagamento da totalidade das despesas referidas nos incisos I e II deste artigo, exigíveis no exercício, o valor excedente dos repasses poderá ser utilizado para a realização de despesas de capital.\n§ 2º Do pagamento previsto no inciso I deste artigo deverá ser destacada uma parcela de, no mínimo, 20% (vinte por cento) do montante de 70% (setenta por cento) para pagamento de precatórios alimentares.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Encerrado o processo litigioso com ganho de causa para o Estado, ser-lhe-á transferida a parcela do depósito não repassada, que integra o Fundo de Reserva, acrescida da remuneração regularmente atribuída.\nParágrafo único. Na hipótese do caput deste artigo, serão transformados em pagamento definitivo, total ou parcial, proporcionalmente à exigência do correspondente tributo, inclusive seus acessórios, os valores depositados na forma do art. 1º desta Lei, acrescidos da remuneração que lhes foi originalmente atribuída.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Encerrado o processo litigioso com ganho de causa para o depositante, mediante ordem judicial ou administrativa, o valor do depósito, efetuado nos termos desta Lei, acrescido da remuneração que lhe foi originalmente atribuída, será debitado do Fundo de Reserva de que trata o art. 2º desta Lei e colocado à disposição do depositante pela instituição financeira oficial, no prazo de 03 (três) dias úteis, na forma estabelecida pelo Poder Executivo.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Estado poderá remunerar a instituição financeira oficial pelos serviços de gestão do Fundo de Reserva, mediante celebração de contrato.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Os depósitos judiciais e extrajudiciais de valores referentes a processos litigiosos ou administrativos em que os órgãos ou entidades da Administração Direta e Indireta do Estado de Alagoas e das empresas por ele controladas, sejam parte, serão efetuados em instituição financeira oficial de escolha do Poder Executivo, mediante utilização de instrumento que identifique sua natureza, podendo ser repassados ao Estado até o limite da proporção estabelecida no art. 3º desta Lei.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Esta Lei entra em vigor na data de sua publicação.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 30 de dezembro de 2015, 199º da Emancipação Política e 127º da República.\nJOSÉ RENAN VASCONCELOS CALHEIROS FILHO\nGovernador\nEste texto não substitui o publicado no DOE do dia 31.12.2015.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 42, de 2015; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2017-043",
+   "short": "LC 43/2017",
+   "title": "Lei Complementar nº 43, de 2017",
+   "url": "https://sapl.al.al.leg.br/norma/1315",
+   "first_law": "lc-2017-043",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-06-02",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2017/1315/1315_texto_integral.pdf",
+     "sha256": "e97b73cffdff6dc832f31cceaccc16bdbe6c221e2192a8895f71ae7b6e6d24fa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 43, DE 1º DE JUNHO DE 2017.\nDISCIPLINA, NO ÂMBITO DO MINISTÉRIO PÚBLICO DO ESTADO DE ALAGOAS, A CONCESSÃO E O PAGAMENTO DE AJUDA DE CUSTO PARA MORADIA.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A ajuda de custo para moradia, devida aos membros do Ministério Público do Estado de Alagoas em atividade, será paga, mensalmente, em valor a ser fixado mediante Lei específica.\nParágrafo único. A importância a ser fixada não poderá ultrapassar um terço do subsídio de Procurador de Justiça ou a quantia percebida pelos Ministros do Supremo Tribunal Federal a título de ajuda de custo para moradia.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A ajuda de custo, de caráter contínuo e ininterrupto, possui natureza indenizatória e não se incorpora ao subsídio do membro do Ministério Público.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Não se concederá a ajuda de custo quando:\nI – houver na localidade residência oficial adequada à disposição do membro do Ministério Público, ainda que não a ocupe;\nII – o cônjuge ou companheiro do membro do Ministério Público ocupe imóvel funcional ou receba o mesmo benefício do Ministério Público do Estado de Alagoas ou de qualquer outro Órgão Público, residindo ou exercendo ambos as suas atribuições na mesma localidade;\nIII – outra pessoa que resida com o membro do Ministério Público receba vantagem da mesma natureza;\nIV – sobrevir renúncia, falecimento, aposentadoria ou disponibilidade, exoneração ou perda do cargo, licença sem percepção de subsídio, opção por recebimento do mesmo benefício em outra instituição ou qualquer das vedações previstas neste artigo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O membro do Ministério Público deverá indicar o local de sua residência e declarar a não incidência de qualquer das vedações previstas no art. 3º desta Lei Complementar ao requerer a ajuda de custo, bem como comunicar de imediato o surgimento de quaisquer das vedações.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O direito à percepção da ajuda de custo não será estendido, em hipótese alguma, aos pensionistas ou sucessores do falecido membro do Ministério Público.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As despesas resultantes desta Lei Complementar correrão à conta de dotações próprias consignadas no Orçamento Geral do Estado de Alagoas e destinadas ao Ministério Público.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 30 de maio de 2017, 200 anos da Emancipação Política e 128 anos da República.\nJOSÉ RENAN VASCONCELOS CALHEIROS FILHO\nGovernador\nEste texto não substitui o publicado no DOE do dia 02.06.2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 43, de 2017; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2017-045",
+   "short": "LC 45/2017",
+   "title": "Lei Complementar nº 45, de 2017",
+   "url": "https://sapl.al.al.leg.br/norma/1338",
+   "first_law": "lc-2017-045",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-07-27",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2017/1338/1338_texto_integral.pdf",
+     "sha256": "1e25da91bc149216b129e7c816968c6396686f2d4f4927f0fcae2c5b3dc077e2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 45, DE 26 DE JULHO DE 2017.\nALTERA E ACRESCENTA DISPOSITIVOS DA LEI COMPLEMENTAR ESTADUAL Nº 29, DE 1º DE DEZEMBRO DE 2011, EM FACE DA EMENDA CONSTITUCIONAL Nº 80, DE 4 DE JUNHO DE 2014, E DÁ OUTRAS PROVIDÊNCIAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu promulgo a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os arts. 5º, 7º, 8º, 12, 14, 17, 22, 23, 26, 32, 37, 44, 45, 47, 48, 50, 52, 55, 58, 61, 71, 75, 76, 87, 91, 94, 97, 104, 134, 141, 142, 143, 144, 146 e 170 da Lei Complementar Estadual nº 29, de 1º de dezembro de 2011, passam a vigorar com a seguinte redação:\n“Art. 5º À Defensoria Pública Geral do Estado é assegurada autonomia funcional, administrativa e a iniciativa de sua proposta orçamentária dentro dos limites estabelecidos na Lei de Diretrizes Orçamentárias e subordinação ao disposto no art. 99, § 2º, da Constituição Federal, cabendo-lhe, especialmente:\nI – praticar atos próprios de gestão;\nII – praticar atos e decidir sobre a situação funcional e administrativa dos membros da carreira e dos servidores dos serviços auxiliares, organizados em quadros próprios;\nIII – adquirir bens e contratar serviços;\nIV – prover os cargos iniciais da carreira e dos serviços auxiliares por nomeação, e demais formas de provimento derivado, como remoção ou promoção;\nV – editar atos de aposentadoria, exoneração, demissão, afastamento e outros que importem vacância do cargo da carreira e dos serviços auxiliares, bem como os de disponibilidade de seus membros e servidores dos serviços auxiliares;\nVI – organizar os serviços de apoio institucional e administrativo dos órgãos e núcleos da Defensoria Pública;\nVII – elaborar e aprovar seu regimento interno e dos seus órgãos colegiados;\nVIII – elaborar sua proposta orçamentária dentro dos limites estabelecidos na Lei de Diretrizes Orçamentárias;\nIX – abrir e organizar concurso público para provimento dos cargos de suas carreiras e dos serviços auxiliares;\nX – apresentar ao Governador, no início de cada exercício, informe das atividades desenvolvidas no ano anterior e o plano de atuação para o ano em curso, sugerindo, se necessário, providências legislativas e outras medidas adequadas para seu aperfeiçoamento;\nXI – compor os seus órgãos de administração superior e de atuação;\nXII – exercer outras competências decorrentes de sua autonomia; e\nXIII – propor ao Poder Legislativo respectivo as leis relativas à organização das estruturas administrativas dos órgãos e núcleos da Defensoria Pública, criação e extinção de cargos, bem como a fixação e reajuste dos subsídios dos seus membros e remunerações dos servidores.\n(...)\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º São funções institucionais da Defensoria Pública, dentre outras definidas em lei:\n(...)\nVIII – promover ação penal privada e a subsidiária da ação penal pública, podendo atuar como assistente de acusação;\n(...)\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º A Defensoria Pública Geral do Estado é integrada pelos seguintes órgãos:\n(...)\nV – Órgãos de Apoio Administrativo:\na) Diretoria de Administração e Finanças, integrada por:\n1. Departamento de Recursos Humanos;\n2. Departamento de Controle e Finanças;\n3. Departamento de Serviços Gerais;\n4. Departamento de Protocolo, Arquivo e Expediente;\n5. Departamento de Patrimônio; e\n6. Departamento de Programas e Projetos.\n(...)\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. São atribuições do Defensor Público-Geral do Estado, dentre outras:\n(...)\nXXXIII – exercer outras atribuições que lhe forem conferidas por lei ou que forem inerentes ao seu cargo, não se afastando de suas funções ordinárias de Defensor Público, salvo na hipótese de necessidade de seu afastamento, cuja avaliação será feita pelo próprio Defensor Público-Geral.\n(...)\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. O Subdefensor Público-Geral do Estado será nomeado pelo Defensor Público-Geral do Estado, dentre os integrantes do quadro ativo da carreira, competindo-lhe auxiliá-lo nos assuntos de interesse da instituição.\nParágrafo único. O Subdefensor Público-Geral não se afastará de suas funções ordinárias de Defensor Público, salvo na hipótese de necessidade de seu afastamento, por decisão do Defensor Público-Geral.\n(...)\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. O Conselho Superior da Defensoria Pública do Estado será integrado pelos seguintes membros:\n(...)\n§ 2º Todos os membros do Conselho Superior terão direito a voto, com exceção do Ouvidor-Geral da Defensoria Pública que terá direito à voz, cabendo ao Defensor Público-Geral do Estado, quando for o caso, também o de desempate.\n(...)\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. O Corregedor-Geral será nomeado pelo Defensor Público-Geral, dentre os integrantes estáveis de qualquer classe da carreira de Defensor Público do Estado de Alagoas, indicados em lista tríplice elaborada pelo Conselho Superior da Defensoria Pública, para mandato de 2 (dois) anos, permitida uma recondução.\n§ 1º O Corregedor-Geral poderá ser destituído por proposta do Defensor Público-Geral, pelo voto de 2/3 (dois terços) do Conselho Superior, antes do término do mandato.\n§ 2º O Corregedor-Geral não se afastará de suas funções ordinárias de Defensor Público, salvo na hipótese de necessidade de seu afastamento, por decisão do Defensor Público-Geral.\n(...)\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. Compete ao Corregedor-Geral:\n(...)\nXVI – receber reclamações contra Defensores e servidores do órgão, notificando-os para prestar informações prévias, nos casos que não se justifica a abertura imediata de sindicância ou processo administrativo disciplinar;\nXVII – encaminhar reclamações do público, bem como representações, ao protocolo geral da Defensoria Pública, para fins de formalização e apuração; e\nXVIII – organizar os plantões, devendo publicar até o fim do mês de janeiro de cada ano a relação anual dos defensores plantonistas, cabendo ao conselho superior regulamentar a matéria.\n(...)\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. Compete ao Subcorregedor-Geral auxiliar o Corregedor-Geral nos assuntos de sua competência, cabendo-lhe ainda substituí-lo em suas faltas, licenças, férias, afastamentos e impedimentos.\nParágrafo único. O Subcorregedor-Geral não se afastará de suas funções ordinárias de Defensor Público, salvo na hipótese de necessidade de seu afastamento, por decisão do Defensor Público-Geral.\n(...)\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. Aos Defensores Públicos, no desempenho de suas funções, observado o disposto no art. 7º desta Lei Complementar, caberá:\n(...)\nIII – esgotar todas as instâncias recursais, judiciais e administrativas possíveis no caso concreto, salvo se houver motivo justificado com a devida comunicação ao Defensor Público-Geral, cabendo a este adotar as providências previstas nas resoluções do Conselho Superior;\n(...)\nVI – exercer outras funções que, no interesse do serviço, lhe forem cometidas.\n(...)\nParágrafo único. O Defensor Público designado para atuar nos Órgãos de Auxílio e de Apoio Administrativo não se afastarão de suas funções ordinárias, salvo caso de necessidade de seu afastamento, por decisão do Defensor Público-Geral.\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37. À Ouvidoria-Geral compete:\n(...)\nIV – participar do Conselho Superior da Defensoria Pública do Estado, com direito à voz;\n(...)\n"
+      },
+      "art-0044": {
+       "label": "Art. 44",
+       "kind": "article",
+       "text": "Art. 44. O ingresso na carreira dar-se-á na 1ª classe, mediante aprovação prévia em concurso público de provas e títulos promovido pelo Conselho Superior, com a participação da Ordem dos Advogados do Brasil, vedada qualquer forma de provimento derivado.\n(...)\n§ 2º O concurso de que trata este artigo realizar-se-á, obrigatoriamente, quando o número de vagas exceder a 1/5 (um quinto) dos cargos iniciais da carreira, e, facultativamente, quando o exigir o interesse da Administração, inclusive para fins de formação de cadastro de reserva.\n(...)\n"
+      },
+      "art-0045": {
+       "label": "Art. 45",
+       "kind": "article",
+       "text": "Art. 45. São requisitos para a inscrição:\nI – ser brasileiro nato ou naturalizado;\nII – ser bacharel em Direito;\nIII – haver recolhido o valor da inscrição fixado no edital, que será posteriormente convertido ao Fundo de Modernização da Defensoria Pública do Estado de Alagoas, salvo hipótese de isenção;\nIV – estar em dia com as obrigações militares;\nV – estar no gozo dos direitos políticos;\nVI – não possuir condenações criminais ou antecedentes criminais incompatíveis com o exercício das funções;\nVII – não possuir condenação em órgão de classe, em relação ao exercício profissional; e\nVIII – declarar, na solicitação de inscrição, que tem ciência e aceita que, caso aprovado, deverá entregar os documentos comprobatórios dos requisitos exigidos para o cargo por ocasião da posse.\n(...)\n"
+      },
+      "art-0047": {
+       "label": "Art. 47",
+       "kind": "article",
+       "text": "Art. 47. O Conselho Superior, mediante resolução, definirá os padrões de lotação dos órgãos de atuação da Defensoria Pública do Estado, bem como as regras relativas à substituição de defensores públicos nos casos de férias e afastamentos.\n"
+      },
+      "art-0048": {
+       "label": "Art. 48",
+       "kind": "article",
+       "text": "Art. 48. Fica assegurado aos Defensores Públicos nomeados para cargo inicial da carreira o direito de escolha do local de lotação (ou órgão de atuação), obedecida a ordem de classificação no concurso e observada a resolução do Conselho Superior disposta no art. 47 desta Lei Complementar.\n(...)\n"
+      },
+      "art-0050": {
+       "label": "Art. 50",
+       "kind": "article",
+       "text": "Art. 50. São condições para a posse:\nI – ser brasileiro nato ou naturalizado;\nII – ter aptidão física e psíquica, comprovada por inspeção médica oficial;\nIII – ter boa conduta comprovada, inclusive, por certidão de antecedentes cíveis e criminais;\nIV – estar quite com o serviço militar;\nV – estar no gozo dos direitos políticos;\nVI – não incorrer em acumulação ilícita de cargos, empregos ou funções públicas; e\nVII – o exercício de, no mínimo, 03 (três) anos de atividade jurídica, a ser definida pelo Conselho Superior da Defensoria Pública mediante resolução.\n(...)\n"
+      },
+      "art-0052": {
+       "label": "Art. 52",
+       "kind": "article",
+       "text": "Art. 52. O exercício do Defensor Público dar-se-á automaticamente com sua posse, salvo requerimento expresso formulado pelo empossado em sentido contrário, nesse caso, o Defensor Público deverá entrar em exercício no prazo improrrogável de 30 (trinta) dias a contar da posse, sob pena de revogação do ato de nomeação.\n(...)\n"
+      },
+      "art-0055": {
+       "label": "Art. 55",
+       "kind": "article",
+       "text": "Art. 55. As promoções serão efetivadas mediante ato do Defensor Público-Geral do Estado, obedecidos, alternadamente, os critérios da antiguidade e do merecimento.\n(...)\n§ 2º A promoção por merecimento depende de lista tríplice para cada vaga, organizada pelo Conselho Superior, com ocupantes da lista de antiguidade de cada classe. Serão consideradas para formação da lista tríplice as inscrições dos candidatos mais antigos até o número correspondente ao primeiro terço da classe.\n(...)\n"
+      },
+      "art-0058": {
+       "label": "Art. 58",
+       "kind": "article",
+       "text": "Art. 58. Ocorrendo empate na antiguidade, aplicar-se-ão os critérios de desempate previstos no § 2º do art. 61 desta Lei Complementar.\n(...)\n"
+      },
+      "art-0061": {
+       "label": "Art. 61",
+       "kind": "article",
+       "text": "Art. 61. As remoções serão efetivadas mediante ato do Defensor Público-Geral do Estado, obedecidos, alternadamente, os critérios da antiguidade e do merecimento, seguindo as mesmas regras previstas no Capítulo VI desta Lei.\n§ 1º A remoção a pedido far-se-á mediante requerimento ao Defensor Público-Geral do Estado, no prazo de 10 (dez) dias, contado da data em que for publicado o ato declaratório da vacância.\n§ 2º No caso de remoção por antiguidade, findo o prazo a que se refere o § 1º deste artigo, e havendo mais de um candidato à remoção, será removido o mais antigo na classe e, ocorrendo empate, sucessivamente, o mais antigo na carreira, no serviço público em geral, o mais idoso e o melhor classificado no concurso para ingresso na Defensoria Pública do Estado.\n(...)\n"
+      },
+      "art-0071": {
+       "label": "Art. 71",
+       "kind": "article",
+       "text": "Art. 71. Será expedido ato de exoneração de ofício se o Defensor Público:\nI – que requerer entrar em exercício em momento posterior à posse, nos termos do art. 52, não o fizer dentro do prazo legal; e\nII – assumir o exercício de outro cargo de provimento efetivo, salvo se permitida a acumulação.\n(...)\n"
+      },
+      "art-0075": {
+       "label": "Art. 75",
+       "kind": "article",
+       "text": "Art. 75. A aposentadoria do Defensor Público deve observar a disciplina específica estabelecida na Constituição Federal e a legislação previdenciária estadual.\n(...)\n"
+      },
+      "art-0076": {
+       "label": "Art. 76",
+       "kind": "article",
+       "text": "Art. 76. O cargo de Defensor Público será remunerado, exclusivamente, sob a forma de subsídio mensal, fixado em parcela única, sendo vedados acréscimos de qualquer gratificação, adicional, abono, prêmio, verba de representação ou qualquer outra espécie remuneratória, ressalvadas as verbas de natureza indenizatória e as decorrentes do exercício de cargo em comissão e função de confiança.\n§ 1º O membro da Defensoria Pública designado para participar das comissões disciplinares, de estudos institucionais, órgãos públicos de deliberação coletiva e de outros serviços relevantes, receberá jeton mensal equivalente a 5% (cinco por cento) do subsídio da classe inicial da carreira, devendo o Conselho Superior regulamentar a matéria.\n§ 2º No caso de participação em órgãos públicos de deliberação coletiva, somente será pago jeton na hipótese de não existir remuneração direta dos respectivos órgãos, na forma prevista no art. 71, §§ 1º e 2º, da Lei Delegada 47, de 10 de agosto de 2015, do Estado de Alagoas no que for compatível com a legislação da Defensoria Pública.\n(...)\n"
+      },
+      "art-0087": {
+       "label": "Art. 87",
+       "kind": "article",
+       "text": "Art. 87. Será concedida aos membros da Defensoria Pública do Estado licença por doença em pessoa da família, comprovada por inspeção médica.\nParágrafo único. Consideram-se pessoas da família para efeitos deste artigo:\nI – ascendente;\nII – descendente;\nIII – cônjuge ou companheiro;\nIV – irmãos;\nV – enteado; e\nVI – padrasto e madrasta.\n§ 1º A licença será concedida sem prejuízo da remuneração do cargo efetivo, até 90 (noventa) dias, podendo ser prorrogada por até 90 (noventa) dias, mediante parecer de junta médica, e, excedendo estes prazos, sem remuneração.\n§ 2º Para os efeitos deste artigo, as licenças, pela mesma moléstia, com intervalos inferiores a 30 (trinta) dias, serão consideradas como prorrogação.\n(...)\n"
+      },
+      "art-0091": {
+       "label": "Art. 91",
+       "kind": "article",
+       "text": "Art. 91. Será concedida à Defensora Pública gestante licença pelo prazo de 180 (cento e oitenta) dias, mediante inspeção médica.\n§ 1º A licença poderá ser concedida a partir do 8º (oitavo) mês de gestação, mediante requerimento da gestante, salvo prescrição médica em contrário.\n§ 2º Ocorrido o parto sem que tenha sido requerida a licença, esta será concedida mediante a apresentação da certidão de nascimento e vigorará a partir da data do evento, podendo retroagir até 15 (quinze) dias.\n§ 3º No caso do natimorto, poderá ser concedida à Defensora Pública licença para tratamento de saúde, a critério médico.\n§ 4º No caso de aborto atestado por médico oficial, a servidora terá direito a 30 (trinta) dias de repouso remunerado.\n(...)\n"
+      },
+      "art-0094": {
+       "label": "Art. 94",
+       "kind": "article",
+       "text": "Art. 94. Poderá ser concedida ao Defensor Público, que contar ao menos 3 (três) anos de efetivo exercício, licença para tratar de interesses particulares, sem vencimentos e com a suspensão de suas prerrogativas, proibições e vedações, mediante prévia aprovação do Conselho Superior.\n§ 1º A licença será concedida pelo prazo de 02 (dois) anos, prorrogáveis por igual período, e nova concessão somente será permitida após decorridos 05 (cinco) anos do término da anterior.\n(...)\n"
+      },
+      "art-0097": {
+       "label": "Art. 97",
+       "kind": "article",
+       "text": "Art. 97. O Defensor Público somente poderá afastar-se do cargo para:\n(...)\nII – exercer cargo de Ministro de Estado, Secretário Federal, Especial ou Ministerial, Secretário de Estado ou Secretário de Município cuja população seja igual ou superior a 20.000 (vinte mil) habitantes, Diretor de Órgão Federal, Estadual ou Municipal, bem como assessorar Ministros dos Tribunais Superiores e chefes de Poder;\n(...)\n"
+      },
+      "art-0104": {
+       "label": "Art. 104",
+       "kind": "article",
+       "text": "Art. 104. São prerrogativas do Defensor Público:\n(...)\nXI – requisitar, de qualquer autoridade pública e de seus agentes ou de entidade privada prestadora de serviços públicos, incluindo os serviços suplementares, processos, exames, certidões, perícia, vistorias, diligências, documentos, informações e quaisquer esclarecimentos necessários ao exercício de suas atribuições;\n(...)\nXXIII – retirar-se do recinto onde se encontre aguardando pregão para ato judicial, após 30 (trinta) minutos do horário designado, quando não tenha a autoridade que deva presidi-lo condições de iniciá-lo por qualquer motivo, mediante comunicação protocolizada em juízo.\n(...)\n"
+      },
+      "art-0134": {
+       "label": "Art. 134",
+       "kind": "article",
+       "text": "Art. 134. Compete ao Corregedor-Geral, sempre por despacho motivado, a instauração de sindicância, de ofício, por determinação do Defensor Público-Geral ou do Conselho Superior ou por provocação de qualquer pessoa, vedadas a denúncia anônima e a que não forneça elementos indiciários da infração disciplinar.\nParágrafo único. Sendo a denúncia verbal, será reduzida a termo, subscrita pelo denunciante ou por 02 (duas) testemunhas, caso não possa ou não saiba assinar.\n(...)\n"
+      },
+      "art-0141": {
+       "label": "Art. 141",
+       "kind": "article",
+       "text": "Art. 141. A sindicância será processada na Corregedoria Geral, por comissão constituída por 03 (três) membros estáveis, presidida e indicada pelo Corregedor Geral, que designará e compromissará um secretário.\n§ 1º Figurando como sindicado o Defensor Público-Geral ou o Corregedor-Geral, a sindicância será processada perante o Conselho Superior, tendo como sindicante um dos Conselheiros, escolhido mediante sorteio.\n§ 2º Da instalação dos trabalhos, lavrar-se-á ata resumida.\n§ 3º A Sindicância terá caráter reservado e deverá estar concluída dentro de 30 (trinta) dias, a contar da instalação dos trabalhos, prorrogáveis por igual prazo, mediante despacho fundamentado do sindicante.\n§ 4º O prazo previsto no § 3º deste artigo ficará suspenso se, no decorrer do processo administrativo ou sindicância, for deferido o pedido de férias ou concedida licença ao processado ou sindicado, enquanto perdurar o descanso ou afastamento, restabelecendo-se com o seu retorno às suas funções ordinárias.\n(...)\n"
+      },
+      "art-0142": {
+       "label": "Art. 142",
+       "kind": "article",
+       "text": "Art. 142. Recebida a denúncia ou constatada a suposta falta funcional, o sindicado será imediatamente intimado para, querendo, dentro do prazo de 05 (cinco) dias corridos, apresentar defesa escrita e indicar as provas de seu interesse.\n§ 1º Concluída a produção de provas, o sindicado será intimado para, dentro de 05 (cinco) dias, oferecer alegações finais, pessoalmente ou por procurador, assegurada vista dos autos pelo mesmo prazo, mediante carga em livro próprio.\n§ 2º Decorrido o prazo para a apresentação das alegações finais, a Comissão Sindicante, em 10 (dez) dias, elaborará relatório, em que examinará os elementos da sindicância e concluirá:\nI – pelo arquivamento;\nII – aplicação de penalidade de advertência;\nIII – suspensão por até 30 (trinta) dias;\nIV – proposição de instauração de procedimento administrativo.\n§ 3º No mesmo prazo, a conclusão será encaminhada, juntamente com os autos, ao Defensor Público-Geral do Estado.\n§ 4º Da decisão final se dará ciência ao sindicado e ao denunciante, caso a sindicância tenha sido instaurada a partir de representação de terceiro.\n(...)\n"
+      },
+      "art-0143": {
+       "label": "Art. 143",
+       "kind": "article",
+       "text": "Art. 143. O Processo Administrativo Disciplinar será realizado, em caráter reservado, por uma comissão designada pelo Defensor Público-Geral do Estado e constituída por 03 (três) membros da instituição estáveis, sob a presidência do Corregedor-Geral da Defensoria Pública para a apuração de falta punível com as penas de suspensão superior a 30 (trinta) dias, demissão ou cassação de aposentadoria.\n§ 1º Os integrantes da comissão processante poderão ser dispensados pelo Defensor Público-Geral de suas funções normais até o término dos trabalhos.\n§ 2º Quando a infração for praticada por membro da administração superior, a comissão será composta por integrantes do Conselho Superior e presidida pelo:\nI – Corregedor-Geral, quando a autoria do fato for atribuída ao Defensor Público-Geral, ao Subdefensor Público-Geral ou a membro eleito do Conselho Superior;\nII – Subdefensor Público-Geral, quando a autoria do fato for atribuída ao Corregedor-Geral; e\nIII – Conselheiro mais antigo, dentre os eleitos, quando houver impedimento ou suspeição das autoridades precedentes.\n(...)\n"
+      },
+      "art-0146": {
+       "label": "Art. 146",
+       "kind": "article",
+       "text": "Art. 146. O trabalho administrativo disciplinar iniciar-se-á dentro de 05 (cinco) dias da publicação da portaria que constituir a comissão processante e deverá estar concluído no prazo de 60 (sessenta) dias, prorrogável por mais 30 (trinta) dias, a juízo do Defensor Público-Geral, à vista de proposta fundamentada do presidente da comissão.\n§ 1º Da publicação constarão somente o número e o objeto do processo.\n§ 2º Constituída a comissão processante, o presidente convocará os membros para a instalação dos trabalhos, ocasião em que se deliberará sobre a realização de provas, diligências, perícias necessárias à comprovação dos fatos e de sua autoria, designando-se data para audiência do denunciante, se houver, do processado e das testemunhas, lavrando-se ata circunstanciada.\n§ 3º A seguir, mandará o presidente citar pessoalmente o processado, contra recibo, notificar o denunciante e as testemunhas para a audiência referida no parágrafo anterior, dando ciência ao primeiro dos termos da portaria de instauração e, resumidamente, das deliberações da comissão.\n§ 4º Caso processo disciplinar tenha sido precedido de procedimento de sindicância, os autos da sindicância integrarão o processo disciplinar.\n(...)\n"
+      },
+      "art-0170": {
+       "label": "Art. 170",
+       "kind": "article",
+       "text": "Art. 170. O Fundo de Modernização da Defensoria Pública do Estado de Alagoas – FUNDEPAL tem como objetivo captar e investir recursos na capacitação profissional de seus membros, bem como assegurar recursos para a implementação, execução, modernização, manutenção e aperfeiçoamento das atividades desenvolvidas no âmbito da Defensoria Pública do Estado de Alagoas e da Escola da Defensoria Pública do Estado.\n§ 1º A capacitação profissional descrita no caput deste artigo engloba a participação em cursos, congressos e outros certames científicos de interesse da instituição, incluindo o pagamento de diárias e transporte.\n§ 2º Entendem-se como programas de trabalho desenvolvidos ou coordenados pela Defensoria Pública do Estado, o conjunto de ações relativo à consecução das suas atribuições, inclusive a qualificação e aperfeiçoamento profissional de seus membros e servidores, aparelhamento administrativo, a aquisição de instalações e a ampliação da capacidade instalada do órgão e outras aplicações.”\n(NR)\nArt. 2º O Título VII da Lei Complementar Estadual nº 29, de 1º de dezembro de 2011, passa a vigorar acrescido dos arts. 179-A, 179-B e 180, com a seguinte redação:\n“Art. 179-A. As vantagens pecuniárias previstas na presente Lei Complementar serão implementadas à medida que houver dotação orçamentária para esse fim.\n"
+      },
+      "art-0179-b": {
+       "label": "Art. 179-B",
+       "kind": "article",
+       "text": "Art. 179-B. Aplicam-se aos casos omissos, no que couber, as disposições da Lei Estadual nº 5.247, de 26 de julho de 1991 (Estatuto dos Servidores Públicos Civis do Estado de Alagoas) e da Lei Complementar Estadual nº 15, de 22 de novembro de 1996.\n"
+      },
+      "art-0180": {
+       "label": "Art. 180",
+       "kind": "article",
+       "text": "Art. 180. Ficam criados 05 (cinco) cinco cargos de Defensor Público na última classe da carreira, cujas as classes, símbolos e quantidades de cargos são os constantes no Anexo Único desta Lei.” (AC)\nArt. 3º O Poder Executivo fará publicar no Diário Oficial do Estado, após a publicação desta Lei Complementar, texto consolidado da Lei Complementar Estadual nº 29, de 1º de dezembro de 2011.\nArt. 4º Esta Lei entra em vigor na data de sua publicação.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 26 de julho de 2017, 200 anos da Emancipação Política e 128 anos da República.\nJOSÉ RENAN VASCONCELOS CALHEIROS FILHO\nGovernador\nEste texto não substitui o publicado no DOE do dia 27.07.2017.\nANEXO ÚNICO\n(Art. 2º “Art. 180 ...” (AC))\nLei Complementar Estadual nº 29, de 1º de dezembro de 2011.\nClasses, Símbolos e Quantidades de Cargos\nCARGO | CLASSE | SÍMBOLO | QUANTIDADE\nDEFENSOR | 4ª | DP-D | 21\nPÚBLICO\nDEFENSOR | 3ª | DP-C | 21\nPÚBLICO\nDEFENSOR | 2ª | DP-B | 21\nPÚBLICO\nDEFENSOR | 1ª | DP-A | 21\nPÚBLICO\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 45, de 2017; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2017-046",
+   "short": "LC 46/2017",
+   "title": "Lei Complementar nº 46, de 2017",
+   "url": "https://sapl.al.al.leg.br/norma/1599",
+   "first_law": "lc-2017-046",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-11-30",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2017/1599/lei_complementar_no_46_de_29_de_novembro_de_2017_.pdf",
+     "sha256": "b47421459bad63749f3b6850b017ee216cc17e4f7d261406ecf98406c1d287d7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 46, DE 29 DE NOVEMBRO DE 2017.\nFIXA A DIFERENÇA ENTRE OS VALORES DOS SUBSÍDIOS DOS MEMBROS DO MINISTÉRIO PÚBLICO DO ESTADO DE ALAGOAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Será de 5% (cinco por cento) a diferença entre os valores dos subsídios dos Promotores de Justiça de uma para outra entrância.\nParágrafo único. Os subsídios dos Promotores de Justiça da entrância mais elevada corresponderão a 95% (noventa e cinco por cento) dos subsídios assegurados aos Procuradores de Justiça.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A implementação do disposto nesta Lei Complementar ocorrerá em 05 (cinco) anos, a partir de janeiro de 2017, de acordo com a disponibilidade orçamentária do Ministério Público do Estado de Alagoas.\nParágrafo único. Será implantada uma redução anual de pelo menos 1% (um por cento), observado o disposto no caput deste artigo, entre os valores dos subsídios referidos no art. 1º desta Lei Complementar, até se atingir a diferença de 5% (cinco por cento) entre os mesmos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da aplicação desta Lei Complementar correrão por conta das dotações orçamentárias do Ministério Público do Estado de Alagoas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Revogam-se as disposições em contrário.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 29 de novembro de 2017, 200 anos da Emancipação Política e 128 anos da República.\nJOSÉ RENAN VASCONCELOS CALHEIROS FILHO\nGovernador\nEste texto não substitui o publicado no DOE do dia 30.11.2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 46, de 2017; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2018-047",
+   "short": "LC 47/2018",
+   "title": "Lei Complementar nº 47, de 2018",
+   "url": "https://sapl.al.al.leg.br/norma/1600",
+   "first_law": "lc-2018-047",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-04-30",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2018/1600/lei_complementar_no_47_de_27.04.2018.pdf",
+     "sha256": "d5744b9a2f5f592fe45419762a561012d1849129d46c81fe35cbfa0cdf322927",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 47, DE 27 DE ABRIL DE 2018.\nCRIA, NO ÂMBITO DO ESTADO DE ALAGOAS, A CÂMARA DE PREVENÇÃO E RESOLUÇÃO ADMINISTRATIVA DE CONFLITOS, INTEGRANTE DA ESTRUTURA DA PROCURADORIA GERAL DO ESTADO – PGE, ALTERA A LEI COMPLEMENTAR ESTADUAL Nº 7, DE 18 DE JULHO DE 1991, ESTABELECE OS REQUISITOS PARA\nPAGAMENTO | DE | PRECATÓRIOS\nMEDIANTE COMPENSAÇÃO COM DÉBITOS DE NATUREZA TRIBUTÁRIA OU DE OUTRA NATUREZA E DÁ OUTRAS PROVIDÊNCIAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criada, no âmbito do Estado de Alagoas, a Câmara de Prevenção e Resolução Administrativa de Conflitos, nos termos do art. 32 da Lei Federal nº 13.140, de 26 de junho de 2015, que dispõe sobre a auto composição de conflitos na administração pública, do art. 174 da Lei Federal nº 13.105, de 16 de março de 2015 (Código de Processo Civil – CPC), e do inciso III do § 8º do art. 97 do Ato das Disposições Constitucionais Transitórias – ADCT.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A câmara referida no art. 1º desta Lei Complementar integra a estrutura da Procuradoria Geral do Estado – PGE.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O parágrafo único do art. 22 da Lei Complementar Estadual nº 7, de 1991, passa a vigorar com a seguinte redação:\n“Art. 22. São Procuradorias Especializadas:\n(...)\nParágrafo único. Os Procuradores de Estado nas funções de Corregedor-Geral, Subcorregedor-Geral, Coordenador do Núcleo Especial, Coordenadores e Subcoordenadores dos Órgãos Operativos e integrantes da Assessoria Especial e da Câmara de Prevenção e Resolução Administrativa de Conflitos, farão jus à gratificação de função, privativa do cargo de Procurador de Estado, conforme Anexos I e II desta Lei Complementar.” (NR)\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Lei Complementar Estadual nº 7, de 1991, passa a vigorar acrescida dos dispositivos adiante indicados, com a seguinte redação:\nI – o subitem 3.4 ao item 3 da alínea a do inciso II do art. 12:\n“Art. 12. São órgãos componentes da estrutura da Procuradoria Geral do Estado:\n(...)\nII – ÓRGÃOS DE DIREÇÃO SUPERIOR:\na) Gabinete do Procurador-Geral do Estado, integrado por:\n(...)\n3. Assessoria do Gabinete do Procurador-Geral do Estado:\n(...)\n3.4. Câmara de Prevenção e Resolução Administrativa de Conflitos.\n(...)” (AC)\nII – o Título I-B, compreendendo os arts. 25-F a 25-U:\n“TÍTULO I-B\nDA CÂMARA DE PREVENÇÃO E RESOLUÇÃO ADMINISTRATIVA DE CONFLITOS.\n"
+      },
+      "art-0025-f": {
+       "label": "Art. 25-F",
+       "kind": "article",
+       "text": "Art. 25-F. A Câmara de Prevenção e Resolução Administrativa de Conflitos tem atribuição relacionada à solução consensual de conflitos no âmbito administrativo, tais como:\nI – dirimir conflitos envolvendo órgãos e entidades da administração pública;\nII – avaliar a admissibilidade dos pedidos de resolução de conflitos, por meio de composição, no caso de controvérsia entre particular e pessoa jurídica de direito público;\nIII – promover, quando couber, a celebração de termo de ajustamento de conduta; e\nIV – compor, mediante acordo direto com os credores, o pagamento de precatórios devidos pelo Estado de Alagoas, suas autarquias e fundações.\n§ 1º A composição e o funcionamento da Câmara de Prevenção e Resolução Administrativa de Conflitos serão estabelecido por Decreto, devendo conter, no mínimo, 1 (um) representante da Procuradoria Geral do Estado – PGE, 1 (um) representante do Gabinete Civil, 1 (um) representante da Secretaria de Estado da Fazenda – SEFAZ e 1 (um) representante da Secretaria de Estado do Planejamento, Gestão e Patrimônio – SEPLAG, os quais serão indicados pelos respectivos órgãos e nomeados por ato do Chefe do Poder Executivo.\n§ 2º A submissão do conflito à Câmara de Prevenção e Resolução Administrativa de Conflitos é facultativa e será cabível na forma e nos casos previstos em Decreto.\n§ 3º Se houver consenso entre as partes, o acordo será reduzido a termo e constituirá título executivo extrajudicial.\n§ 4º Os termos de conciliação e mediação administrativas deverão indicar a previsão dos recursos orçamentários que assegurem o pagamento das obrigações assumidas pela administração pública, e o processamento da despesa deverá observar as normas previstas na Lei Federal nº 4.320, de 17 de março de 1964.\n§ 5º Não se incluem na competência da Câmara de Prevenção e Resolução Administrativa de Conflitos as controvérsias que somente possam ser resolvidas por atos ou concessão de direitos sujeitos à autorização do Poder Legislativo.\n§ 6º Compreendem-se na sua competência a prevenção e a resolução de conflitos que envolvam equilíbrio econômico-financeiro de contratos celebrados pela administração com particulares.\n"
+      },
+      "art-0025-g": {
+       "label": "Art. 25-G",
+       "kind": "article",
+       "text": "Art. 25-G. A Câmara de Prevenção e Resolução Administrativa de Conflitos tem como diretrizes:\nI – a instituição de valores e meios jurídicos que aprofundem o relacionamento dos cidadãos com a administração pública;\nII – a prevenção e a solução de controvérsias administrativas e judiciais entre os cidadãos e o Estado de Alagoas ou entre órgãos da Administração Pública Estadual Direta e Indireta;\nIII – a garantia da juridicidade, da eficácia, da estabilidade, da segurança e da boa-fé das relações jurídicas e administrativas;\nIV – a agilização e a efetividade dos procedimentos de prevenção e solução de controvérsias;\nV – a racionalização da judicialização de litígios envolvendo a Administração Pública Estadual Direta e Indireta;\nVI – a redução de passivos financeiros decorrentes de controvérsias de repercussão coletiva; e\nVII – a redução de passivos financeiros decorrentes das ações judiciais e dos precatórios devidos pelo Estado de Alagoas, suas autarquias e fundações.\n"
+      },
+      "art-0025-h": {
+       "label": "Art. 25-H",
+       "kind": "article",
+       "text": "Art. 25-H. A Câmara de Prevenção e Resolução Administrativa de Conflitos pautará seus atos pelos princípios da juridicidade, da impessoalidade, da igualdade, da moralidade, da imparcialidade, do interesse público, da segurança e da estabilidade das relações jurídicas, da eficiência, da ampla defesa, do contraditório, da motivação, boa-fé, economicidade, publicidade, razoabilidade, oralidade, informalidade e transparência.\n§ 1º A eficácia dos termos de conciliação e mediação administrativas resultantes dos processos submetidos à Câmara ora instituída dependerá de homologação do Procurador-Geral do Estado.\n§ 2º A conciliação e mediação administrativas homologada implicará coisa julgada administrativa e renúncia a todo e qualquer direito objeto da controvérsia.\n"
+      },
+      "art-0025-i": {
+       "label": "Art. 25-I",
+       "kind": "article",
+       "text": "Art. 25-I. A conciliação dos precatórios devidos pelo Estado de Alagoas, suas autarquias e fundações, deverá ser realizada por comissão composta por 1 (um) representante da Procuradoria Geral do Estado – PGE, integrante da Câmara, 1 (um) representante da Secretaria de Estado da Fazenda – SEFAZ e 1 (um) representante da Secretaria de Estado do Planejamento, Gestão e Patrimônio – SEPLAG, os quais serão indicados pelos respectivos órgãos e nomeados por ato do Chefe do Poder Executivo.\n"
+      },
+      "art-0025-j": {
+       "label": "Art. 25-J",
+       "kind": "article",
+       "text": "Art. 25-J. À conciliação dos precatórios será destinado o percentual de 50% (cinquenta por cento) dos recursos de que tratam os §§ 1º e 2º do art. 97 do ADCT.\n"
+      },
+      "art-0025-k": {
+       "label": "Art. 25-K",
+       "kind": "article",
+       "text": "Art. 25-K. A conciliação, mediante ato de convocação do credor do precatório devidamente publicado no Diário Oficial do Estado – DOE, será provocada pela PGE e observará os seguintes parâmetros:\nI – obediência rigorosa à ordem cronológica de inscrição do precatório;\nII – pagamento com redução de até 40% (quarenta por cento) do valor do precatório, observados os critérios definidos em Decreto;\nIII – possibilidade de pagamento parcelado, em prazo não superior a 2 (dois) anos, para precatório cujo valor obtido após a redução prevista no inciso II deste artigo exceda a 1/3 (um terço) dos recursos repassados mensalmente ao Poder Judiciário previstos no art. 97, §§ 2º e 8º, inciso III, do ADCT;\nIV – incidência dos descontos legais sobre o valor conciliado; e\nV – quitação integral da dívida objeto da conciliação e renúncia a qualquer discussão acerca dos critérios de cálculo do percentual apurado e do valor devido.\nParágrafo único. As demais condições e requisitos para a formalização do termo de conciliação dos precatórios serão previstos em Decreto.\n"
+      },
+      "art-0025-l": {
+       "label": "Art. 25-L",
+       "kind": "article",
+       "text": "Art. 25-L. Será preservada a ordem cronológica do precatório não conciliado.\n"
+      },
+      "art-0025-m": {
+       "label": "Art. 25-M",
+       "kind": "article",
+       "text": "Art. 25-M. O termo de conciliação dos precatórios será submetido à apreciação do Procurador-Geral do Estado e à posterior homologação do Juízo responsável pelo pagamento do precatório do respectivo Tribunal.\nParágrafo único. A homologação é condição para o cumprimento das condições estabelecidas no termo de conciliação dos precatórios.\n"
+      },
+      "art-0025-n": {
+       "label": "Art. 25-N",
+       "kind": "article",
+       "text": "Art. 25-N. A instauração de procedimento administrativo para a resolução consensual de conflito no âmbito da administração pública suspende a prescrição.\n§ 1º Considera-se instaurado o procedimento quando a Câmara de Prevenção e Resolução Administrativa de Conflitos emitir juízo de admissibilidade, retroagindo a suspensão da prescrição à data de formalização do pedido de resolução consensual do conflito.\n§ 2º Em se tratando de matéria tributária, a suspensão da prescrição deverá observar o disposto na Lei Federal nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional – CTN).\n"
+      },
+      "art-0025-o": {
+       "label": "Art. 25-O",
+       "kind": "article",
+       "text": "Art. 25-O. As controvérsias jurídicas que envolvam a Administração Pública Estadual Direta, suas autarquias e fundações poderão ser objeto de transação por adesão, com fundamento em:\nI – autorização do Procurador-Geral do Estado, com base na jurisprudência pacífica do Supremo Tribunal Federal – STF ou de tribunais superiores; ou\nII – parecer do Procurador-Geral do Estado, aprovado pelo Governador do Estado.\n§ 1º Os requisitos e as condições da transação por adesão serão definidos em resolução administrativa própria da PGE.\n§ 2º Ao fazer o pedido de adesão, o interessado deverá juntar prova de atendimento aos requisitos e às condições estabelecidos na resolução administrativa da PGE.\n§ 3º A resolução administrativa da PGE terá efeitos gerais e será aplicada aos casos idênticos, tempestivamente habilitados mediante pedido de adesão, ainda que solucione apenas parte da controvérsia.\n§ 4º A adesão implicará renúncia do interessado ao direito sobre o qual se fundamenta a ação ou o recurso, eventualmente pendentes, de natureza administrativa ou judicial, no que tange aos pontos compreendidos pelo objeto da resolução administrativa da PGE.\n§ 5º Se o interessado for parte em processo judicial inaugurado por ação coletiva, a renúncia ao direito sobre o qual se fundamenta a ação deverá ser expressa, mediante petição dirigida ao juiz da causa.\n§ 6º A formalização de resolução administrativa da PGE destinada à transação por adesão não implica a renúncia tácita à prescrição nem sua interrupção ou suspensão.\n"
+      },
+      "art-0025-p": {
+       "label": "Art. 25-P",
+       "kind": "article",
+       "text": "Art. 25-P. No caso de conflitos que envolvam controvérsia jurídica entre órgãos ou entidades de direito público que integram a Administração Pública Estadual, a Procuradoria Geral do Estado deverá realizar composição extrajudicial do conflito, observados os procedimentos previstos em ato do Procurador-Geral do Estado.\n§ 1º Na hipótese do caput deste artigo, se não houver acordo quanto à controvérsia jurídica, caberá ao Procurador-Geral do Estado dirimi-la, com fundamento na legislação afeta.\n§ 2º Nos casos em que a resolução da controvérsia implicar o reconhecimento da existência de créditos do Estado, de suas autarquias e fundações em face de pessoas jurídicas de direito público do Estado, o Procurador-Geral do Estado poderá solicitar à SEPLAG a adequação orçamentária para quitação das dívidas reconhecidas como legítimas.\n§ 3º A composição extrajudicial do conflito não afasta a apuração de responsabilidade do agente público que deu causa à dívida, sempre que se verificar que sua ação ou omissão constitui, em tese, infração disciplinar.\n§ 4º Nas hipóteses em que a matéria objeto do litígio esteja sendo discutida em ação de improbidade administrativa ou sobre ela haja decisão do Tribunal de Contas do Estado, a conciliação de que trata o caput deste artigo dependerá da anuência expressa do juiz da causa ou do Conselheiro Relator.\n"
+      },
+      "art-0025-q": {
+       "label": "Art. 25-Q",
+       "kind": "article",
+       "text": "Art. 25-Q. É facultado aos Municípios, suas autarquias e fundações públicas, bem como às empresas públicas e sociedades de economia mista estaduais, submeter seus litígios com órgãos ou entidades da Administração Pública Estadual à PGE, para fins de composição extrajudicial do conflito.\n"
+      },
+      "art-0025-r": {
+       "label": "Art. 25-R",
+       "kind": "article",
+       "text": "Art. 25-R. A propositura de ação judicial em que figurem concomitantemente nos polos ativo e passivo órgãos ou entidades de direito público que integrem a Administração Pública Estadual deverá ser previamente autorizada pelo Procurador-Geral do Estado.\n"
+      },
+      "art-0025-s": {
+       "label": "Art. 25-S",
+       "kind": "article",
+       "text": "Art. 25-S. Os servidores e empregados públicos que participarem do processo de composição extrajudicial do conflito, somente poderão ser responsabilizados civil, administrativa ou criminalmente quando, mediante dolo ou fraude, receberem qualquer vantagem patrimonial indevida, permitirem ou facilitarem sua recepção por terceiro, ou para tal concorrerem.\n"
+      },
+      "art-0025-t": {
+       "label": "Art. 25-T",
+       "kind": "article",
+       "text": "Art. 25-T. A composição poderá ser feita pela internet ou por outro meio de comunicação que permita a transação a distância, desde que as partes estejam de acordo.\n"
+      },
+      "art-0025-u": {
+       "label": "Art. 25-U",
+       "kind": "article",
+       "text": "Art. 25-U. O Poder Legislativo e o Tribunal de Contas do Estado deverão ser informados mensalmente acerca dos termos de conciliação e mediação administrativas homologados pelo Procurador-Geral do Estado ou pelo Juízo responsável pelo pagamento do precatório do respectivo Tribunal.” (AC)\nArt. 5º Nos termos do art. 105 do ADCT da Constituição Federal, enquanto vigorar o regime de pagamento de precatórios previsto no art. 101 do mesmo ADCT, a compensação de precatórios do Estado, de suas autarquias e fundações, com débitos de natureza tributária ou de outra natureza que, até 25 de março de 2015, tenham sido inscritos na dívida ativa do Estado de Alagoas, observará os termos e condições estabelecidos nesta Lei Complementar.\n§ 1º Os créditos dos precatórios requisitórios poderão ser utilizados para a compensação, após o abatimento, retenção e recolhimento aos cofres públicos estaduais, dos eventuais tributos incidentes na fonte, que será efetuado pelo interessado na compensação.\n§ 2º Alternativamente ao disposto no § 1º deste artigo, o interessado poderá oferecer no pedido de compensação de créditos de precatórios em valor total superior ao valor da dívida ativa objeto da quitação e que seja suficiente para quitar, também, os valores dos tributos que sejam objeto de retenção legal.\n§ 3º O saldo remanescente dos créditos não utilizados para fins de compensação manter-se-á na ordem cronológica de apresentação do precatório.\n§ 4º Considera-se inscrito em dívida ativa, para fins de compensação, o ato administrativo de inscrição até a data constante no caput deste artigo, independente de atos posteriores em relação à exigibilidade do crédito nas hipóteses de suspensão.\nArt. 6º A compensação de créditos de precatórios com débitos inscritos em dívida ativa será veiculada por meio de ato do Poder Executivo, que tem a competência para estipular seus critérios e condições, admitida a habilitação de credores originários e cessionários de precatórios não pagos e requisitados à entidade devedora.\n§ 1º Considera-se credor originário aquele em nome de quem foi expedido o precatório.\n§ 2º Consideram-se também originários, para os fins desta Lei Complementar, os créditos de litisconsortes, de substitutos processuais, de honorários de sucumbência e de honorários contratuais, desde que, com relação aos últimos, devidamente destacados e reservados, tenha sido juntado o contrato ao processo de execução antes da expedição do ofício requisitório, a teor do contido no § 4º do art. 22 da Lei Federal nº 8.906, de 4 de julho de 1994.\n§ 3º Não serão admitidos os créditos em que tenha ocorrido sucessão causa mortis, salvo se já realizado o inventário e partilha do crédito, hipótese em que o interessado deverá apresentar o respectivo formal ou escritura pública de inventário e partilha.\n§ 4º Os créditos objeto de cessão devem representar percentual do crédito total do credor originário, observando-se a cadeia dominial de sucessão do crédito, devendo os instrumentos públicos de cessão serem apresentados em original ou cópia autenticada, nos autos judiciais que originaram a requisição de pagamento e nos autos de precatório requisitório, levando-se em conta para estabelecimento da preferência entre cessionários a data de celebração da cessão, sem prejuízo, ainda, da comprovação das comunicações a que faz alusão o § 14 do art. 100 da Constituição Federal.\n§ 5º Os pedidos de compensação serão apreciados preferencialmente na seguinte ordem:\nI – o maior valor total dos débitos de natureza tributária ou de outra natureza, a ser compensada, que, até 25 de março de 2015, tenha sido inscrita na dívida ativa do Estado do Alagoas, do mesmo interessado, considerado o Cadastro Nacional de Pessoas Jurídicas – CNPJ da matriz; e\nII – a ordem cronológica de preferência dos créditos de precatórios objeto de compensação, do mais antigo para o mais novo.\n§ 6º Em caso de indeferimento total ou parcial do pedido de compensação, será admitida a substituição dos créditos originalmente apresentados, atendidas as condições e requisitos estabelecidos em ato do Chefe do Poder Executivo.\n§ 7º O ato de que trata o caput deste artigo poderá:\nI – estabelecer parâmetros diferenciados de compensação, de acordo com a natureza e o valor do crédito, dentre outros, podendo combiná-los entre si;\nII – fixar como condição para adesão à compensação dentre outras:\na) o pagamento prévio, ainda que parcelado, de parte do débito tributário inscrito em dívida ativa;\nb) a sujeição ao regime de compensação, de todos os débitos do requerente, de natureza tributária ou de outra natureza, que, até 25 de março de 2015, tenham sido inscritos na dívida ativa do Estado do Alagoas; e\nc) o pagamento, ainda que parcelado, de eventual diferença em favor do Estado, nos casos em que o valor do precatório seja inferior ao do valor inscrito em dívida ativa.\n§ 8º As delimitações de que tratam os incisos I e II do § 7º deste artigo somente se farão por meio de utilização de parâmetros gerais, tais como a natureza do crédito, seu valor, a natureza da demanda que o originou, ou parâmetro que objetive concretizar políticas de administração fazendária.\n§ 9º O ato de que trata o caput deste artigo poderá ser revogado e substituído por outro, a qualquer tempo, por meio de ato do Chefe do Poder Executivo.\n§ 10. O ato de que trata o caput deste artigo ou mesmo aqueles que o substituírem não poderão prever para o pagamento prévio, descrito na alínea a do inciso II do § 7º deste artigo, importância superior a 20% (vinte por cento) do valor da dívida consolidada junto ao Estado da qual pretende o devedor ver compensada, independente da natureza do crédito, seu valor, a natureza da demanda que o originou ou da faculdade prevista no § 7º deste artigo.\nArt. 7º Não podem ser oferecidos à compensação os créditos de precatório que sejam objeto de qualquer discussão judicial ou administrativa sobre sua liquidez, certeza ou exigibilidade, quantificação dos créditos ou mesmo sobre a legitimidade ou titularidade do credor.\nParágrafo único. Não podem ser utilizados créditos de precatórios, sobre os quais incida constrição judicial, exceto que esta tenha sido deferida em favor do Estado do Alagoas.\nArt. 8º Atendidos aos requisitos mínimos de admissibilidade estabelecidos em ato do Chefe do Poder Executivo, o pedido de compensação de que trata esta Lei Complementar suspende a exigibilidade do crédito tributário ou de outra natureza inscrito em dívida ativa, bem como a do valor do crédito de precatório oferecido.\nParágrafo único. Nos casos em que o ato de que trata o § 7º do art. 7º desta Lei Complementar fixar, como condição para adesão à compensação, o pagamento prévio de parte do débito tributário inscrito em dívida ativa, a suspensão da exigibilidade do crédito fica condicionada ao referido pagamento, sem prejuízo das demais condições de admissibilidade mencionadas no caput deste artigo.\nArt. 9º O pedido de compensação importa confissão irrevogável e irretratável dos débitos fiscais e expressa renúncia a qualquer defesa, recurso administrativo ou ação judicial, bem como desistência dos já interpostos, com renúncia ao direito que se funda a ação, relativamente aos débitos fiscais incluídos no pedido por opção do requerente, ficando o mesmo responsável pelo integral pagamento dos honorários advocatícios, das despesas e custas processuais.\nParágrafo único. Para as dívidas ativas ajuizadas, o pagamento de honorários junto à PGE, bem como das despesas e custas processuais, junto às Varas da Fazenda Pública de Execução Fiscal, também é requisito para a realização da pretendida compensação.\nArt. 10. O Poder Executivo estabelecerá os critérios e procedimentos para a execução da compensação de precatórios prevista nos arts. 5º a 9º desta Lei Complementar.\nParágrafo único. A compensação de que trata esta Lei Complementar terá aplicabilidade enquanto vigorar o regime especial introduzido pelo art. 101 do ADCT.\nArt. 11. A execução desta Lei Complementar correrá à conta das dotações orçamentárias específicas, alocadas nos encargos financeiros do Estado.\nParágrafo único. Para os efeitos do disposto no caput deste artigo, fica o Poder Executivo autorizado a abrir créditos adicionais no Orçamento de 2018.\nArt. 12. Deverá ser republicado o inteiro teor da Lei Complementar Estadual nº 7, de 1991, com as modificações nela realizadas desde a sua entrada em vigor.\nArt. 13. Esta Lei Complementar entra em vigor após decorridos 60 (sessenta) dias de sua publicação oficial.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 27 de abril de 2018, 202º da Emancipação Política e 130º da República.\nJOSÉ RENAN VASCONCELOS CALHEIROS FILHO\nGovernador\nEste texto não substitui o publicado no DOE do dia 30.04.2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 47, de 2018; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2019-049",
+   "short": "LC 49/2019",
+   "title": "Lei Complementar nº 49, de 2019",
+   "url": "https://sapl.al.al.leg.br/norma/1614",
+   "first_law": "lc-2019-049",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-07-25",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2019/1614/lei_complementar_no_49_de_24_de_julho_de_2019.pdf",
+     "sha256": "454db60bddb91ba4e77c813175be6f1f6dacff69b2aca7be01fe27465588957a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 49, DE 24 DE JULHO DE 2019.\nALTERA AS LEIS COMPLEMENTARES ESTADUAIS NºS 30, DE 15 DE DEZEMBRO DE 2011, 35, DE 26 DE JULHO DE 2012 E 27, DE 30 DE NOVEMBRO DE 2009.\nO GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 1º da Lei Complementar Estadual nº 30, de 15 de dezembro de 2011, passa a vigorar com a seguinte redação:\n“Art. 1º Fica criada a Região Metropolitana do Vale do Paraíba – RMVP, face ao que dispõe o art. 41 da Constituição Estadual, constituída pelo agrupamento dos Municípios de Atalaia, Capela, Cajueiro, Viçosa, Mar Vermelho, Chã Preta, Paulo Jacinto, Maribondo, Boca da Mata, Tanque D’Arca e Pindoba”. (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O art. 1º da Lei Complementar Estadual nº 35, de 26 de julho de 2012, passa a vigorar com a seguinte redação:\n“Art. 1º Fica criada a Região Metropolitana de Caetés – RMC, face ao que dispõe o art. 41 da Constituição Estadual, constituída pelo argumento dos Municípios de São Miguel dos Campos e Coruripe, para integrar a organização, o planejamento e a execução de funções públicas de interesse comum”. (NR)\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O art. 1º da Lei Complementar Estadual nº 27, de 30 de novembro de 2009, passa a vigorar com a seguinte redação:\n“Art. 1º Fica criada a Região Metropolitana do Agreste – RMA, face ao que dispõe o art. 41 da Constituição Estadual, constituída pelo agrupamento dos Municípios de Arapiraca, Campo Grande, Coité do Nóia, Craíbas, Feira Grande, Girau do Ponciano, Igaci, Lagoa da Canoa, Olho D’Água Grande, São Sebastião, Taquarana, Traipú, Palmeira dos Índios, Estrela de Alagoas, Belém, Tanque D’Arca, São Braz e Jaramataia, para integrar a organização, o planejamento e a execução de funções públicas de interesse comum”. (NR)\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Revogam-se as disposições em contrário.\nPALÁCIO REPÚBLICA DOS PALMARES em Maceió, 24 de julho de 2019, 203º da Emancipação Política e 131º da República.\nJOSÉ LUCIANO BARBOSA DA SILVA\nVice-Governador no exercício do cargo de Governador do Estado\nEste texto não substitui o publicado no DOE do dia 25.07.2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 49, de 2019; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Leis Complementares: the SAPL of the Assembleia Legislativa lists each one with a PDF of its text (texto_integral). Scanned PDFs without a text layer are left out. A text that shows no alteration (no \"Alterada pela ...\", \"Redação dada/acrescentada/revogada pela ...\" note) is given as enacted, credited to the act and dated by its publication in the Diário Oficial do Estado as SAPL records it (or, when SAPL records no publication date, by its date), only when no later Lei Complementar listed in SAPL (its text, or for a scanned one its SAPL summary) cites it next to words of amendment or repeal. A compiled text (one that carries such notes) is given only as its text in force, credited to the Assembly, dated by the latest date its notes cite, and only when no later Lei Complementar cites it next to words of amendment or repeal after that date.",
+  "In a compiled text the superseded wordings (\"REDAÇÃO ORIGINAL: ...\", \"REDAÇÃO DADA PELA ...: ...\") are printed in small type (8 pt against 12 pt): only the body type is kept; the notes the body type carries, such as \"(Redação dada pela Lei Complementar n° 22, de 30.04.2002)\", are kept as printed. The running header of later pages (\"ESTADO DE ALAGOAS / GABINETE DO GOVERNADOR\") is left out. Lines are joined into paragraphs (a paragraph starts after a blank line or at the first-line indent); table cells on one row are separated by \" | \".",
+  "One file per Art.; headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the heading, the title, the summary (ementa) and the enacting words. Text after the last article (place, date, signatures, annexes) stays with the last article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Assembly's compiled edition."
+ ]
+}

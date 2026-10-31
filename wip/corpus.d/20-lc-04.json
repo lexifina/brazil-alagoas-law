@@ -1,0 +1,523 @@
+{
+ "country": {
+  "code": "BR-AL",
+  "name": "Alagoas",
+  "slug": "brazil-alagoas",
+  "lang": "pt",
+  "tz": "America/Maceio",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Assembleia Legislativa do Estado de Alagoas",
+   "email": "legislacao@al.al.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. The Emendas Constitucionais of Alagoas take effect on their publication; this record dates the compiled Constituição by the date of the latest Emenda it includes, as that Emenda prints it.",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Assembleia Legislativa do Estado de Alagoas (www.al.al.leg.br, SAPL sapl.al.al.leg.br). Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Assembleia Legislativa do Estado de Alagoas: SAPL records of the Leis Complementares and their PDFs",
+   "url": "https://www.al.al.leg.br",
+   "retrieved": "2026-10-30",
+   "licence": "Texts: Assembleia Legislativa do Estado de Alagoas (www.al.al.leg.br, SAPL sapl.al.al.leg.br). Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the Diário Oficial do Estado is authoritative.",
+   "notes": "8 acts in this part."
+  }
+ ],
+ "laws": {
+  "lc-2024-060": {
+   "label": "Lei Complementar nº 60, de 2024",
+   "title": "ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR N° 7, DE 18 DE JULHO DE 1991, QUE INSTITUI A LEI ORGÂNICA DA ADVOCACIA GERAL DO ESTADO DE ALAGOAS, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2024-01-05",
+   "published": "2024-01-05",
+   "url": "https://sapl.al.al.leg.br/norma/2896",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-061": {
+   "label": "Lei Complementar nº 61, de 2024",
+   "title": "LEI COMPLEMENTAR QUE REGULAMENTA O BENEFÍCIO DE ABONO PERMANÊNCIA NO ÂMBITO DO PODER EXECUTIVO ESTADUAL, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2024-06-10",
+   "published": "2024-06-11",
+   "url": "https://sapl.al.al.leg.br/norma/3000",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-062": {
+   "label": "Lei Complementar nº 62, de 2024",
+   "title": "DISPÕE ACERCA DE PROCEDIMENTO QUE AUTORIZA A DOAÇÃO DE IMÓVEL DE PROPRIEDADE DO ESTADO DE ALAGOAS PARA A CONSTRUÇÃO DE UNIDADES HABITACIONAIS POPULARES, DE ACORDO COM A PORTARIA MCID Nº 724, DE 15 DE JUNHO DE 2023, DO MINISTÉRIO DAS CIDADES.\"",
+   "kind": "law",
+   "enacted": "2024-06-18",
+   "published": "2024-06-19",
+   "url": "https://sapl.al.al.leg.br/norma/3055",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-063": {
+   "label": "Lei Complementar nº 63, de 2024",
+   "title": "CRIA O CENTRO DE AUTOCOMPOSIÇÃO DE CONFLITOS - COMPORT, NO ÂMBITO DO MINISTÉRIO PÚBLICO DO ESTADO DE ALAGOAS.",
+   "kind": "law",
+   "enacted": "2024-07-09",
+   "published": "2024-07-09",
+   "url": "https://sapl.al.al.leg.br/norma/3056",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2024-065": {
+   "label": "Lei Complementar nº 65, de 2024",
+   "title": "ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR ESTADUAL Nº 52, DE 30 DE DEZEMBRO DE 2019, QUE REORGANIZA O REGIME PRÓPRIO DE PREVIDÊNCIA SOCIAL DOS SERVIDORES PÚBLICOS DO ESTADO DE ALAGOAS - RPPS/AL, ATENDE DISPOSITIVOS DA EMENDA CONSTITUCIONAL FEDERAL Nº 103, DE 12 DE NOVEMBRO DE 2019, ESTABELECE O ÍNDICE DE ATUALIZAÇÃO MONETÁRIA DE DÉBITOS PREVIDENCIÁRIOS, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2024-12-12",
+   "published": "2024-12-23",
+   "url": "https://sapl.al.al.leg.br/norma/3244",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-066": {
+   "label": "Lei Complementar nº 66, de 2025",
+   "title": "ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR ESTADUAL N° 7, DE 18 DE JULHO DE 1991, QUE INSTITUI A LEI ORGÂNICA DA ADVOCACIA GERAL DO ESTADO DE ALAGOAS, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-05-06",
+   "published": "2025-05-08",
+   "url": "https://sapl.al.al.leg.br/norma/3361",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-067": {
+   "label": "Lei Complementar nº 67, de 2025",
+   "title": "ALTERA O § 1º DO ART. 45 DA LEI COMPLEMENTAR Nº 15, DE 22 DE NOVEMBRO DE 1996.",
+   "kind": "law",
+   "enacted": "2025-08-21",
+   "published": "2025-08-22",
+   "url": "https://sapl.al.al.leg.br/norma/3511",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2025-068": {
+   "label": "Lei Complementar nº 68, de 2025",
+   "title": "INSTITUI, NO ÂMBITO DO MINISTÉRIO PÚBLICO DO ESTADO DE ALAGOAS, A LICENÇA COMPENSATÓRIA POR EXERCÍCIO DE FUNÇÕES E ACUMULO DE ATIVIDADES.",
+   "kind": "law",
+   "enacted": "2025-12-04",
+   "published": "2025-12-09",
+   "url": "https://sapl.al.al.leg.br/norma/3646",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lc-2024-060",
+   "short": "LC 60/2024",
+   "title": "Lei Complementar nº 60, de 2024",
+   "url": "https://sapl.al.al.leg.br/norma/2896",
+   "first_law": "lc-2024-060",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-01-05",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2024/2896/lei_complementar_no_60_de_4_de_janeiro_de_2024.pdf",
+     "sha256": "1718a12a87731f946879579f0e2ae7c29a142f42821cf608dc8ea8b4d6b4ff53",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 60, DE 4 DE JANEIRO DE 2024.\nALTERA DISPOSITIVOS DA LEI COMPLEMENTAR Nº 7, DE 18 DE JULHO DE 1991, QUE INSTITUI A LEI ORGÂNICA DA ADVOCACIA GERAL DO ESTADO DE ALAGOAS, E DÁ OUTRAS PROVIDÊNCIAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os dispositivos adiante indicados da Lei Complementar nº 7, de 18 de julho de 1991, passam a vigorar com a seguinte redação:\nI – a ementa:\n“INSTITUI A LEI ORGÂNCIA DA PROCURADORIA GERAL DO ESTADO – PGE, E DÁ OUTRAS PROVIDÊNCIAS.” (NR)\nII – o Título I:\n“DA ORGANIZAÇÃO E DA COMPETÊNCIA DA PROCURADORIA GERAL DO ESTADO – PGE.” (NR)\nIII – o art. 1º:\n“Art. 1º A Procuradoria Geral do Estado – PGE, instituição permanente e essencial à administração da justiça, tem por finalidade a preservação do interesse público, o resguardo e o controle da legalidade, da moralidade, da impessoalidade e demais princípios da Administração Pública e o exercício da representação judicial e da consultoria jurídica do Estado.\nParágrafo único. Os órgãos da Administração Direta do Estado não poderão instituir setor, divisão, coordenação ou qualquer modalidade de subdivisão, ou nomear qualquer servidor para o desempenho das atribuições previstas nesta Lei Complementar como de competência da PGE.” (NR)\nIV – o art. 2º:\n“Art. 2º São princípios institucionais da Procuradoria Geral do Estado – PGE a unidade e a indivisibilidade.” (NR)\nV – o caput e o parágrafo único do art. 3º:\n“Art. 3º São funções institucionais da Procuradoria Geral do Estado – PGE:\n(...)\nParágrafo único. As funções institucionais da PGE são de competência privativa dos Procuradores de Estado, organizados em carreira e regidos na forma desta Lei Complementar.” (NR)\nVI – os incisos I, II e XXI do caput do art. 4º e seu § 1º:\n“Art. 4º À Procuradoria Geral do Estado – PGE compete:\nI – na forma do art. 132 da Constituição Federal de 1988 a representação judicial e extrajudicial do Estado e de suas autarquias e fundações públicas;\nII – promover a inscrição na Dívida Ativa dos créditos tributários e não tributários do Estado, de suas autarquias e fundações públicas, cabendo-lhe o controle e a cobrança judicial e extrajudicial;\n(...)\nXXI – coordenar e supervisionar tecnicamente os serviços jurídicos das autarquias e fundações estaduais, das empresas públicas e das sociedades de economia mista sob controle do Estado, enquanto não forem absorvidos definitivamente pela PGE, na forma do art. 132 da Constituição Federal de 1988; (...)\n§ 1º As autarquias e fundações estaduais que excepcionalmente contarem com serviços jurídicos próprios na forma do art. 69 do Ato das Disposições Constitucionais Transitórias – ADCT da Constituição Federal, integrados por Procuradores Autárquicos ou Advogados Fundacionais, serão por estes representadas judicialmente sob a coordenação e supervisão técnica da Procuradoria Geral do Estado até a extinção dos cargos, quando passará definitivamente às atribuições exclusivas dos Procuradores de Estado, na forma do art. 132 também da Constituição Federal. (...)” (NR)\nVII – o art. 6º:\n“Art. 6º O Conselho Superior da Procuradoria Geral do Estado, órgão superior de deliberação coletiva, tem por finalidade o controle da observância dos princípios institucionais e a supervisão das atividades, ambos da Procuradoria Geral do Estado.” (NR)\nVIII – o inciso I do art. 7º:\n“Art. 7º São atribuições do Conselho Superior:\nI – propor ao Procurador–Geral do Estado a adoção de providências reclamadas pelo interesse público e concernentes ao aperfeiçoamento das atividades operativas da PGE; (...)” (NR)\nIX – o caput do art. 10:\n“Art. 10. A Procuradoria Geral do Estado – PGE, órgão superior de coordenação e supervisão administrativa, será dirigida pelo Procurador-Geral do Estado, escolhido dentre os integrantes da carreira de Procurador de Estado, ativos e inativos na forma do que dispõe a Constituição do Estado de Alagoas.” (NR)\nX – o inciso XXIII do art. 11:\n“XXIII – definir, com a aprovação prévia do Governador, a posição processual do Estado, das autarquias e fundações públicas nas ações populares e civis públicas, bem como propor, também com a aprovação prévia do Governador, ação que tenha por finalidade a sustação, anulação ou desfazimento de ato promovido pelo Poder Legislativo Estadual, sob pena, em ambos os casos, de nulidade do pleito judicial e responsabilidade funcional do procurador infrator.” (NR)\nXI – o caput e o § 3º do art. 19:\n“Art. 19. As atividades da Corregedoria–Geral serão exercidas pelo Corregedor–Geral, e na sua ausência e impedimentos pelo Subcorregedor-Geral, designados pelo Procurador–Geral do Estado e eleitos pelo Conselho Superior para um mandato de 2 (dois) anos, dentre os integrantes estáveis com mais de 10 (dez) anos na carreira e no exercício pleno das funções institucionais nos 3 (três) anos anteriores à indicação relacionada.\n(...)\n§ 3º As funções do Subcorregedor-Geral, estabelecidas no Regimento Interno da Corregedoria Geral, serão exercidas sem prejuízo das atribuições do cargo de Procurador de Estado, salvo na hipótese de necessidade de seu afastamento por decisão do Procurador–Geral do Estado.” (NR)\nXII – o art. 21:\n“Art. 21. As Procuradorias de Estado são órgãos operativos especializados da Procuradoria Geral do Estado – PGE.” (NR)\nXIII – inciso VII do art. 25–B:\n“Art. 25–B: Constituem recursos do FUNPGE:\n(...)\nVII – taxas decorrentes de serviços prestados pela Procuradoria Geral do Estado, nos termos da Lei Estadual nº 4.418, de 27 de dezembro de 1982.” (NR)\nXIV – o art. 84:\n“Art. 84. O Quadro de Pessoal do Serviço de Procuradoria Jurídica do Estado de Alagoas, mantida a atual estrutura, fica denominado Quadro de Pessoal da Procuradoria Geral do Estado – PGE.” (NR)\nXIII – o Anexo III:\n“ANEXO III QUANTITATIVO DE PROCURADORES DE ESTADO EM CADA CLASSE, DE QUE TRATA O § 2º DO ART. 26 DESTA LEI\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Lei Complementar nº 7, de 1991, passa a vigorar acrescida dos dispositivos adiante indicados, com a seguinte redação:\nI – o inciso XV ao art. 7º:\n“Art. 7º São atribuições do Conselho Superior:\n(...)\nXV – aprovar as metas e diretrizes propostas pelo Corregedor-Geral.” (AC)\nII – o § 4º ao art. 19:\n“Art. 19. As atividades da Corregedoria–Geral serão exercidas pelo Corregedor–Geral, e na sua ausência e impedimentos pelo Subcorregedor-Geral, designados pelo Procurador–Geral do Estado e eleitos pelo Conselho Superior para um mandato de 2 (dois) anos, dentre os integrantes estáveis com mais de 10 (dez) anos na carreira e no exercício pleno das funções institucionais nos 3 (três) anos anteriores à indicação relacionada.\n(...)\n§ 4º O Corregedor–Geral poderá ser destituído, antes do término do mandato, por proposta do Procurador–Geral, mediante aprovação por 2/3 (dois terços) do Conselho Superior.” (AC)\nIII – os incisos XXIV e XXV ao art. 11:\n“Art. 11. Compete ao Procurador–Geral do Estado:\n(...)\nXXIV – unificar a jurisprudência administrativa, garantir a correta aplicação das leis, prevenir e dirimir as controvérsias entre os órgãos jurídicos da Administração Estadual inclusive pela edição de súmulas e proposição de pareceres normativos; e\nXXV – estabelecer regras para remoção e lotação de Procurador de Estado.” (AC)\nIV – o item 7 à alínea a do inciso II do art. 12:\n“Art. 12. São órgãos componentes da estrutura da Procuradoria Geral do Estado – PGE:\n(...)\nII – ÓRGÃOS DE DIREÇÃO SUPERIOR:\na) Gabinete do Procurador-Geral do Estado, integrado por:\n(...)\n7. Colégio de Coordenadores.” (AC)\nV – o inciso XIV ao art. 20:\n“Art. 20. São atribuições do Corregedor-Geral:\n(...)\nXIV – elaborar e propor ao Conselho Superior da Procuradoria Geral do Estado as metas e diretrizes de atuação anuais por unidade operacional, buscando proporcionar à sociedade serviço mais célere, com maior eficiência e qualidade.\n(...)” (AC)\nVI – o inciso VIII ao art. 25–B:\n“Art. 25–B: Constituem recursos do FUNPGE:\n(...)\nVIII – outras receitas constituídas por meio de lei ordinária.” (AC)\nVII – os incisos X, XI e XII ao art. 67:\n“Art. 67. É vedado ao Procurador de Estado:\n(...)\nX – exercer suas funções em processo judicial ou administrativo em que seja parte, em que haja atuado como advogado de quaisquer das partes, em que seja interessado parente consanguíneo ou afim, em linha reta ou colateral, até o segundo grau, bem como cônjuge ou companheiro;\nXI – cumprir suas funções em processo judicial ou administrativo quando nele estiver postulando, como defensor público, advogado ou membro do Ministério Público, seu cônjuge ou companheiro, ou qualquer parente, consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau, inclusive; e\nXII – contrariar súmula administrativa ou parecer normativo adotada pelo Procurador–Geral do Estado.” (AC)\nVIII – o Título I-C e seus respectivos arts. 25-V, 25-W e 25-X:\n“TÍTULO I-C DO PARECER NORMATIVO E DA SÚMULA DA PROCURADORIA GERAL DO ESTADO – PGE\n"
+      },
+      "art-0025-v": {
+       "label": "Art. 25-V",
+       "kind": "article",
+       "text": "Art. 25-V. É privativo do Governador, dos Secretários de Estado e dos dirigentes das entidades da Administração Indireta submeter assuntos ao exame do Procurador–Geral do Estado, inclusive para o parecer normativo.\n"
+      },
+      "art-0025-w": {
+       "label": "Art. 25-W",
+       "kind": "article",
+       "text": "Art. 25-W. Os pareceres normativos do Procurador-Geral do Estado são por estes submetidos à aprovação do Governador.\n§ 1º O parecer normativo aprovado e publicado juntamente com o despacho governamental vincula a Administração Estadual, cujos órgãos e entidades ficam obrigados a lhe dar fiel cumprimento.\n§ 2º O parecer normativo aprovado, mas não publicado, obriga apenas as repartições interessadas, a partir do momento em que dele tenham ciência.\n"
+      },
+      "art-0025-x": {
+       "label": "Art. 25-X",
+       "kind": "article",
+       "text": "Art. 25-X. A Súmula da Procuradoria Geral do Estado – PGE tem caráter vinculante e aplicação obrigatória no âmbito da PGE.” (AC)\nIX – (VETADO).\nX – os §§ 3º e 4º ao art. 76:\n“Art. 76. Além da retribuição pelo efetivo exercício do cargo correspondente ao padrão fixado em lei, ao Procurador de Estado são deferidas as seguintes vantagens: (...)\n§ 3º As verbas devidas aos membros da Procuradoria Geral do Estado de Alagoas por substituição, exercício cumulativo de atribuições, desempenho de funções de direção, cheia, assessoramento, secretariado e coordenação na estrutura da Instituição, terão natureza jurídica indenizatória.\n§ 4º Os Procuradores do Estado na ativa que forem nomeados para os cargos de Procurador-Geral, Subprocurador-Geral e Procurador-Chefe de Gabinete, perceberão também retribuição pecuniária do cargo comissionado, não lhes sendo aplicado o disposto no art. 26 da Lei Delegada nº 48, de 30 de dezembro de 2022.” (AC)\nArt. 3º As promoções decorrentes da modificação do quantitativo de Procuradores em cada classe, prevista no Anexo III da Lei Complementar nº 7, de 1991, com a redação dada pelo art. 1º desta Lei Complementar, serão efetivadas em 2 (duas) etapas, a primeira no concurso de promoção para as vagas ocorridas até 30 de junho de 2024 e a segunda no concurso de promoção para as vagas ocorridas até 30 de junho de 2025, de acordo com a disponibilidade orçamentária.\nArt. 4º A TABELA V da Lei Estadual nº 4.418, de 27 de dezembro de 1982, passa a vigorar acrescida dos seguintes itens:\nArt. 5º Ficam extintos 5 (cinco) cargos vagos de Procurador de Estado de 1ª Classe.\nArt. 6º Esta Lei entra em vigor na data da sua publicação.\nArt. 7º Revogam–se as disposições em contrário, em especial o item 3 do inciso IV do art. 12 e art. 65, ambos da Lei Complementar nº 7, de 1991.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 4 de janeiro de 2024, 208º da Emancipação Política e 136º da República.\nRONALDO AUGUSTO LESSA SANTOS\nVice–Governador, no exercício do Cargo de Governador do Estado\nEste texto não substitui o publicado no DOE Suplementar do dia 05.01.2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 60, de 2024; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-061",
+   "short": "LC 61/2024",
+   "title": "Lei Complementar nº 61, de 2024",
+   "url": "https://sapl.al.al.leg.br/norma/3000",
+   "first_law": "lc-2024-061",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-11",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2024/3000/lei_complementar_no_61_de_10_de_junho_de_2024.pdf",
+     "sha256": "9f215f1ecebfcbcd9d7d4dce61e017622fb584670e10ad112ba6227ce03f2b13",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 61, DE 10 DE JUNHO DE 2024.\nREGULAMENTA O BENEFÍCIO DE ABONO DE PERMANÊNCIA NO ÂMBITO DO PODER EXECUTIVO ESTADUAL, E DÁ OUTRAS PROVIDÊNCIAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O servidor titular de cargo efetivo que tenha implementado todas as exigências para a aposentadoria voluntária e optar expressamente em permanecer em atividade, na forma dos arts. 23 a 29 da Lei Complementar Estadual nº 52, de 30 de dezembro de 2019, fará jus a um abono de permanência equivalente a 100% (cem por cento) do valor da sua contribuição previdenciária.\n§ 1º O valor do abono de permanência de que trata o caput deste artigo será reduzido anualmente, em exercício subsequente, no percentual de 25% (vinte e cinco por cento) a partir da publicação desta Lei.\n§ 2º A redução anual no percentual de 25% (vinte e cinco por cento) cessará quando atingido o percentual mínimo equivalente a 25% (vinte e cinco por cento) do valor da contribuição previdenciária, preservando-se ainda o respectivo valor, até o implemento dos requisitos para aposentadoria compulsória.\n§ 3º Fica assegurado o abono de permanência no valor equivalente ao da contribuição previdenciária, no percentual fixo de 100% (cem por cento), aos servidores efetivos que já o percebam ou que tenham preenchido os requisitos para a sua percepção até a data de entrada em vigor da Emenda Constitucional nº 103, de 12 de novembro de 2019.\n§ 4º Aos servidores efetivos que implementaram os requisitos para a aposentadoria voluntária antes da publicação desta Lei, e que não foram alcançados pelo que estabelece o § 3º deste artigo, fica assegurado o abono de permanência no valor equivalente ao da contribuição previdenciária, no percentual de 100% (cem por cento), e passarão a ter o valor do abono permanência reduzido em 25% (vinte e cinco por cento), anualmente, a partir da publicação desta Lei, conforme estabelecido nos §§ 1º e 2º deste artigo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A verba do abono permanência não será incorporada aos proventos de aposentadoria do segurado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O recebimento do abono de permanência pelo servidor titular de cargo efetivo que cumpriu todos os requisitos para obtenção da aposentadoria voluntária não constitui impedimento à concessão de aposentadoria de acordo com outra regra vigente, desde que cumpridos os requisitos legais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Revogam-se as disposições em contrário.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 10 de junho de 2024, 208º da Emancipação Política e 136º da República.\nPAULO SURUAGY DO AMARAL DANTAS\nGovernador\nEste texto não substitui o publicado no DOE Suplementar do dia 11.06.2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 61, de 2024; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-062",
+   "short": "LC 62/2024",
+   "title": "Lei Complementar nº 62, de 2024",
+   "url": "https://sapl.al.al.leg.br/norma/3055",
+   "first_law": "lc-2024-062",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-06-19",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2024/3055/lei_complementar_no_62_de_18_de_junho_de_2024.pdf",
+     "sha256": "e1208127e41978938e46e80ff0890980c15924d4baa027501e04f9fe6339f015",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 62, DE 18 DE JUNHO DE 2024.\nDISPÕE ACERCA DO PROCEDIMENTO QUE AUTORIZA A DOAÇÃO DE IMÓVEL DE PROPRIEDADE DO ESTADO DE ALAGOAS PARA A CONSTRUÇÃO DE UNIDADES HABITACIONAIS POPULARES, DE ACORDO COM A PORTARIA MCID Nº 724, DE 15 DE JUNHO DE 2023, DO MINISTÉRIO DAS CIDADE.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a desenvolver todas as ações necessárias para a doação e/ou alienação dos imóveis descritos nos Anexos I e II desta Lei, em atendimento ao disposto no inciso I do art. 26 da Portaria MCID nº 724, de 15 de junho de 2023, do Ministério das Cidades, como contrapartida do Governo do Estado para a implantação de empreendimentos habitacionais de interesse social, integrantes do Programa Minha Casa, Minha Vida, de que trata a Medida Provisória nº 1.162, de 14 de fevereiro de 2023, selecionados por meio da Portaria MCID nº 1.482, de 21 de novembro de 2023, do Ministério das Cidades, objetivando atender a população de baixa renda, que utiliza recursos do Fundo de Garantia do Tempo de Serviço – FGTS, por meio do Fundo de Arrendamento Residencial – FAR, gerido pela Caixa Econômica Federal – CEF.\nParágrafo único. Os bens móveis objeto desta Lei poderão ser doados e/ou alienados de forma total ou parcial, de acordo com definição do projeto habitacional, que deverá ser aprovado pelo agente financiador, em atendimento à Portaria MCID nº 725, de 15 de junho de 2023, também do Ministério das Cidades.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Público Estadual fica autorizado a disponibilizar, seja por doação ou por alienação, as áreas descritas nos Anexos I e II desta Lei, situadas no Município de Maceió, uma no Bairro do Benedito Bentes e outra no Bairro do Centro, ambas de propriedade do Governo do Estado de Alagoas.\n§ 1º Os bens imóveis, objeto da presente Lei autorizativa, destinar-se-ão à construção de unidades habitacionais populares para as famílias de baixa renda, que se enquadrem no Programa estabelecido no art. 1º desta Lei.\n§ 2º As áreas a serem utilizadas no Programa deverão ser dotadas de toda a infraestrutura básica necessária, capazes de garantir melhorias das condições de habitabilidade e da qualidade de vida do público alvo, de acordo com a legislação aplicável.\n§ 3º Os projetos básicos de habitação populacional de interesse social e/ou utilidade pública serão desenvolvidos como referência, no âmbito do Governo do Estado, pela Secretaria de Estado da Infraestrutura – SEINFRA, na qualidade de agente promotor.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Caso não seja observada a destinação prevista no art. 1º desta Lei no prazo de 2 (dois) anos, fica sem efeito a doação ou alienação, com reversão do imóvel ao patrimônio do ente estatal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica a Procuradoria Geral do Estado – PGE incumbida de acompanhar a destinação das áreas descritas no Anexo I a II, que faz parte integrante desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Revogam-se as disposições em contrário.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 18 de junho de 2024, 208º da Emancipação Política e 136º da República.\nPAULO SURUAGY DO AMARAL DANTAS\nGovernador\nEste texto não substitui o publicado no DOE do dia 19.06.2024.\nANEXO I\nUNIDADE: Cachoeira do Meirim II-B LOCALIZAÇÃO: Avenida Cachoeira do Meirim Bairro do Benedito Bentes, Maceió/AL ÁREA: 155.050,26m2 PERÍMETRO: 2.140,96m MEMORIAL DESCRITIVO\nA área está localizada no Bairro Benedito Bentes no município de Maceió\\ AL e possui área de 155.050,26 m² e 2.140,96 m de perímetro. Inicia no marco denominado Ponto P1, georreferenciado no Sistema Geodésico Brasileiro, Datum SIRGAS 2000 na zona UTM 25, com coordenadas Plano Retangulares Relativas: N=8.943.261,70 m e E=200.480,92 m, daí segue em linha reta, por uma extensão de 10,07m e azimute de 27°3’15”, chegando-se ao Ponto P2, com coordenadas N=8.943.270,67 m e E=200.485,50 m, daí segue em linha reta, por uma extensão de 7,44m e azimute de 340°58’10”, chegando-se ao Ponto P3, com coordenadas N=8.943.277,70 m e E=200.483,07 m, daí segue em linha reta, por uma extensão de 270,35m e azimute de 315°3’43”, chegando-se ao Ponto P4, com coordenadas N=8.943.469,08 m e E=200.292,11 m, daí segue em linha reta, por uma extensão de 16,65m e azimute de 311°52’17”, chegando-se ao Ponto P5, com coordenadas N=8.943.480,19 m e E=200.279,72 m, daí segue em linha reta, por uma extensão de 94,94m e azimute de 225°34’3”, chegando-se ao Ponto P6, com coordenadas N=8.943.413,72 m e E=200.211,92 m, daí segue em linha reta, por uma extensão de 174,22m e azimute de 225°27’23”, chegando-se ao Ponto P7, com coordenadas N=8.943.291,51 m e E=200.087,75 m, daí segue em linha reta, por uma extensão de 5,73m e azimute de 194°33’37”, chegando-se ao Ponto P8, com coordenadas N=8.943.285,97 m e E=200.086,31 m, daí segue em linha reta, por uma extensão de 5,35m e azimute de 163°12’50”, chegando-se ao Ponto P9, com coordenadas N=8.943.280,85 m e E=200.087,86 m, daí segue em linha reta, por uma extensão de 283,52m e azimute de 135°3’28”, chegando-se ao Ponto P10, com coordenadas N=8.943.080,17 m e E=200.288,13 m, daí segue em linha reta, por uma extensão de 19,49m e azimute de 145°5’4”, chegando-se ao Ponto P11, com coordenadas N=8.943.064,20 m e E=200.299,28 m, daí segue em linha reta, por uma extensão de 19,28m e azimute de 156°13’8”, chegando-se ao Ponto P12, com coordenadas N=8.943.046,55 m e E=200.307,06 m, daí segue em linha reta, por uma extensão de 13,11m e azimute de 163°37’59”, chegando-se ao Ponto P13, com coordenadas N=8.943.033,97 m e E=200.310,75 m, daí segue em linha reta, por uma extensão de 15,97m e azimute de 172°2’6”, chegando-se ao Ponto P14, com coordenadas N=8.943.018,16 m e E=200.312,97 m, daí segue em linha reta, por uma extensão de 11,10m e azimute de 178°32’57”, chegando-se ao Ponto P15, com coordenadas N=8.943.007,06 m e E=200.313,25 m, daí segue em linha reta, por uma extensão de 59,79m e azimute de 180°11’2”, chegando-se ao Ponto P16, com coordenadas N=8.942.947,28 m e E=200.313,06 m, daí segue em linha reta, por uma extensão de 94,30m e azimute de 179°56’12”, chegando-se ao Ponto P17, com coordenadas N=8.942.852,98 m e E=200.313,16 m, daí segue em linha reta, por uma extensão de 61,83m e azimute de 180°10’60”, chegando-se ao Ponto P18, com coordenadas N=8.942.791,15 m e E=200.312,96 m, daí segue em linha reta, por uma extensão de 37,05m e azimute de 179°48’5”, chegando-se ao Ponto P19, com coordenadas N=8.942.754,10 m e E=200.313,09 m, daí segue em linha reta, por uma extensão de 46,97m e azimute de 180°20’5”, chegando-se ao Ponto P20, com coordenadas N=8.942.707,13 m e E=200.312,82 m, daí segue em linha reta, por uma extensão de 22,27m e azimute de 175°33’17”, chegando-se ao Ponto P21, com coordenadas N=8.942.684,93 m e E=200.314,54 m, daí segue em linha reta, por uma extensão de 13,80m e azimute de 163°59’34”, chegando-se ao Ponto P22, com coordenadas N=8.942.671,66 m e E=200.318,35 m, daí segue em linha reta, por uma extensão de 13,33m e azimute de 153°23’21”, chegando-se ao Ponto P23, com coordenadas N=8.942.659,75 m e E=200.324,32 m, daí segue em linha reta, por uma extensão de 17,32m e azimute de 142°52’27”, chegando-se ao Ponto P24, com coordenadas N=8.942.645,94 m e E=200.334,77 m, daí segue em linha reta, por uma extensão de 5,68m e azimute de 81°19’18”, chegando-se ao Ponto P25, com coordenadas N=8.942.646,79 m e E=200.340,39 m, daí segue em linha reta, por uma extensão de 30,29m e azimute de 46°46’48”, chegando-se ao Ponto P26, com coordenadas N=8.942.667,54 m e E=200.362,46 m, daí segue em linha reta, por uma extensão de 37,08m e azimute de 39°50’7”, chegando-se ao Ponto P27, com coordenadas N=8.942.696,01 m e E=200.386,21 m, daí segue em linha reta, por uma extensão de 18,35m e azimute de 40°42’47”, chegando-se ao Ponto P28, com coordenadas N=8.942.709,92 m e E=200.398,18 m, daí segue em linha reta, por uma extensão de 14,50m e azimute de 40°14’58”, chegando-se ao Ponto P29, com coordenadas N=8.942.720,98 m e E=200.407,55 m, daí segue em linha reta, por uma extensão de 27,75m e azimute de 31°17’22”, chegando-se ao Ponto P30, com coordenadas N=8.942.744,70 m e E=200.421,96 m, daí segue em linha reta, por uma extensão de 17,12m e azimute de 24°3’28”, chegando-se ao Ponto P31, com coordenadas N=8.942.760,33 m e E=200.428,94 m, daí segue em linha reta, por uma extensão de 7,74m e azimute de 19°4’9”, chegando-se ao Ponto P32, com coordenadas N=8.942.767,64 m e E=200.431,47 m, daí segue em linha reta, por uma extensão de 7,88m e azimute de 7°32’23”, chegando-se ao Ponto P33, com coordenadas N=8.942.775,45 m e E=200.432,50 m, daí segue em linha reta, por uma extensão de 12,97m e azimute de 358°56’13”, chegando-se ao Ponto P34, com coordenadas N=8.942.788,42 m e E=200.432,26 m, daí segue em linha reta, por uma extensão de 19,09m e azimute de 351°9’21”, chegando-se ao Ponto P35, com coordenadas N=8.942.807,29 m e E=200.429,33 m, daí segue em linha reta, por uma extensão de 13,43m e azimute de 346°20’4”, chegando-se ao Ponto P36, com coordenadas N=8.942.820,34 m e E=200.426,15 m, daí segue em linha reta, por uma extensão de 38,19m e azimute de 342°34’34”, chegando-se ao Ponto P37, com coordenadas N=8.942.856,78 m e E=200.414,72 m, daí segue em linha reta, por uma extensão de 13,23m e azimute de 18°19’17”, chegando-se ao Ponto P38, com coordenadas N=8.942.869,34 m e E=200.418,88 m, daí segue em linha reta, por uma extensão de 29,22m e azimute de 27°58’50”, chegando-se ao Ponto P39, com coordenadas N=8.942.895,15 m e E=200.432,59 m, daí segue em linha reta, por uma extensão de 17,47m e azimute de 38°25’37”, chegando-se ao Ponto P40, com coordenadas N=8.942.908,83 m e E=200.443,44 m, daí segue em linha reta, por uma extensão de 11,13m e azimute de 57°13’6”, chegando-se ao Ponto P41, com coordenadas N=8.942.914,86 m e E=200.452,80 m, daí segue em linha reta, por uma extensão de 10,07m e azimute de 75°16’55”, chegando-se ao Ponto P42, com coordenadas N=8.942.917,42 m e E=200.462,54 m, daí segue em linha reta, por uma extensão de 13,23m e azimute de 84°54’33”, chegando-se ao Ponto P43, com coordenadas N=8.942.918,59 m e E=200.475,71 m, daí segue em linha reta, por uma extensão de 4,50m e azimute de 67°31’23”, chegando-se ao Ponto P44, com coordenadas N=8.942.920,31 m e E=200.479,87 m, daí segue em linha reta, por uma extensão de 120,15m e azimute de 45°9’21”, chegando-se ao Ponto P45, com coordenadas N=8.943.005,04 m e E=200.565,06 m, daí segue em linha reta, por uma extensão de 11,00m e azimute de 3°2’36”, chegando-se ao Ponto P46, com coordenadas N=8.943.016,03 m e E=200.565,64 m, daí segue em linha reta, por uma extensão de 233,53m e azimute de 315°4’53”, chegando-se ao Ponto P47, com coordenadas N=8.943.181,39 m e E=200.400,75 m, daí segue em linha reta, por uma extensão de 113,48m e azimute de 44°56’56”, chegando-se ao Ponto P1, onde se inicia e conclui-se o polígono.\nANEXO II\nUNIDADE: Antigo Colégio Cenecista de Maceió LOCALIZAÇÃO: Ladeira Dr. Geraldo Melo dos Santos Bairro do Centro, Maceió/AL ÁREA: 6.703,15m² PERÍMETRO: 353,95m MEMORIAL DESCRITIVO\nA área está localizada no Bairro do Centro, no município de Maceió/AL e possui área de 6.703,15 m² e 353,95 m de perímetro. Inicia no marco denominado Ponto P1, georreferenciado no Sistema Geodésico Brasileiro, Datum SIRGAS 2000 na zona UTM 25, com coordenadas Plano Retangulares Relativas: N=8.930.931,14 m e E=200.488,45 m, daí segue em linha reta, por uma extensão de 5,77m e azimute de 125°32’49”, chegando-se ao Ponto P2, com coordenadas N=8.930.927,79 m e E=200.493,15 m, daí segue em linha reta, por uma extensão de 1,91m e azimute de 154°23’46”, chegando-se ao Ponto P3, com coordenadas N=8.930.926,06 m e E=200.493,98 m, daí segue em linha reta, por uma extensão de 44,17m e azimute de 166°46’9”, chegando-se ao Ponto P4, com coordenadas N=8.930.883,06 m e E=200.504,09 m, daí segue em linha reta, por uma extensão de 25,63m e azimute de 167°16’51”, chegando-se ao Ponto P5, com coordenadas N=8.930.858,06 m e E=200.509,73 m, daí segue em linha reta, por uma extensão de 5,78m e azimute de 219°6’48”, chegando-se ao Ponto P6, com coordenadas N=8.930.853,58 m e E=200.506,08 m, daí segue em linha reta, por uma extensão de 11,90m e azimute de 167°51’32”, chegando-se ao Ponto P7, com coordenadas N=8.930.841,95 m e E=200.508,59 m, daí segue em linha reta, por uma extensão de 5,93m e azimute de 112°41’36”, chegando-se ao Ponto P8, com coordenadas N=8.930.839,66 m e E=200.514,06 m, daí segue em linha reta, por uma extensão de 15,02m e azimute de 168°35’45”, chegando-se ao Ponto P9, com coordenadas N=8.930.824,93 m e E=200.517,03 m, daí segue em linha reta, por uma extensão de 11,70m e azimute de 174°19’31”, chegando-se ao Ponto P10, com coordenadas N=8.930.813,29 m e E=200.518,19 m, daí segue em linha reta, por uma extensão de 41,15m e azimute de 231°54’22”, chegando-se ao Ponto P11, com coordenadas N=8.930.787,90 m e E=200.485,80 m, daí segue em linha reta, por uma extensão de 8,13m e azimute de 238°27’12”, chegando-se ao Ponto P12, com coordenadas N=8.930.783,64 m e E=200.478,87 m, daí segue em linha reta, por uma extensão de 19,00m e azimute de 325°17’7”, chegando-se ao Ponto P13, com coordenadas N=8.930.799,26 m e E=200.468,05 m, daí segue em linha reta, por uma extensão de 1,54m e azimute de 234°59’48”, chegando-se ao Ponto P14, com coordenadas N=8.930.798,37 m e E=200.466,79 m, daí segue em linha reta, por uma extensão de 24,16m e azimute de 324°33’33”, chegando-se ao Ponto P15, com coordenadas N=8.930.818,06 m e E=200.452,78 m, daí segue em linha reta, por uma extensão de 91,80m e azimute de 0°52’29”, chegando-se ao Ponto P16, com coordenadas N=8.930.909,84 m e E=200.454,18 m, daí segue em linha reta, por uma extensão de 32,55m e azimute de 58°9’55”, chegando-se ao Ponto P17, com coordenadas N=8.930.927,01 m e E=200.481,83 m, daí segue em linha reta, por uma extensão de 7,81m e azimute de 58°0’45”, chegando-se ao Ponto P1, onde se inicia e conclui-se o polígono.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 62, de 2024; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-063",
+   "short": "LC 63/2024",
+   "title": "Lei Complementar nº 63, de 2024",
+   "url": "https://sapl.al.al.leg.br/norma/3056",
+   "first_law": "lc-2024-063",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-07-09",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2024/3056/lei_complementar_no_63_de_9_de_julho_de_2024.pdf",
+     "sha256": "19079c2dd7164b5cf2ebb8728a41603c573b5ea9f0c8fa617691f7dad506787e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 63, DE 9 DE JULHO DE 2024.\nCRIA O CENTRO DE AUTOCOMPOSIÇÃO DE CONFLITOS – COMPOR, NO ÂMBITO DO MINISTÉRIO PÚBLICO DO ESTADO DE ALAGOAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criado no âmbito do Ministério Público do Estado de Alagoas, o Centro de Autocomposição de Conflitos – COMPOR, que terá por finalidade realizar estudos, incentivar e adotar métodos autocompositivos como a negociação, a mediação, a conciliação, as práticas restaurativas e as convenções processuais.\n§ 1º O COMPOR é órgão diretamente subordinado à Procuradoria-Geral de Justiça, com atribuição em todo o Estado de Alagoas, devendo atuar nas seguintes matérias:\nI – de competência originária do Tribunal de Justiça;\nII – que se encontrem em grau de recurso; e\nIII – de primeiro grau, que envolvam:\na) políticas públicas;\nb) alta complexidade e grande repercussão social;\nc) temas que afetem mais de uma comarca.\n§ 2º Nas hipóteses dos incisos II e III, das alíneas a e b, o COMPOR somente atuará a partir de iniciativa do órgão natural de execução, que funcionará conjuntamente sempre que possível.\n§ 3º O COMPOR atuará de ofício nas hipóteses dos incisos I e III, alínea c do § 1º do caput deste artigo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica criada a função de Diretor do COMPOR, que será exercida por Procurador de Justiça de livre escolha do Procurador-Geral de Justiça.\nParágrafo único. Compete ao Diretor do COMPOR dirigir suas atividades, realizar o planejamento interno, supervisionar os trabalhos, representar o órgão e apresentar relatório anual de funcionamento ao Colégio de Procuradores de Justiça.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Procurador-Geral de Justiça poderá designar até 2 (dois) membros do Ministério Público para atuarem como auxiliares do Diretor do COMPOR, sem prejuízo de suas funções de origem.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Regimento Interno do COMPOR será baixado por Resolução do Colégio de Procuradores de Justiça.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Colégio de Procuradores de Justiça poderá criar e regulamentar Núcleos Permanentes de Incentivo à Autocomposição – NUPIA, subordinados ao COMPOR.\n§ 1º Compete, a cada NUPIA, a difusão e a implementação de métodos preventivos e de solução consensual de conflitos, com o objetivo de promover o diálogo e incentivar ajustes construídos pela própria sociedade para a construção de uma cultura de paz.\n§ 2º O NUPIA atuará a partir de solicitação ou de prévia anuência dos órgãos naturais de execução, devendo funcionar nas matérias que estão fora da alçada do COMPOR.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As despesas decorrentes da aplicação desta Lei Complementar correrão por conta das dotações orçamentárias do Ministério Público do Estado de Alagoas.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei complementar entra em vigor na data de sua publicação.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 9 de julho de 2024, 208º da Emancipação Política e 136º da República.\nPAULO SURUAGY DO AMARAL DANTAS\nGovernador\nEste texto não substitui o publicado no DOE do dia 10.07.2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 63, de 2024; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2024-065",
+   "short": "LC 65/2024",
+   "title": "Lei Complementar nº 65, de 2024",
+   "url": "https://sapl.al.al.leg.br/norma/3244",
+   "first_law": "lc-2024-065",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-23",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2024/3244/lei_complementar_no_65_de_23_de_dezembro_de_2024_1.pdf",
+     "sha256": "9b98a9d40b6bf04bd9f8dcfe720c766021bfafea48a5a78893bbb21567d925a3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 65, DE 23 DE DEZEMBRO DE 2024.\nALTERA DISPOSITIVOS DA LEI COMPLEMENTAR ESTADUAL Nº 52, DE 30 DE DEZEMBRO DE 2019, QUE REORGANIZA O REGIME PRÓPRIO DE PREVIDÊNCIA SOCIAL DOS SERVIDORES PÚBLICOS DO ESTADO DE ALAGOAS – RPPS/AL, ATENDE\nDISPOSITIVOS | DA | EMENDA\nCONSTITUCIONAL FEDERAL Nº 103, DE 12 DE NOVEMBRO 2019, ESTABELECE O ÍNDICE DE ATUALIZAÇÃO MONETÁRIA DE DÉBITOS PREVIDENCIÁRIOS, E DÁ OUTRAS PROVIDÊNCIAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 16 da Lei Complementar nº 52, de 30 de dezembro de 2019, passa a vigorar com a seguinte redação:\n“Art. 16. A contribuição patronal do Poder Executivo, incluindo suas Autarquias e Fundações, do Poder Legislativo, do Poder Judiciário, do MPE/AL, do TCE/AL e da DPE/AL, ao Fundo Previdenciário de que trata o art. 29 da Lei Estadual nº 7.751, de 2015, dar-se-á sobre a folha de pagamento realizada em face dos servidores ativos, aposentados e pensionistas na alíquota de 15% (quinze por cento) e correrá a cargo das dotações próprias de cada Poder ou Órgão integrante do RPPS/AL.” (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A alíquota de contribuição patronal mencionada no artigo anterior não será aplicada às contribuições dos segurados ativos, aposentados e pensionistas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entra em vigor na data de sua publicação.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 23 de dezembro de 2024, 208º da Emancipação Política e 136º da República.\nPAULO SURUAGY DO AMARAL DANTAS\nGovernador\nEste texto não substitui o publicado no DOE Suplementar do dia 23.12.2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 65, de 2024; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-066",
+   "short": "LC 66/2025",
+   "title": "Lei Complementar nº 66, de 2025",
+   "url": "https://sapl.al.al.leg.br/norma/3361",
+   "first_law": "lc-2025-066",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-05-08",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2025/3361/lei_complementar_no_66_de_6_de_maio_de_2025_1.pdf",
+     "sha256": "0efb802239d1148182b2d71f0f15c788d272062439b85138d12e9d4063d023d1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 66, DE 6 DE MAIO DE 2025.\nALTERA DISPOSITIVOS DA LEI COMPLEMENTAR ESTADUAL Nº 7, DE 18 DE JULHO DE 1991, QUE INSTITUI A LEI ORGÂNICA DA PROCURADORIA GERAL DO ESTADO – PGE, E DÁ OUTRAS PROVIDÊNCIAS.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O inciso II do art. 25-A da Lei Complementar Estadual nº 7, de 18 de julho de 1991, passa a vigorar com a seguinte redação:\n“Art. 25-A. Fica criado o Fundo de Modernização da Procuradoria-Geral do Estado – FUNPGE, destinado a custear:\n(...)\nII – promoção de outras ações afins da Procuradoria Geral do Estado, inclusive custear as gratificações previstas no art. 11, XXVI, desta Lei, desde que a comissão seja constituída pelo Procurador-Geral do Estado.” (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Lei Complementar nº 7, de 1991, passa a vigorar acrescida dos dispositivos adiante indicados, com as seguintes redações:\nI – o inciso XXVI ao art. 11:\n“Art. 11. Compete ao Procurador-Geral do Estado:\n(...)\nXXVI – designar Procuradores do Estado para integrar Conselhos internos ou Conselhos nos quais a Procuradoria Geral do Estado esteja representada, bem como para participar de comissões, órgãos e/ou equivalentes, caso em que terá direito à gratificação prevista no art. 76, VIII, desta Lei, no valor correspondente ao órgão indicado no art. 3º, I, do Decreto Estadual nº 36.503, de 24 de abril de 1995, ou norma que o substitua.” (AC)\nII – os incisos X e XI e os §§ 5º, 6º, 7º e 8º ao art. 76:\n“Art. 76. Além da retribuição pelo efetivo exercício do cargo correspondente ao padrão fixado em lei, ao Procurador de Estado são deferidas as seguintes vantagens:\n(...)\nX – auxílio-alimentação; e\nXI – indenização pela conversão em pecúnia da licença compensatória por acumulação de acervo processual ou procedimental, até 1/3 (um terço) do respectivo subsídio, na forma do regulamento próprio da Procuradora-Geral do Estado, custeada com recursos do fundo a que se refere o art. 25-A desta Lei.\n(...)\n§ 5º O auxílio-alimentação será devido mensalmente, em valor a ser fixado por ato da Procuradora-Geral do Estado, limitado a 15% (quinze por cento) do subsídio da classe inicial da carreira, para subsidiar as despesas com alimentação, custeado com recursos do Fundo a que se refere art. 25-A desta Lei.\n§ 6º O auxílio-alimentação possui natureza indenizatória e não se incorpora aos vencimentos ou proventos para qualquer efeito, nem serve de base de cálculo para vantagens funcionais.\n§ 7º Não será concedido auxílio-alimentação ao Procurador de Estado que estiver licenciado ou afastado de suas funções, por qualquer motivo.\n§ 8º A verba prevista no art. 65 da Lei Estadual nº 5.247, de 26 de julho de 1991, custeado com recursos do Fundo a que se refere o art. 25-A desta Lei, terá o seu valor fixado por ato específico da Procuradora-Geral do Estado.” (AC)\nIII – o art. 80-A:\n“Art.80-A. Ao Procurador do Estado será concedida licença compensatória na hipótese cumulação de acervo processual ou procedimental, na proporção de 1 (um) dia de licença para cada 3 (três) dias de exercício naquela condição de acumulação, na forma do regulamento a ser editado pela Procuradora-Geral do Estado.\n§ 1º Consideram-se cumulação de acervo processual ou procedimental as modalidades de acervo judicial, extrajudicial e administrativo, inclusive o exercício de ofício, função administrativa ou de relevância singular e o exercício de ofícios, cargos ou funções, distintos de sua lotação.\n§ 2º A licença a que se refere o caput deste artigo poderá ser convertida em pecúnia observado o disposto no inciso XI do art. 76 desta Lei.” (AC)\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Revogam-se as disposições em contrário.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 6 de maio de 2025, 209º da Emancipação Política e 137º da República.\nPAULO SURUAGY DO AMARAL DANTAS\nGovernador\nEste texto não substitui o publicado no DOE Suplementar do dia 08.05.2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 66, de 2025; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-067",
+   "short": "LC 67/2025",
+   "title": "Lei Complementar nº 67, de 2025",
+   "url": "https://sapl.al.al.leg.br/norma/3511",
+   "first_law": "lc-2025-067",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-08-22",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2025/3511/lei_complementar_no_67_de_21_de_agosto_de_2025_.pdf",
+     "sha256": "5ab36c06c4899a0c5af88d53bab88deb6fb48a60f42e20a09f842683bbaba3fb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 67, DE 21 DE AGOSTO DE 2025.\nALTERA O § 1º DO ART. 45 DA LEI COMPLEMENTAR ESTADUAL Nº 15, DE 22 DE NOVEMBRO DE 1996.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei Complementar:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O § 1º do art. 45 da Lei Complementar Estadual nº 15, de 22 de novembro de 1996, passa a vigorar com a seguinte redação:\n“Art. 45. A Promoção e a remoção voluntária, por antiguidade e merecimento, bem como a convocação, dependem de prévia manifestação escrita do interessado, permitidas as vias postal e fax.\n§ 1º Ao provimento inicial e à promoção, por antiguidade ou merecimento, precederá remoção voluntária.\n(...)” (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Revogam-se as disposições em contrário.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 21 de agosto de 2025, 209º da Emancipação Política e 137º da República.\nPAULO SURUAGY DO AMARAL DANTAS\nGovernador\nEste texto não substitui o publicado no DOE Suplementar do dia 22.08.2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 67, de 2025; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2025-068",
+   "short": "LC 68/2025",
+   "title": "Lei Complementar nº 68, de 2025",
+   "url": "https://sapl.al.al.leg.br/norma/3646",
+   "first_law": "lc-2025-068",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-12-09",
+     "source_url": "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2025/3646/lei_complementar_no_68_de_4_de_dezembro_de_2025_1_1.pdf",
+     "sha256": "c9fa7c5558f6861f3d1705da0a3d9b6d8b2d3fda656f0264f096741ae2b09370",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 68, DE 4 DE DEZEMBRO DE 2025.\nINSTITUI NO ÂMBITO DO MINISTÉRIO PÚBLICO DO ESTADO DE ALAGOAS – MPE/AL, A LICENÇA COMPENSATÓRIA POR EXERCÍCIO DE FUNÇÕES E ACÚMULO DE ATIVIDADES.\nO GOVERNADOR DO ESTADO DE ALAGOAS\nFaço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei Complementar institui a licença compensatória pelo exercício cumulativo de atividades funcionais e pelo desempenho de funções de direção, chefia, assessoramento, secretariado e coordenação na estrutura do Ministério Público do Estado de Alagoas – MPE/AL.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Considera-se exercício cumulativo de atividades funcionais a atuação simultânea em mais de um órgão de execução do MPE/AL, em primeiro ou em segundo graus.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As funções de direção, chefia, assessoramento, secretariado e coordenação, referidas no art. 1º desta Lei Complementar, são as previstas em lei e as assim definidas pelo Colégio de Procuradores de Justiça, que incluirá a atuação como conselheiro e membro auxiliar de Conselho Nacional.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O exercício cumulativo de atividades funcionais e o desempenho de funções de direção, chefia, assessoramento, secretariado e coordenação no âmbito do MPE/AL importará a concessão de licença compensatória, na proporção de 3 (três) dias de trabalho para 1 (um) dia de licença, limitando-se a concessão a 10 (dez) dias por mês.\n§ 1º A proporção e o limite previstos no caput deste artigo aplicar-se-ão ainda que se reconheça mais de uma situação de cumulação ou de desempenho de funções.\n§ 2º A acumulação e a conversão em licença compensatória de que trata o caput deste artigo, em percentual inferior ao limite máximo, darão ensejo ao registro do saldo remanescente em banco de reserva individual.\n§ 3º A fruição compensatória, condicionada ao interesse do serviço, será decidida pelo Procurador-Geral de Justiça.\n§ 4º O Procurador-Geral de Justiça, por interesse da Administração Pública, existindo disponibilidade orçamentária e financeira, poderá indenizar o período não desfrutado de licença compensatória.\n§ 5º A base de cálculo da indenização prevista no parágrafo anterior deste artigo corresponderá ao subsídio percebido pelo membro do Ministério Público, que terá direito ao recebimento do subsídio correspondente ao da entrância ou instância superior, nas hipóteses de acumulação ou convocação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Para efeito do disposto nesta Lei Complementar, serão considerados:\nI – quanto ao desempenho e funções de direção, chefia, assessoramento, secretariado e coordenação, o tempo de efetivo exercício, nos termos da legislação em vigor; e\nII – quanto ao exercício cumulativo de atividades funcionais, o período de atuação simultânea em mais de um órgão de execução do MPE/AL, em primeiro ou em segundo grau.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Os casos omissos serão resolvidos pelo Procurador-Geral de Justiça.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As despesas decorrentes da aplicação desta Lei Complementar correrão à conta da dotação orçamentária do Ministério Público do Estado de Alagoas.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Fica revogado o art. 16 da Lei Complementar Estadual nº 34, de 26 de julho de 2012, alterado pelo art. 1º, II da Lei Complementar Estadual nº 37, de 25 de outubro de 2012 e pelo art. 1º da Lei Complementar Estadual nº 64, de 18 de setembro de 2024.\nPALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 4 de dezembro de 2025, 209º da Emancipação Política e 137º da República.\nFÁBIO JOSÉ BITTENCOURT ARAÚJO\nPresidente do Tribunal de Justiça de Alagoas, no exercício do cargo de Governador\nEste texto não substitui o publicado no DOE Suplementar do dia 09.12.2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Assembly's SAPL holds for Lei Complementar nº 68, de 2025; dated by its publication in the Diário Oficial do Estado."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Leis Complementares: the SAPL of the Assembleia Legislativa lists each one with a PDF of its text (texto_integral). Scanned PDFs without a text layer are left out. A text that shows no alteration (no \"Alterada pela ...\", \"Redação dada/acrescentada/revogada pela ...\" note) is given as enacted, credited to the act and dated by its publication in the Diário Oficial do Estado as SAPL records it (or, when SAPL records no publication date, by its date), only when no later Lei Complementar listed in SAPL (its text, or for a scanned one its SAPL summary) cites it next to words of amendment or repeal. A compiled text (one that carries such notes) is given only as its text in force, credited to the Assembly, dated by the latest date its notes cite, and only when no later Lei Complementar cites it next to words of amendment or repeal after that date.",
+  "In a compiled text the superseded wordings (\"REDAÇÃO ORIGINAL: ...\", \"REDAÇÃO DADA PELA ...: ...\") are printed in small type (8 pt against 12 pt): only the body type is kept; the notes the body type carries, such as \"(Redação dada pela Lei Complementar n° 22, de 30.04.2002)\", are kept as printed. The running header of later pages (\"ESTADO DE ALAGOAS / GABINETE DO GOVERNADOR\") is left out. Lines are joined into paragraphs (a paragraph starts after a blank line or at the first-line indent); table cells on one row are separated by \" | \".",
+  "One file per Art.; headings of the Títulos, Capítulos and Seções stand above the first article under them; \"000-titulo\" holds the heading, the title, the summary (ementa) and the enacting words. Text after the last article (place, date, signatures, annexes) stays with the last article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Assembly's compiled edition."
+ ]
+}
