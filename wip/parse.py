@@ -220,7 +220,8 @@ def alread_art(t):
 
 def cite_re(r):
     n, y = int(r['numero']), r['ano']
-    return re.compile(rf'(?i)Lei\s+Complementar\s+(?:Estadual\s+)?n\W{{0,3}}\s*0*{n}(?!\d)\s*(?:/\s*{y}|/\s*{y % 100:02d}\b|,?\s*de\s+[^;)]{{0,40}}?{y})')
+    return re.compile(rf'(?i)Lei\s+Complementar\s+(?:Estadual\s+)?(?:n(?:\s*[º°ºoª.]){{0,3}}\s*)?0*{n}(?!\d)'
+                      rf'\s*(?:/\s*{y}|/\s*{y % 100:02d}|,?\s*de\s+[^;)]{{0,40}}?{y})')
 
 
 def lc_text(r):
