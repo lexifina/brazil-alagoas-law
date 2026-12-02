@@ -1,0 +1,21 @@
+{
+ "corpus": "br/alagoas/acts",
+ "path": "brazil/alagoas/acts",
+ "acts": 37,
+ "future_branch": "futuro",
+ "publisher": "Assembleia Legislativa do Estado de Alagoas",
+ "name": "Alagoas",
+ "code": "BR-AL",
+ "language": "pt",
+ "coverage": "37 acts, 38 dated versions from 1991-07-19 to 2026-05-22",
+ "history": "in-force",
+ "history_from": "1991-07-19",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Assembleia Legislativa do Estado de Alagoas.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
