@@ -78,7 +78,7 @@ DECISIONS = [
     'are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending '
     'in ".", ";" or ":". One file per Art.; "000-titulo" holds what comes before the first article.',
 ]
-AI = ["Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal "
+AI = ["An AI model wrote Lexifina's code and chose the sources. No model output is used as legal "
       "text or dates: every word comes from the Assembleia's SAPL."]
 
 
